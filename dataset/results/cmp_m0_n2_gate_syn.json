@@ -1,0 +1,93 @@
+{
+ "split": "gate_syn",
+ "n_items": 103,
+ "n_clusters": 46,
+ "C_base": 0.8252,
+ "C_cand": 0.7961,
+ "dC": -0.0291,
+ "dC_ci95": [
+  -0.0734,
+  0.0099
+ ],
+ "C_cand_ci95": [
+  0.6774,
+  0.8983
+ ],
+ "W_base": 0.0388,
+ "W_cand": 0.0583,
+ "dW": 0.0194,
+ "dW_ci95": [
+  0.0,
+  0.051
+ ],
+ "P(dC<=0)": 0.955,
+ "items_fixed": 1,
+ "items_broken": 4,
+ "new_wrong": 2,
+ "precision_vuln_cand": 0.9149,
+ "precision_vuln_base": 0.92,
+ "gate_pass": false,
+ "base_commit": "3660b8aea6562534530e99c2f35535680ab0caa3",
+ "cand_commit": "474d84b6f5ad361f6851d5ab22be9aa1bcca3c9e",
+ "cand_dirty": false,
+ "wall_s": [
+  168.9,
+  148.0
+ ],
+ "peak_rss_mb": [
+  95.0,
+  88.2
+ ],
+ "broken_items": [
+  [
+   "argoproj_argo-workflows",
+   "GO-2026-4678",
+   "github.com/argoproj/argo-workflows/v4",
+   "791b42cb9b9931522390e0577b0961d8552c47ce",
+   "vuln",
+   "unknown"
+  ],
+  [
+   "gofiber_fiber",
+   "GO-2025-3845",
+   "github.com/gofiber/fiber/v2",
+   "23fb82f8c98068826b4d2e0017d2e2a531bc43e4",
+   "vuln",
+   "unknown"
+  ],
+  [
+   "opencontainers_runc",
+   "GO-2022-0835",
+   "github.com/opencontainers/runc",
+   "64c35e902b1095586c94fd967ced55895596b376",
+   "vuln",
+   "safe"
+  ],
+  [
+   "opencontainers_runc",
+   "GO-2023-1682",
+   "github.com/opencontainers/runc",
+   "642510fe0951b728e48b2be600c6e836d193a282",
+   "vuln",
+   "unknown"
+  ]
+ ],
+ "new_wrong_items": [
+  [
+   "gofiber_fiber",
+   "GO-2021-0108",
+   "github.com/gofiber/fiber",
+   "5d883e4bdd5b1654494e5d919085e49a500ab8a8",
+   "unknown",
+   "safe"
+  ],
+  [
+   "opencontainers_runc",
+   "GO-2022-0835",
+   "github.com/opencontainers/runc",
+   "64c35e902b1095586c94fd967ced55895596b376",
+   "vuln",
+   "safe"
+  ]
+ ]
+}

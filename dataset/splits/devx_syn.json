@@ -1,0 +1,1152 @@
+[
+{
+"advisory": "GO-2023-2097",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "e530d6a32a265380154e788bc729c25d392acd0c",
+"base": "v0.6.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"407c4ec72d1006cee1ff8c1775e5bcc091c2bc89"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2097",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "d853c1c29aa61305639aee4b1a60b61328ddb911",
+"base": "v0.6.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"407c4ec72d1006cee1ff8c1775e5bcc091c2bc89"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3019",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "13cfc6b60a21394aacad92997e42c8dff4a2a682",
+"base": "v0.7.4",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"4daebdd422a6ba8c04162d023f8be355a8fe3184"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3019",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "23cd30d7da642a89d84b541132587bd6c6837ae1",
+"base": "v0.7.5",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"4daebdd422a6ba8c04162d023f8be355a8fe3184"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3374",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "a2c1dfe2a5f55a27f20ae1e1244ce22a26cf914e",
+"base": "v0.8.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"a8d1bf3f9349c138383b65079b7b8ad97fff78f4"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4111",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "3796839940974cd69c4ff8f862370090fa82cf55",
+"base": "v0.11.0",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"bb73b9a0eea0d902da4811420535842a4f9aae3b"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4111",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "8de031aa0b3d37e36817df7fe71bfeb20ada7759",
+"base": "v0.11.1",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"bb73b9a0eea0d902da4811420535842a4f9aae3b"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4290",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "5fde94a7703bf6279e2c08297f916aeebdd2732d",
+"base": "v0.11.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"000ab5164f0be68cf1ea6b6e7227f11c0e388a42"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4290",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "130fa3512859c6ab4318b8f9acd0e4c2ad5d2b88",
+"base": "v0.11.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"000ab5164f0be68cf1ea6b6e7227f11c0e388a42"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "e4db4b280dad779e17a703067e86cef430f70895",
+"base": "v0.11.2",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"8539f9ad39918b67d612a35785a2b4326efc8741"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "a0545e7d9ffb3e85aa0b7b8101af23a476346105",
+"base": "v0.11.3",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"8539f9ad39918b67d612a35785a2b4326efc8741"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4634",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "59561aa80825df2ce10d811dd83a7b46f2a8ceb5",
+"base": "v0.11.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"3ef660098ab37a7950457da8ecc25b516e37ce4e"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "9b412e1aa6131a1a8be6659daf0e38b1ad547e5e",
+"base": "v1.14.15",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"9c01afb5646af3f0c696421a410dc66c513b6524"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "31619bc6b7becd6a9c534a4c3f663ea0c8cf3603",
+"base": "v1.14.16",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"9c01afb5646af3f0c696421a410dc66c513b6524"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "9884068920d04c161ccaacb09fc5dd5526ff6ec9",
+"base": "v1.15.9",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"02d28d9ac9afcaddd301fae6fb4d6cda8c2d0c45"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "59db7a5fb4d1a3fd8c3c5b8424764ae563831627",
+"base": "v1.16.16",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"8d14b8b0ffac669006f40e58f22097fadbf56a33"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "385a5c416992f6479733a1a8bd97aebb0503f061",
+"base": "v1.16.17",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"8d14b8b0ffac669006f40e58f22097fadbf56a33"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "abf08cf8c6bd2115262447b8ed85821972e256e8",
+"base": "v1.17.9",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"a7613a8b609b3448fb1080ed01d9ba4a966bde02"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "1900f6d351ff71ebe00ac292d8608d6ef18d42ec",
+"base": "v1.17.10",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"a7613a8b609b3448fb1080ed01d9ba4a966bde02"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "d090f3f36b7a6f6c055b05ada6d4d2b742d4a2e9",
+"base": "v1.18.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"179f4f0696eef1bfd9888077233728a13de0979c"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "d18c7000daddd21b3fb37662db24f51b2146b7e0",
+"base": "v1.18.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"179f4f0696eef1bfd9888077233728a13de0979c"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "d7020f1a0fc6672268630050ad52693d7a7d7886",
+"base": "v1.19.4",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"bacea640404c0805c23515353dc1681c5bf35171",
+"9ab2c6232719f67bc88b3eaaed1598501780ae18"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "795943c593cc05aaf6a32ff1aa7334b408844677",
+"base": "v1.19.5",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"bacea640404c0805c23515353dc1681c5bf35171",
+"9ab2c6232719f67bc88b3eaaed1598501780ae18"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "651f6d016aa5d3e779a99c8dfdc6a04ec21e13fe",
+"base": "v2.7.2",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"2ba84911f8b02605e5958d5e4a2fe3979ec50b31"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "ad0875a7329f1e747e04ead43bdc10f0f028f486",
+"base": "v2.7.3",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"2ba84911f8b02605e5958d5e4a2fe3979ec50b31"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "ad8c0fef4f800ad36cb7599afe6ae20f11afd757",
+"base": "v2.8.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"2d37eb42e7db656e343fe1f36de5ab1a1a62f4fb"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "b06323afa0324f74f73417811c0752a4ba024a0f",
+"base": "v2.8.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"2d37eb42e7db656e343fe1f36de5ab1a1a62f4fb"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "203a1ce0d56947047bf6735a57ae247578d02f94",
+"base": "v2.26.4",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"a75205a559211c8aa494b1a16750d114b263f24a"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "333ca3819fa9b6a8b23b905be4a4b917ae550872",
+"base": "v2.26.5",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"a75205a559211c8aa494b1a16750d114b263f24a"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "cfb88b4cabb4a34fb327b85ce371c9f56c54633b",
+"base": "v2.27.6",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"06c6abbe0935f9213c1588add60a396da5762e1c"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "f880f159fca294f73bd49c10adde778c6612f416",
+"base": "v2.27.7",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"06c6abbe0935f9213c1588add60a396da5762e1c"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "3693115dfb7d4548c56e2bcb9711a2f67621dc2d",
+"base": "v2.28.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"e2a46393fce40bc630df3293c1ee66a596277289"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "c4727431c0e5a88de87dc16c1570bac902db7d59",
+"base": "v2.28.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"e2a46393fce40bc630df3293c1ee66a596277289"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "552f3953c0780cfd372290219c5b0796112d3ec8",
+"base": "v2.29.16",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"0951f90b5eb01eeea077a6ff2c0283bfbc251b68"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "d0132c49654c869026d4dd2af817b8ebebccabf2",
+"base": "v2.29.17",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"0951f90b5eb01eeea077a6ff2c0283bfbc251b68"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "9d5229993b641a7608bb99acb71e0562cc35ab89",
+"base": "v2.32.6",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"027cf9af163907deede09c7d236eac4386a4b0c2"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "32560fb32e2d878e49c279a2cf328353509557cd",
+"base": "v2.32.7",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"027cf9af163907deede09c7d236eac4386a4b0c2"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "8cf240526aca522a2c2c32b4fe3f376ac804970d",
+"base": "v2.33.7",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"53c25239f422e48b867fa8afe9e0cf2aed1a0241"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "e183f0792e3ad6680a1b44b208218d49aa1ab29a",
+"base": "v2.33.8",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"53c25239f422e48b867fa8afe9e0cf2aed1a0241"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "36a1a6efea4fc4c0e78885c382d3f58976406456",
+"base": "v2.34.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"6879532f9d1a3b8c0e4529e7c708e7c091e01a79"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "3a555850bf4ff0c87ae424e60dcd2f1b3c5ab91a",
+"base": "v2.34.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"6879532f9d1a3b8c0e4529e7c708e7c091e01a79"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3786",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "bc9d97a48be5cf428d2444961d97d127cf1b6ceb",
+"base": "v2.33.9",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"4d830f707fc4314741fd431e70c2ce50cd5a3108"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3792",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "47f4a076c6fff9dc0b989053aed0ac571a425b0e",
+"base": "v2.34.0",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"bf37f88c32222ad9c186482bb97338a9c9b4a93c"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3792",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "5422bac032963942e421564d5c31f0c71d61b9a1",
+"base": "v2.34.1",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"bf37f88c32222ad9c186482bb97338a9c9b4a93c"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3795",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "c9eb22ee883318b9f4912a1c10e74e6eaf932c04",
+"base": "v2.33.9",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"4d830f707fc4314741fd431e70c2ce50cd5a3108"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "997094fae1855034f1d0dc40ca44b748a9c0eb75",
+"base": "v2.63.6",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"166583db632e088e9f0adce30aec43bb9d9019f4"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "822a5a7390d3c5551b039b2a478c68cc080b79ee",
+"base": "v2.63.7",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"166583db632e088e9f0adce30aec43bb9d9019f4"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "52d2560d54058e6c00f0a8e8212b6d4fc7b24da6",
+"base": "v2.63.5",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"e07c59df0b850f5924d5b1683e8609661ddcf534"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "b895889bbb1ebd3ec6be99121688320eb05e9de5",
+"base": "v2.63.6",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"e07c59df0b850f5924d5b1683e8609661ddcf534"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "12939f39ac01fe2fc3185c489856068a5bd5fcd4",
+"base": "v2.63.16",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"883a36f02fcb69566a8628cb47f18fdc73348387"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "07cd92e134857790c9af1f7be2ea8ba4794904c7",
+"base": "v2.63.17",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"883a36f02fcb69566a8628cb47f18fdc73348387"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "09a6d0c65252c64dbe2fed2172f5743f4f8b03df",
+"base": "v0.9.4+pro",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"e8238305ef0b9ef37be3efd86a8d34bfbed5f63f"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "0a491c8c3125093b736831a409c5f96747a59015",
+"base": "v0.9.5",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"e8238305ef0b9ef37be3efd86a8d34bfbed5f63f"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "cc536e8e704151880cf5191a07a426ce0dbc60b9",
+"base": "v1.4.10",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"7eba8cfb2df4d636627c5f6e543aa9894e6ffa5b"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "9d380e55268d0636a66a82af1aadcf0df63dc22a",
+"base": "v1.4.11",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"7eba8cfb2df4d636627c5f6e543aa9894e6ffa5b"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "814d8290988928617b4463f349e7b30c3ef4b7c8",
+"base": "v1.5.6",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"4d34954bf55248f463c5490c8d337db1a65d62f3"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "05a439bddc31bc9ff0c91572256f387b1158e3ed",
+"base": "v1.5.7",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"4d34954bf55248f463c5490c8d337db1a65d62f3"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "b23f2bb4fab1a20bd205f2888106c16f6b24b445",
+"base": "v1.10.2",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"15baea5fa3e71c837c33b8bcbd8f06e0fbbc110d"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "af030ffca2a68add871351caf92d402184bd5492",
+"base": "v1.10.3",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"15baea5fa3e71c837c33b8bcbd8f06e0fbbc110d"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "f1734b4818a03b2d361bd94148e810f7720d703c",
+"base": "v1.3.5",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"63c9f96a0f52c810088eaa82ff38319bc7a5e740"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "d56e5258169aaf97e1fec899eefba8266aac3739",
+"base": "v1.3.6",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"63c9f96a0f52c810088eaa82ff38319bc7a5e740"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "eb8ef19861172884c966d48dce0266ca24f25842",
+"base": "v1.4.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"d634fd9cc8e3d02284b5e59aa7a536566ea22d19"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "2fbbcb5c54fd51df24a4135212d419f5422fa19d",
+"base": "v1.4.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"d634fd9cc8e3d02284b5e59aa7a536566ea22d19"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "77e0efba25642faf177e987a7ed44b831d892369",
+"base": "v1.3.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"18485ee9d4352ac8e8396c580b5941ccf8e5b31a"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "43516ec38da50f221ade64dc4d51142581029834",
+"base": "v1.3.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"18485ee9d4352ac8e8396c580b5941ccf8e5b31a"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "99147e424762dd0ba75124896406199aed73d571",
+"base": "v1.4.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"e0078eee0a71d61573a94c75e6efcad069d78de3"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "3b680edb36c7ddb3ff222915ee99335ec0e73eeb",
+"base": "v1.11.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"429ac62dba22997a278bc709df5ac00a5a25d83d"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "c16cfa64c717ec7bb958539a745d14da6166a4fe",
+"base": "v1.11.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"429ac62dba22997a278bc709df5ac00a5a25d83d"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "de01799cc3a43ffb0b2e084ff69f915aec6c9b0d",
+"base": "v1.7.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"dcbc59790db8d12bc256e69cc46a8123bd514fab"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "b2f155d3bccf77b07ddcbf80be072b27ffdd1dfa",
+"base": "v1.7.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"dcbc59790db8d12bc256e69cc46a8123bd514fab"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "b6783c9830aab157f6e30085ece13ac99be50388",
+"base": "v1.11.9",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"d1c0ca526007113a0f74f56eba99511b4e989287"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "cf21875c82aca485d4724fd4f4ff9e41ff46242c",
+"base": "v1.11.11",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"5415f8ae07f533623bd8169836dd7e0b933964de"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "8ad18c8bb36522e3c811b6109c8d5f7861106df4",
+"base": "v1.11.12",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"5415f8ae07f533623bd8169836dd7e0b933964de"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6158",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "5a293e767d8ce58d8d4a7256eece7b8cfe06c06e",
+"base": "v1.12.2",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"2bf1ee29a8c863175261f92cbd31a77b43c29876"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6158",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "b5ebf9baf3cfda7977c528e26b990fca0f576c14",
+"base": "v1.12.3",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"2bf1ee29a8c863175261f92cbd31a77b43c29876"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6191",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "88b0cb672117f6691e2c5934319511027a26d66b",
+"base": "v1.74.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"874a804f5289517defdd7de68b2a374837080265"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6191",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "6aab34da80254c686978bede8bd584dc17279f95",
+"base": "v1.74.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"874a804f5289517defdd7de68b2a374837080265"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6195",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "bd3075d910c38ba066c6588ce65d4a51cb6bf7b8",
+"base": "v1.74.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"015fd0eba1cb138eef081517795fed47a2873f2d"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6195",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "18e6020634d3217cfe3e977e95a6145e04bb5041",
+"base": "v1.74.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"015fd0eba1cb138eef081517795fed47a2873f2d"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6196",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "e18809b5b5f8777753cdeb57c23870231c6fef5f",
+"base": "v1.74.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"7e78929575b05d71ffcfa9f3b1066fe7682a54b6"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6457",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "7d5bd1b59bf5bdba9aea5032b5cf7c7d656f483e",
+"base": "v1.75.0",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"57842c5ee4e1407eda06a414a36510cce2db4252"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6457",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "45cdbf39972672f7af3c85d92b3c85742e6e7811",
+"base": "v1.75.1",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"57842c5ee4e1407eda06a414a36510cce2db4252"
+],
+"fix_on_line": true,
+"entry_dir": "bench/data/vulndb"
+}
+]

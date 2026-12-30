@@ -1,0 +1,308 @@
+[
+[
+"CosmWasm_wasmd",
+"GO-2024-3081",
+"v0.53.0",
+"no tag pair"
+],
+[
+"CosmWasm_wasmd",
+"GO-2024-3082",
+"v0.53.0",
+"no tag pair"
+],
+[
+"CosmWasm_wasmd",
+"GO-2024-3319",
+"v0.53.2",
+"no fix commit"
+],
+[
+"CosmWasm_wasmd",
+"GO-2025-3755",
+"v0.53.3",
+"no fix commit"
+],
+[
+"CosmWasm_wasmd",
+"GO-2025-3755",
+"v0.54.1",
+"no fix commit"
+],
+[
+"CosmWasm_wasmd",
+"GO-2025-3755",
+"v0.60.1",
+"no fix commit"
+],
+[
+"cometbft_cometbft",
+"GO-2023-1882",
+"v0.37.2",
+"no fix commit"
+],
+[
+"cometbft_cometbft",
+"GO-2023-1883",
+"v0.37.2",
+"no fix commit"
+],
+[
+"cometbft_cometbft",
+"GO-2024-2471",
+"v0.38.3",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2024-2951",
+"v0.37.7",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2024-2951",
+"v0.38.8",
+"made ['safe'] from 2 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2024-3112",
+"v0.37.11",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2024-3112",
+"v0.38.12",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2024-3259",
+"v0.38.15",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2025-3442",
+"v0.38.17",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2025-3443",
+"v0.38.17",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2025-4025",
+"v0.37.16",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2025-4025",
+"v0.38.19",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2026-4361",
+"v0.37.18",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"cometbft_cometbft",
+"GO-2026-4361",
+"v0.38.21",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2023-1861",
+"v0.46.13",
+"no fix commit"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2023-1861",
+"v0.47.3",
+"no fix commit"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2571",
+"v0.47.9",
+"made ['safe'] from 0 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2571",
+"v0.50.4",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2572",
+"v0.47.9",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2572",
+"v0.50.4",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2584",
+"v0.47.10",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2584",
+"v0.50.5",
+"made ['safe'] from 1 line commits / 2 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-2638",
+"v0.50.5",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-3339",
+"v0.47.15",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2024-3339",
+"v0.50.11",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2025-3476",
+"v0.47.16-ics-lsm",
+"made [] from 0 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2025-3476",
+"v0.50.12",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2025-3516",
+"v0.47.17",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2025-3516",
+"v0.50.13",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2025-3803",
+"v0.50.14",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cosmos_cosmos-sdk",
+"GO-2025-3803",
+"v0.53.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cosmos_evm",
+"GHSA-7g4w-cg88-2cq2",
+"v0.6.2",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cosmos_evm",
+"GHSA-7g4w-cg88-2cq2",
+"v0.7.2",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"cosmos_evm",
+"GO-2025-4041",
+"v0.3.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_evm",
+"GO-2025-4041",
+"v0.4.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cosmos_evm",
+"GO-2026-4677",
+"v0.6.0",
+"no tag pair"
+],
+[
+"cosmos_ibc-go",
+"GO-2023-1860",
+"v4.1.3",
+"no fix commit"
+],
+[
+"cosmos_ibc-go",
+"GO-2023-1860",
+"v4.2.2",
+"no fix commit"
+],
+[
+"cosmos_ibc-go",
+"GO-2023-1860",
+"v4.4.1",
+"no fix commit"
+],
+[
+"cosmos_ibc-go",
+"GO-2023-1860",
+"v5.3.1",
+"no fix commit"
+],
+[
+"cosmos_ibc-go",
+"GO-2023-1860",
+"v6.1.1",
+"no fix commit"
+],
+[
+"cosmos_ibc-go",
+"GO-2024-2694",
+"v6.3.0",
+"no tag pair"
+],
+[
+"cosmos_ibc-go",
+"GO-2024-2694",
+"v7.4.0",
+"no tag pair"
+],
+[
+"cosmos_ibc-go",
+"GO-2024-2694",
+"v8.2.0",
+"no tag pair"
+],
+[
+"cosmos_ibc-go",
+"GO-2025-3494",
+"v7.9.2",
+"made ['vuln'] from 0 line commits / 2 fix commits"
+]
+]

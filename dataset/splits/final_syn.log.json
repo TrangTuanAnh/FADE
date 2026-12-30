@@ -1,0 +1,1286 @@
+[
+[
+"IBAX-io_go-ibax",
+"GO-2024-2759",
+"v1.4.2",
+"no tag pair"
+],
+[
+"IBAX-io_go-ibax",
+"GO-2024-2770",
+"v1.4.2",
+"no tag pair"
+],
+[
+"IBAX-io_go-ibax",
+"GO-2024-2775",
+"v1.4.2",
+"no tag pair"
+],
+[
+"IBAX-io_go-ibax",
+"GO-2024-2777",
+"v1.4.2",
+"no tag pair"
+],
+[
+"IBAX-io_go-ibax",
+"GO-2024-2783",
+"v1.4.2",
+"no tag pair"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0304",
+"v2.1.9",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0304",
+"v2.2.4",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0498",
+"v2.1.16",
+"made ['safe', 'vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0498",
+"v2.2.10",
+"made ['safe', 'vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0498",
+"v2.3.5",
+"made ['safe', 'vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0498",
+"v2.4.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0499",
+"v2.1.16",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0499",
+"v2.2.10",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0499",
+"v2.3.5",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0499",
+"v2.4.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2022-0882",
+"v1.5.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1548",
+"v2.6.1",
+"no fix commit"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1577",
+"v2.3.17",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1577",
+"v2.4.23",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1577",
+"v2.5.11",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1577",
+"v2.6.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1670",
+"v2.4.28",
+"made [] from 0 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1670",
+"v2.5.16",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-1670",
+"v2.6.7",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-2049",
+"v2.6.15",
+"made ['safe', 'vuln'] from 2 line commits / 3 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-2049",
+"v2.7.14",
+"made ['safe', 'vuln'] from 2 line commits / 3 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2023-2049",
+"v2.8.3",
+"made ['safe', 'vuln'] from 2 line commits / 3 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2024-2646",
+"v2.10.3",
+"fix touches no non-test go file"
+],
+[
+"argoproj_argo-cd",
+"GO-2024-2646",
+"v2.8.12",
+"fix touches no non-test go file"
+],
+[
+"argoproj_argo-cd",
+"GO-2024-2646",
+"v2.9.8",
+"fix touches no non-test go file"
+],
+[
+"argoproj_argo-cd",
+"GO-2024-2898",
+"v2.10.12",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2024-2898",
+"v2.11.3",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2024-2898",
+"v2.9.17",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-cd",
+"GO-2025-3433",
+"v2.11.13",
+"fix touches no non-test go file"
+],
+[
+"argoproj_argo-cd",
+"GO-2025-3433",
+"v2.12.10",
+"fix touches no non-test go file"
+],
+[
+"argoproj_argo-cd",
+"GO-2025-3433",
+"v2.13.4",
+"fix touches no non-test go file"
+],
+[
+"argoproj_argo-cd",
+"GO-2026-5418",
+"v3.2.12",
+"no fix commit"
+],
+[
+"argoproj_argo-cd",
+"GO-2026-5418",
+"v3.3.10",
+"no fix commit"
+],
+[
+"argoproj_argo-cd",
+"GO-2026-5418",
+"v3.4.2",
+"no fix commit"
+],
+[
+"babylonlabs-io_babylon",
+"GO-2025-4211",
+"v4.2.0",
+"no tag pair"
+],
+[
+"babylonlabs-io_babylon",
+"GO-2025-4214",
+"v4.2.0",
+"no tag pair"
+],
+[
+"bnb-chain_tss-lib",
+"GO-2023-1732",
+"v1.3.6-0.20230324145555-bb6fb30bd3eb",
+"no tag pair"
+],
+[
+"bnb-chain_tss-lib",
+"GO-2023-1733",
+"v1.3.6-0.20230324145555-bb6fb30bd3eb",
+"no tag pair"
+],
+[
+"bnb-chain_tss-lib",
+"GO-2023-1904",
+"v1.3.6-0.20230324145555-bb6fb30bd3eb",
+"no tag pair"
+],
+[
+"btcsuite_btcd",
+"GO-2022-1098",
+"v0.23.2",
+"no fix commit"
+],
+[
+"btcsuite_btcd",
+"GO-2024-2818",
+"v0.24.0",
+"no tag pair"
+],
+[
+"btcsuite_btcd",
+"GO-2024-3189",
+"v0.24.2-beta.rc1",
+"made ['safe'] from 0 line commits / 1 fix commits"
+],
+[
+"caddyserver_caddy",
+"GO-2023-1567",
+"v2.5.0-beta.1",
+"no tag pair"
+],
+[
+"caddyserver_caddy",
+"GO-2026-4535",
+"v2.11.1",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-4536",
+"v2.11.1",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-4537",
+"v2.11.1",
+"made [] from 0 line commits / 1 fix commits"
+],
+[
+"caddyserver_caddy",
+"GO-2026-4538",
+"v2.11.1",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"caddyserver_caddy",
+"GO-2026-4639",
+"v2.11.2",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-4644",
+"v2.11.2",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-5408",
+"v2.11.3",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-5595",
+"v2.11.4",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-5660",
+"v2.11.4",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-5730",
+"v2.11.3",
+"no fix commit"
+],
+[
+"caddyserver_caddy",
+"GO-2026-6512",
+"v2.11.4",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"cheqd_cheqd-node",
+"GO-2022-1066",
+"v0.6.9",
+"no fix commit"
+],
+[
+"consensys_gnark",
+"GO-2023-2098",
+"v0.9.0",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"consensys_gnark",
+"GO-2023-2333",
+"v0.9.2-0.20231110170422-f528807119e9",
+"no tag pair"
+],
+[
+"containerd_containerd",
+"GO-2022-0360",
+"v1.4.12",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0360",
+"v1.5.8",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0784",
+"v1.3.9",
+"made ['safe', 'vuln'] from 2 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0784",
+"v1.4.3",
+"made ['safe', 'vuln'] from 2 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0803",
+"v1.2.14",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0921",
+"v1.4.8",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0921",
+"v1.5.4",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0938",
+"v1.4.11",
+"made ['safe', 'vuln'] from 2 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2022-0938",
+"v1.5.7",
+"made ['safe', 'vuln'] from 2 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2023-1573",
+"v1.5.18",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2023-1573",
+"v1.6.18",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2023-2412",
+"v1.6.26",
+"made ['safe', 'vuln'] from 2 line commits / 2 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2023-2412",
+"v1.7.11",
+"made ['safe', 'vuln'] from 2 line commits / 2 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-3528",
+"v1.6.38",
+"made ['safe', 'vuln'] from 1 line commits / 3 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-3528",
+"v1.7.27",
+"made ['safe', 'vuln'] from 1 line commits / 3 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-3528",
+"v2.0.4",
+"made ['safe', 'vuln'] from 1 line commits / 3 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-4108",
+"v1.7.29",
+"made [] from 0 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-4108",
+"v2.0.7",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-4108",
+"v2.1.5",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2025-4108",
+"v2.2.0",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"containerd_containerd",
+"GO-2026-5064",
+"v2.1.9",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5064",
+"v2.2.5",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5064",
+"v2.3.2",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5338",
+"v2.1.9",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5338",
+"v2.2.5",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5338",
+"v2.3.2",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5378",
+"v1.7.32",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5378",
+"v2.0.9",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5378",
+"v2.2.4",
+"no fix commit"
+],
+[
+"containerd_containerd",
+"GO-2026-5378",
+"v2.3.1",
+"no fix commit"
+],
+[
+"crypto-org-chain_cronos",
+"GO-2022-0760",
+"v0.7.1-rc2",
+"no fix commit"
+],
+[
+"crypto-org-chain_cronos",
+"GO-2022-0829",
+"v0.8.0",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"drakkan_sftpgo",
+"GO-2022-0964",
+"v2.3.4",
+"no fix commit"
+],
+[
+"drakkan_sftpgo",
+"GO-2022-1015",
+"v2.3.5",
+"fix touches no non-test go file"
+],
+[
+"drakkan_sftpgo",
+"GO-2024-2940",
+"v2.6.1",
+"made ['safe', 'vuln'] from 2 line commits / 2 fix commits"
+],
+[
+"drakkan_sftpgo",
+"GO-2024-3283",
+"v2.6.3",
+"made ['safe', 'vuln'] from 3 line commits / 2 fix commits"
+],
+[
+"drakkan_sftpgo",
+"GO-2024-3300",
+"v2.6.4",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"drakkan_sftpgo",
+"GO-2025-3458",
+"v2.6.5",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"drakkan_sftpgo",
+"GO-2026-4697",
+"v2.7.1",
+"no fix commit"
+],
+[
+"drakkan_sftpgo",
+"GO-2026-4699",
+"v2.7.1",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"drakkan_sftpgo",
+"GO-2026-5900",
+"v2.7.3",
+"no fix commit"
+],
+[
+"drakkan_sftpgo",
+"GO-2026-5902",
+"v2.7.3",
+"no fix commit"
+],
+[
+"ethereum_go-ethereum",
+"GO-2021-0063",
+"v1.9.25",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2021-0075",
+"v1.8.11",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2021-0105",
+"v1.9.20",
+"made [] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2022-0392",
+"v1.9.24",
+"no fix commit"
+],
+[
+"ethereum_go-ethereum",
+"GO-2022-0775",
+"v1.9.24",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2022-0871",
+"v1.8.14",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2023-2046",
+"v1.12.1",
+"no fix commit"
+],
+[
+"ethereum_go-ethereum",
+"GO-2024-2819",
+"v1.13.15",
+"no fix commit"
+],
+[
+"ethereum_go-ethereum",
+"GO-2026-4315",
+"v1.16.8",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2026-4507",
+"v1.16.9",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"ethereum_go-ethereum",
+"GO-2026-4508",
+"v1.17.0",
+"no tag pair"
+],
+[
+"ethereum_go-ethereum",
+"GO-2026-4511",
+"v1.16.9",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"evmos_evmos",
+"GO-2022-0348",
+"v2.0.1",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"evmos_evmos",
+"GO-2024-2715",
+"v17.0.0",
+"no tag pair"
+],
+[
+"evmos_evmos",
+"GO-2024-2891",
+"v18.0.0",
+"no tag pair"
+],
+[
+"evmos_evmos",
+"GO-2024-2926",
+"v18.0.0",
+"no tag pair"
+],
+[
+"evmos_evmos",
+"GO-2024-2927",
+"v18.0.0",
+"no tag pair"
+],
+[
+"kava-labs_kava",
+"GO-2022-0760",
+"v0.18.0",
+"no tag pair"
+],
+[
+"klever-io_klever-go",
+"GO-2026-5204",
+"v1.7.17",
+"made ['safe', 'vuln'] from 2 line commits / 2 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-5379",
+"v1.7.18",
+"no fix commit"
+],
+[
+"klever-io_klever-go",
+"GO-2026-5424",
+"v1.7.18",
+"no fix commit"
+],
+[
+"klever-io_klever-go",
+"GO-2026-5461",
+"v1.7.17",
+"made ['safe', 'vuln'] from 2 line commits / 2 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-5685",
+"v1.7.18",
+"no fix commit"
+],
+[
+"klever-io_klever-go",
+"GO-2026-5686",
+"v1.7.18",
+"no fix commit"
+],
+[
+"klever-io_klever-go",
+"GO-2026-6310",
+"v1.7.19",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-6330",
+"v1.7.19",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-6581",
+"v1.7.20",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-6582",
+"v1.7.20",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-6583",
+"v1.7.20",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"klever-io_klever-go",
+"GO-2026-6586",
+"v1.7.20",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"multiversx_mx-chain-go",
+"GO-2022-0970",
+"v1.3.34",
+"fix touches no non-test go file"
+],
+[
+"multiversx_mx-chain-go",
+"GO-2022-0971",
+"v1.3.35",
+"no fix commit"
+],
+[
+"multiversx_mx-chain-go",
+"GO-2022-1200",
+"v1.3.50",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"multiversx_mx-chain-go",
+"GO-2023-1806",
+"v1.4.16",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"multiversx_mx-chain-go",
+"GO-2023-1912",
+"v1.4.17",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"nats-io_nats-server",
+"GO-2022-0307",
+"v2.7.2",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2022-0351",
+"v2.7.4",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2022-0398",
+"v2.2.0",
+"no tag pair"
+],
+[
+"nats-io_nats-server",
+"GO-2022-0852",
+"v2.2.0",
+"no tag pair"
+],
+[
+"nats-io_nats-server",
+"GO-2022-0855",
+"v2.2.0",
+"no tag pair"
+],
+[
+"nats-io_nats-server",
+"GO-2024-2850",
+"v2.2.3",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"nats-io_nats-server",
+"GO-2024-2980",
+"v2.8.2",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4826",
+"v2.11.15",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4826",
+"v2.12.6",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4827",
+"v2.11.15",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4827",
+"v2.12.6",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4828",
+"v2.11.15",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4828",
+"v2.12.6",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4832",
+"v2.11.15",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4832",
+"v2.12.6",
+"no fix commit"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4836",
+"v2.11.15",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"nats-io_nats-server",
+"GO-2026-4836",
+"v2.12.6",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2022-1080",
+"v0.2.4",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2022-1081",
+"v0.2.4",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2022-1099",
+"v0.2.5",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2024-2477",
+"v1.4.3",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2024-2729",
+"v1.5.3",
+"made [] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2025-3707",
+"v1.8.13",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2026-4446",
+"v1.11.3",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"openfga_openfga",
+"GO-2026-5170",
+"v1.14.0",
+"no tag pair"
+],
+[
+"openfga_openfga",
+"GO-2026-5322",
+"v1.18.0",
+"no tag pair"
+],
+[
+"openfga_openfga",
+"GO-2026-5423",
+"v1.18.0",
+"no tag pair"
+],
+[
+"openfga_openfga",
+"GO-2026-5483",
+"v1.14.0",
+"no tag pair"
+],
+[
+"openfga_openfga",
+"GO-2026-6488",
+"v1.18.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"quic-go_quic-go",
+"GO-2023-2160",
+"v0.37.3",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"quic-go_quic-go",
+"GO-2024-2459",
+"v0.37.7",
+"made ['safe', 'vuln'] from 2 line commits / 8 fix commits"
+],
+[
+"quic-go_quic-go",
+"GO-2024-2459",
+"v0.38.2",
+"made ['safe', 'vuln'] from 2 line commits / 8 fix commits"
+],
+[
+"quic-go_quic-go",
+"GO-2024-2459",
+"v0.39.4",
+"made ['safe', 'vuln'] from 2 line commits / 8 fix commits"
+],
+[
+"quic-go_quic-go",
+"GO-2024-3302",
+"v0.48.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"quic-go_quic-go",
+"GO-2025-4233",
+"v0.57.0",
+"no tag pair"
+],
+[
+"traefik_traefik",
+"GO-2023-1950",
+"v1.6.6",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2023-2377",
+"v2.10.6",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2023-2377",
+"v3.0.0-beta5",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2024-2722",
+"v2.11.2",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2024-2722",
+"v3.0.0-rc5",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2025-3719",
+"v2.11.25",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2025-3719",
+"v3.4.1",
+"made [] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-4594",
+"v2.11.38",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-4594",
+"v3.6.9",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5163",
+"v2.11.43",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5163",
+"v3.6.14",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5163",
+"v3.7.0-rc.2",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5277",
+"v2.11.46",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5277",
+"v3.6.17",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5277",
+"v3.7.1",
+"no fix commit"
+],
+[
+"traefik_traefik",
+"GO-2026-5760",
+"v2.11.43",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-5760",
+"v3.6.14",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-5760",
+"v3.7.0-rc.2",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6203",
+"v2.11.54",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6203",
+"v3.6.25",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6203",
+"v3.7.10",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6211",
+"v2.11.51",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6211",
+"v3.6.22",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6211",
+"v3.7.6",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6454",
+"v2.11.56",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6454",
+"v3.7.12",
+"made [] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6465",
+"v2.11.57",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"traefik_traefik",
+"GO-2026-6465",
+"v3.7.13",
+"made [] from 1 line commits / 1 fix commits"
+],
+[
+"usememos_memos",
+"GO-2022-1189",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2022-1191",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2022-1192",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2022-1205",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2022-1216",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2022-1217",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2022-1218",
+"v0.9.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2023-1462",
+"v0.10.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2023-2036",
+"v0.13.2",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"usememos_memos",
+"GO-2023-2065",
+"v0.15.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"usememos_memos",
+"GO-2024-3046",
+"v0.22.0",
+"no tag pair"
+],
+[
+"usememos_memos",
+"GO-2025-4216",
+"v0.25.3",
+"made ['safe'] from 1 line commits / 1 fix commits"
+]
+]

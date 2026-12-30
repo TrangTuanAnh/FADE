@@ -1,0 +1,716 @@
+[
+[
+"argoproj_argo-workflows",
+"GO-2022-0388",
+"v3.0.9",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2022-0388",
+"v3.1.6",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2022-0928",
+"v3.1.6",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2024-3226",
+"v3.6.0-rc2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2024-3303",
+"v3.5.13",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2024-3303",
+"v3.6.2",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2025-4023",
+"v3.6.12",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2025-4023",
+"v3.7.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2025-4223",
+"v3.6.14",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2025-4223",
+"v3.7.5",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-4350",
+"v3.6.17",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-4350",
+"v3.7.8",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-4678",
+"v3.7.11",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-4678",
+"v4.0.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-4681",
+"v3.7.11",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-4681",
+"v4.0.2",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-5148",
+"v3.7.14",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-5148",
+"v4.0.5",
+"no fix commit"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-5751",
+"v4.0.5",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-6223",
+"v3.7.15",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"argoproj_argo-workflows",
+"GO-2026-6223",
+"v4.0.6",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"authzed_spicedb",
+"GO-2023-1871",
+"v1.22.2",
+"no fix commit"
+],
+[
+"authzed_spicedb",
+"GO-2023-2166",
+"v1.27.0-rc1",
+"no tag pair"
+],
+[
+"authzed_spicedb",
+"GO-2024-2597",
+"v1.29.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"authzed_spicedb",
+"GO-2024-3131",
+"v1.35.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"authzed_spicedb",
+"GO-2024-3200",
+"v1.37.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"authzed_spicedb",
+"GO-2025-3744",
+"v1.44.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"authzed_spicedb",
+"GO-2025-4120",
+"v1.45.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"authzed_spicedb",
+"GO-2026-4465",
+"v1.49.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-4284",
+"v1.28.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-4310",
+"v1.28.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-4333",
+"v1.28.3",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-4345",
+"v1.28.3",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-4558",
+"v1.29.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-5446",
+"v1.30.0",
+"no tag pair"
+],
+[
+"axllent_mailpit",
+"GO-2026-5599",
+"v1.30.0",
+"no tag pair"
+],
+[
+"axllent_mailpit",
+"GO-2026-5688",
+"v1.30.2",
+"no fix commit"
+],
+[
+"axllent_mailpit",
+"GO-2026-5689",
+"v1.30.0",
+"no tag pair"
+],
+[
+"axllent_mailpit",
+"GO-2026-5868",
+"v1.30.1",
+"no fix commit"
+],
+[
+"axllent_mailpit",
+"GO-2026-6271",
+"v1.30.6",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"axllent_mailpit",
+"GO-2026-6359",
+"v1.30.4",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"coredns_coredns",
+"GO-2022-0368",
+"v1.6.6",
+"no fix commit"
+],
+[
+"coredns_coredns",
+"GO-2024-2785",
+"v1.11.2",
+"no tag pair"
+],
+[
+"coredns_coredns",
+"GO-2024-3130",
+"v1.11.0",
+"no tag pair"
+],
+[
+"coredns_coredns",
+"GO-2024-3134",
+"v1.11.0",
+"no tag pair"
+],
+[
+"coredns_coredns",
+"GO-2025-3743",
+"v1.12.2",
+"made ['vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"coredns_coredns",
+"GO-2025-3942",
+"v1.12.4",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"coredns_coredns",
+"GO-2026-4630",
+"v1.14.2",
+"no fix commit"
+],
+[
+"coredns_coredns",
+"GO-2026-4635",
+"v1.14.2",
+"no fix commit"
+],
+[
+"coredns_coredns",
+"GO-2026-5164",
+"v1.14.3",
+"no fix commit"
+],
+[
+"coredns_coredns",
+"GO-2026-5667",
+"v1.14.3",
+"no fix commit"
+],
+[
+"coredns_coredns",
+"GO-2026-6506",
+"v1.14.7",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"coredns_coredns",
+"GO-2026-6507",
+"v1.14.7",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2021-0108",
+"v1.12.6",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2023-2052",
+"v2.49.2-0.20230906112033-b8c9ede6efa2",
+"no tag pair"
+],
+[
+"gofiber_fiber",
+"GO-2024-2574",
+"v2.52.1",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2024-2959",
+"v2.52.5",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2025-3706",
+"v2.52.7",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2025-3845",
+"v2.52.9",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2026-4471",
+"v2.52.11",
+"made ['safe'] from 1 line commits / 1 fix commits"
+],
+[
+"gofiber_fiber",
+"GO-2026-4543",
+"v2.52.12",
+"no fix commit"
+],
+[
+"gofiber_fiber",
+"GO-2026-5585",
+"v2.52.13",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2022-0593",
+"v1.10.2",
+"made ['safe', 'vuln'] from 1 line commits / 3 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2022-0593",
+"v1.8.15",
+"made ['safe', 'vuln'] from 1 line commits / 3 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2022-0593",
+"v1.9.9",
+"made ['safe', 'vuln'] from 1 line commits / 3 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2022-0861",
+"v1.6.6",
+"made ['safe'] from 0 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2022-0861",
+"v1.7.4",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2022-0894",
+"v1.10.1",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2022-1029",
+"v1.11.9",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2022-1029",
+"v1.12.5",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2022-1029",
+"v1.13.2",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2023-1851",
+"v1.7.14",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2023-1851",
+"v1.8.10",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2023-1851",
+"v1.9.5",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2023-1853",
+"v1.4.4",
+"made [] from 1 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2024-2501",
+"v1.7.9",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2024-2501",
+"v1.8.5",
+"no fix commit"
+],
+[
+"hashicorp_consul",
+"GO-2024-2505",
+"v1.6.10",
+"made [] from 0 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2024-2505",
+"v1.7.10",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2024-2505",
+"v1.8.6",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2024-3242",
+"v1.20.0",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2024-3243",
+"v1.20.1",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2025-4081",
+"v1.22.0",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"hashicorp_consul",
+"GO-2026-4690",
+"v1.22.5",
+"no fix commit"
+],
+[
+"kyverno_kyverno",
+"GO-2022-1180",
+"v1.8.5",
+"no fix commit"
+],
+[
+"kyverno_kyverno",
+"GO-2023-1801",
+"v1.9.4",
+"no fix commit"
+],
+[
+"kyverno_kyverno",
+"GO-2023-1819",
+"v1.10.0",
+"no fix commit"
+],
+[
+"kyverno_kyverno",
+"GO-2023-2336",
+"v1.5.0-rc1.0.20230918070231-fec2992e3f9f",
+"no tag pair"
+],
+[
+"kyverno_kyverno",
+"GO-2023-2338",
+"v1.5.0-rc1.0.20230918070231-fec2992e3f9f",
+"no tag pair"
+],
+[
+"kyverno_kyverno",
+"GO-2023-2340",
+"v1.10.5",
+"no fix commit"
+],
+[
+"kyverno_kyverno",
+"GO-2025-3652",
+"v1.13.5",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2025-3652",
+"v1.14.0",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2026-4381",
+"v1.15.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2026-4381",
+"v1.16.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2026-4382",
+"v1.15.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2026-4382",
+"v1.16.3",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2026-5351",
+"v1.17.0",
+"made ['safe'] from 0 line commits / 3 fix commits"
+],
+[
+"kyverno_kyverno",
+"GO-2026-5621",
+"v1.17.0",
+"no fix commit"
+],
+[
+"kyverno_kyverno",
+"GO-2026-6296",
+"v1.18.2",
+"made ['safe', 'vuln'] from 1 line commits / 2 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2021-0070",
+"v0.1.0",
+"no tag pair"
+],
+[
+"opencontainers_runc",
+"GO-2022-0274",
+"v1.1.0",
+"made ['vuln'] from 0 line commits / 1 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2022-0396",
+"v1.0.0-rc91",
+"no fix commit"
+],
+[
+"opencontainers_runc",
+"GO-2022-0452",
+"v1.1.2",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2022-0835",
+"v1.0.0-rc3",
+"made ['vuln'] from 3 line commits / 1 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2023-1627",
+"v1.1.5",
+"no fix commit"
+],
+[
+"opencontainers_runc",
+"GO-2023-1682",
+"v1.1.5",
+"made ['safe', 'vuln'] from 1 line commits / 1 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2024-2491",
+"v1.1.12",
+"made [] from 0 line commits / 1 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4096",
+"v1.2.8",
+"made [] from 4 line commits / 4 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4096",
+"v1.3.3",
+"made [] from 4 line commits / 4 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4096",
+"v1.4.0-rc.3",
+"made [] from 4 line commits / 4 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4097",
+"v1.2.8",
+"made [] from 7 line commits / 8 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4097",
+"v1.3.3",
+"made [] from 8 line commits / 8 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4097",
+"v1.4.0-rc.3",
+"made [] from 8 line commits / 8 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4098",
+"v1.2.8",
+"made [] from 18 line commits / 16 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4098",
+"v1.3.3",
+"made [] from 18 line commits / 16 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2025-4098",
+"v1.4.0-rc.3",
+"made [] from 18 line commits / 16 fix commits"
+],
+[
+"opencontainers_runc",
+"GO-2026-5761",
+"v1.3.6",
+"no fix commit"
+],
+[
+"opencontainers_runc",
+"GO-2026-5761",
+"v1.4.3",
+"no fix commit"
+],
+[
+"opencontainers_runc",
+"GO-2026-5761",
+"v1.5.0-rc.3",
+"no fix commit"
+]
+]

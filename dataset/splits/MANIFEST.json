@@ -1,0 +1,234 @@
+{
+ "built": "2026-10-10T21:48:45",
+ "pool_sha256": "15841c75564fe9a2751063b4f07a683e6c6e64e5f171a6c9ef3db24f5a185021",
+ "repos": {
+  "IBAX-io_go-ibax": {
+   "advisories_with_items": 5,
+   "kept": 5,
+   "items": 5,
+   "tags": 2
+  },
+  "argoproj_argo-cd": {
+   "advisories_with_items": 50,
+   "kept": 12,
+   "items": 165,
+   "tags": 598
+  },
+  "argoproj_argo-workflows": {
+   "advisories_with_items": 18,
+   "kept": 12,
+   "items": 111,
+   "tags": 401
+  },
+  "authzed_spicedb": {
+   "advisories_with_items": 8,
+   "kept": 8,
+   "items": 14,
+   "tags": 128
+  },
+  "axllent_mailpit": {
+   "advisories_with_items": 15,
+   "kept": 12,
+   "items": 42,
+   "tags": 169
+  },
+  "babylonlabs-io_babylon": {
+   "advisories_with_items": 2,
+   "kept": 2,
+   "items": 6,
+   "tags": 125
+  },
+  "bnb-chain_tss-lib": {
+   "advisories_with_items": 3,
+   "kept": 3,
+   "items": 9,
+   "tags": 13
+  },
+  "btcsuite_btcd": {
+   "advisories_with_items": 3,
+   "kept": 3,
+   "items": 5,
+   "tags": 21
+  },
+  "caddyserver_caddy": {
+   "advisories_with_items": 17,
+   "kept": 12,
+   "items": 51,
+   "tags": 151
+  },
+  "cheqd_cheqd-node": {
+   "advisories_with_items": 1,
+   "kept": 1,
+   "items": 4,
+   "tags": 284
+  },
+  "consensys_gnark": {
+   "advisories_with_items": 2,
+   "kept": 2,
+   "items": 2,
+   "tags": 40
+  },
+  "containerd_containerd": {
+   "advisories_with_items": 26,
+   "kept": 12,
+   "items": 150,
+   "tags": 299
+  },
+  "coredns_coredns": {
+   "advisories_with_items": 16,
+   "kept": 12,
+   "items": 45,
+   "tags": 74
+  },
+  "crypto-org-chain_cronos": {
+   "advisories_with_items": 2,
+   "kept": 2,
+   "items": 4,
+   "tags": 130
+  },
+  "drakkan_sftpgo": {
+   "advisories_with_items": 10,
+   "kept": 10,
+   "items": 40,
+   "tags": 52
+  },
+  "ethereum_go-ethereum": {
+   "advisories_with_items": 19,
+   "kept": 12,
+   "items": 46,
+   "tags": 247
+  },
+  "evmos_evmos": {
+   "advisories_with_items": 5,
+   "kept": 5,
+   "items": 5,
+   "tags": 108
+  },
+  "gofiber_fiber": {
+   "advisories_with_items": 9,
+   "kept": 9,
+   "items": 40,
+   "tags": 147
+  },
+  "hashicorp_consul": {
+   "advisories_with_items": 32,
+   "kept": 12,
+   "items": 105,
+   "tags": 301
+  },
+  "kava-labs_kava": {
+   "advisories_with_items": 1,
+   "kept": 1,
+   "items": 2,
+   "tags": 135
+  },
+  "klever-io_klever-go": {
+   "advisories_with_items": 16,
+   "kept": 12,
+   "items": 60,
+   "tags": 11
+  },
+  "kyverno_kyverno": {
+   "advisories_with_items": 23,
+   "kept": 12,
+   "items": 41,
+   "tags": 307
+  },
+  "multiversx_mx-chain-go": {
+   "advisories_with_items": 5,
+   "kept": 5,
+   "items": 26,
+   "tags": 523
+  },
+  "nats-io_nats-server": {
+   "advisories_with_items": 24,
+   "kept": 12,
+   "items": 78,
+   "tags": 312
+  },
+  "opencontainers_runc": {
+   "advisories_with_items": 17,
+   "kept": 12,
+   "items": 76,
+   "tags": 84
+  },
+  "openfga_openfga": {
+   "advisories_with_items": 25,
+   "kept": 12,
+   "items": 41,
+   "tags": 123
+  },
+  "quic-go_quic-go": {
+   "advisories_with_items": 4,
+   "kept": 4,
+   "items": 14,
+   "tags": 131
+  },
+  "traefik_traefik": {
+   "advisories_with_items": 65,
+   "kept": 12,
+   "items": 134,
+   "tags": 496
+  },
+  "usememos_memos": {
+   "advisories_with_items": 27,
+   "kept": 12,
+   "items": 17,
+   "tags": 99
+  }
+ },
+ "gate_repos": [
+  "argoproj_argo-workflows",
+  "authzed_spicedb",
+  "axllent_mailpit",
+  "coredns_coredns",
+  "gofiber_fiber",
+  "hashicorp_consul",
+  "kyverno_kyverno",
+  "opencontainers_runc"
+ ],
+ "final_repos": [
+  "IBAX-io_go-ibax",
+  "argoproj_argo-cd",
+  "babylonlabs-io_babylon",
+  "bnb-chain_tss-lib",
+  "btcsuite_btcd",
+  "caddyserver_caddy",
+  "cheqd_cheqd-node",
+  "consensys_gnark",
+  "containerd_containerd",
+  "crypto-org-chain_cronos",
+  "drakkan_sftpgo",
+  "ethereum_go-ethereum",
+  "evmos_evmos",
+  "kava-labs_kava",
+  "klever-io_klever-go",
+  "multiversx_mx-chain-go",
+  "nats-io_nats-server",
+  "openfga_openfga",
+  "quic-go_quic-go",
+  "traefik_traefik",
+  "usememos_memos"
+ ],
+ "dev": {
+  "items": 204,
+  "advisories": 29,
+  "vuln": 96,
+  "safe": 108,
+  "sha256": "3f36e1ddde242f39056d1716a18008609265945e3d7b4e2a9a9ba873c56af5ff"
+ },
+ "gate": {
+  "items": 474,
+  "advisories": 89,
+  "vuln": 205,
+  "safe": 269,
+  "sha256": "bd00906f3b8cf66f92a33b7fae2e3561554a020bc5ea95d9c828386b6e7a2153"
+ },
+ "final": {
+  "items": 864,
+  "advisories": 151,
+  "vuln": 418,
+  "safe": 446,
+  "sha256": "e2eadec27b275836561b6ddfc77337116b2dcfb4d55623c1e73b1164f0a9dd04"
+ }
+}

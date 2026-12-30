@@ -1,0 +1,43 @@
+{
+ "_doc": "Predeclared repository pool for the external silver benchmarks (written 2026-10-10, before any candidate was evaluated). 'general' repos are split at random (seed below) into gate and final; every 'chain' repo goes to final. Module paths are taken from the Go vulndb snapshot; only repo-root modules (path == repo or repo/vN) are used because sub-module tags are path-prefixed.",
+ "seed": 20261010,
+ "max_advisories_per_repo": 12,
+ "per_side": 3,
+ "vulndb_snapshot": "2026-10-08T22:31:09Z",
+ "general": {
+  "argoproj/argo-cd": [],
+  "traefik/traefik": [],
+  "containerd/containerd": [],
+  "opencontainers/runc": [],
+  "nats-io/nats-server": [],
+  "argoproj/argo-workflows": [],
+  "openfga/openfga": [],
+  "kyverno/kyverno": [],
+  "quic-go/quic-go": [],
+  "caddyserver/caddy": [],
+  "coredns/coredns": [],
+  "usememos/memos": [],
+  "authzed/spicedb": [],
+  "gofiber/fiber": [],
+  "axllent/mailpit": [],
+  "drakkan/sftpgo": [],
+  "hashicorp/consul": []
+ },
+ "chain": {
+  "ethereum/go-ethereum": [],
+  "klever-io/klever-go": [],
+  "evmos/evmos": ["tharsis/evmos"],
+  "babylonlabs-io/babylon": [],
+  "cheqd/cheqd-node": [],
+  "crypto-org-chain/cronos": [],
+  "cosmos/interchain-security": [],
+  "kava-labs/kava": [],
+  "ixofoundation/ixo-blockchain": [],
+  "bnb-chain/tss-lib": ["binance-chain/tss-lib"],
+  "consensys/gnark": [],
+  "btcsuite/btcd": [],
+  "lightningnetwork/lnd": [],
+  "IBAX-io/go-ibax": [],
+  "multiversx/mx-chain-go": ["ElrondNetwork/elrond-go"]
+ }
+}

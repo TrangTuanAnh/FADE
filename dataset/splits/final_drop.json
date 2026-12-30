@@ -1,0 +1,1727 @@
+[
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.11",
+"late_tag": "v2.2.11",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "2fe11a3250f6375ccaae378c1824b86c7769696b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.12",
+"late_tag": "v2.2.12",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "09d1edc4d8131fd60d1485025937e0f68c27ed8d",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.13",
+"late_tag": "v2.2.13",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "4e15820ce9e9273a283ec3cd7bd889867f758133",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.3.6",
+"late_tag": "v2.3.6",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "6130339aa87fe70d64a0c26a02febdb44cc5f64f",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.3.7",
+"late_tag": "v2.3.7",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "9f6246e3b0763ea7c9388621d3d03842b83a7efa",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.3.8",
+"late_tag": "v2.3.8",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "85ad14ca07a1cf94b3d4ef47466623118a9bdaf6",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.4.2",
+"late_tag": "v2.4.2",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "1b92aa91cb091ac6ee5b5a8bf41aaba517c254cb",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.4.3",
+"late_tag": "v2.4.3",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "303fa60d3bfba3f3196d7f693feecd4e66d067dd",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.4.4",
+"late_tag": "v2.4.4",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"tag": "221f9162fbf1f236a0c596a2f2b978e1dfcc68a0",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.11",
+"late_tag": "v2.2.11",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "cb8fe57fea756d41ae94d9a0703f3b05cd860288",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.12",
+"late_tag": "v2.2.12",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "22547eb1617fdaf8c7985c6e317f911c57b43a1e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.13",
+"late_tag": "v2.2.13",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "f56ffbaaebb025f1f2c167b4022b0afb6ac47284",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.3.6",
+"late_tag": "v2.3.6",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "b64e98f9f6687b2df63a00868c2bf0a6ccc29f0a",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.3.7",
+"late_tag": "v2.3.7",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "be4c62af3a53d52207b399c7f2714d28b7ac196f",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.3.8",
+"late_tag": "v2.3.8",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "3f06483e0592bf353f324cf58e7b97df53c3940c",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.4.2",
+"late_tag": "v2.4.2",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "2171d2add9dc7e357b21d4a35ecb6c79b05506f9",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.4.3",
+"late_tag": "v2.4.3",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"tag": "4c3cd8f159c50e604afdbb8d890966daeb8e1623",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0882",
+"path": "github.com/argoproj/argo-cd",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.5.2",
+"late_tag": "v1.5.2",
+"patch_commits": [
+"35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+],
+"tag": "7cc8f496d7e5d802940ea26c8e9798ae9537069c",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.5.12",
+"late_tag": "v2.5.12",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"tag": "32337aac247f40f4f518e06601900fa2cd384c0b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.5.13",
+"late_tag": "v2.5.13",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"tag": "5525cd34e4ee575d61665487f54e26cc2798589f",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.5.14",
+"late_tag": "v2.5.14",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"tag": "7b3a65d157c31a4f758e6b8ed0b878b92cc73ec4",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.3",
+"late_tag": "v2.6.3",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"tag": "f43661433822ab22e6d519fc77463c341bc606dc",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.4",
+"late_tag": "v2.6.4",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"tag": "2ee084d7243f12645ae8678f0b3a3c831a814597",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.5",
+"late_tag": "v2.6.5",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"tag": "b0f319613ec68eb04f506a9f6bb23cbd32deb299",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1670",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.8",
+"late_tag": "v2.6.8",
+"patch_commits": [
+"3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+],
+"tag": "32f2381c1a958566f4cc100d8cc4b6ebb9c417c7",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1670",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.9",
+"late_tag": "v2.6.9",
+"patch_commits": [
+"3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+],
+"tag": "c17179b638e778b5b92a4d4f63674924bf2f8773",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1670",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.10",
+"late_tag": "v2.6.10",
+"patch_commits": [
+"3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+],
+"tag": "72961cfb4c28b6461b94d5f0b41f8d7b55dc4a80",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.9.18",
+"late_tag": "v2.9.18",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "2b44b2c9c3fc1b13b7e0a38f2e72232536674f5b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.9.19",
+"late_tag": "v2.9.19",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "25b463e523c5bbcd3c8af4a3d6ef1aded04557bf",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.9.20",
+"late_tag": "v2.9.20",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "57ae53daf2e3bf675e5dd0ab6d470ec860226f5b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.10.13",
+"late_tag": "v2.10.13",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "ede22cc349c49f7c7b98457a0029907ef81c3474",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.10.14",
+"late_tag": "v2.10.14",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "53016f8a6173ea6e71bf703b60fe68a7839f1368",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.10.15",
+"late_tag": "v2.10.15",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "617bee9e6acd6a04b35f9b6ca24bd639103255eb",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.4",
+"late_tag": "v2.11.4",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "0f8496a419cbafdab24309f28bb47baf57c60af2",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.5",
+"late_tag": "v2.11.5",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "e11ca60bf4751a57185bedcb164d5870d6607aa2",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.6",
+"late_tag": "v2.11.6",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"tag": "081c6dac92c0dab58baaede4e14553d59323a9d2",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4214",
+"path": "github.com/babylonlabs-io/babylon/v4",
+"slug": "babylonlabs-io_babylon",
+"entry_dir": "bench/data/vulndb",
+"base": "v4.2.1",
+"late_tag": "v4.2.1",
+"patch_commits": [
+"e65c3a55a398a403103f1b089cf76f0d4befc7a0"
+],
+"tag": "907f7db74b4c43a400b808c617a69c808f429e7e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4214",
+"path": "github.com/babylonlabs-io/babylon/v4",
+"slug": "babylonlabs-io_babylon",
+"entry_dir": "bench/data/vulndb",
+"base": "v4.2.2",
+"late_tag": "v4.2.2",
+"patch_commits": [
+"e65c3a55a398a403103f1b089cf76f0d4befc7a0"
+],
+"tag": "e16ea48a5365ee8bd5dcf0ad04590b1ec9dc3b99",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4214",
+"path": "github.com/babylonlabs-io/babylon/v4",
+"slug": "babylonlabs-io_babylon",
+"entry_dir": "bench/data/vulndb",
+"base": "v4.2.3",
+"late_tag": "v4.2.3",
+"patch_commits": [
+"e65c3a55a398a403103f1b089cf76f0d4befc7a0"
+],
+"tag": "1dc903139e600d8ec3bb2e188113e42b86318a40",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-3189",
+"path": "github.com/btcsuite/btcd",
+"slug": "btcsuite_btcd",
+"entry_dir": "bench/data/vulndb",
+"base": "v0.24.2",
+"late_tag": "v0.24.2",
+"patch_commits": [
+"04469e600e7d4a58881e2e5447d19024e49800f5"
+],
+"tag": "7048764853e895b1e80271f4455ed5fdbc1909dd",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1567",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.5.0",
+"late_tag": "v2.5.0",
+"patch_commits": [
+"78b5356f2b1945a90de1ef7f2c7669d82098edbd"
+],
+"tag": "f950348b83159bc667a2b2f83d3d2b6b790edf08",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1567",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.5.1",
+"late_tag": "v2.5.1",
+"patch_commits": [
+"78b5356f2b1945a90de1ef7f2c7669d82098edbd"
+],
+"tag": "c064ea60d3d323ebac324e11bb8729004db9b3fd",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1567",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.5.2",
+"late_tag": "v2.5.2",
+"patch_commits": [
+"78b5356f2b1945a90de1ef7f2c7669d82098edbd"
+],
+"tag": "128c23403da39d0f1e56d0b9eecc459c2962f701",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4538",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.2",
+"late_tag": "v2.11.2",
+"patch_commits": [
+"a1081194bfae4e0d8c227ec44aecb95eded55d1e"
+],
+"tag": "3ddbb9d6a0d78979d34f9d70df0272a2dd672ef0",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4538",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.3",
+"late_tag": "v2.11.3",
+"patch_commits": [
+"a1081194bfae4e0d8c227ec44aecb95eded55d1e"
+],
+"tag": "0376ba2ba35516aaf0730bc92227fe47b6d90e5a",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4538",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.4",
+"late_tag": "v2.11.4",
+"patch_commits": [
+"a1081194bfae4e0d8c227ec44aecb95eded55d1e"
+],
+"tag": "ce9a359b305b165885df4b44993a3341f7c33a9a",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6512",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.5",
+"late_tag": "v2.11.5",
+"patch_commits": [
+"176b043b0104cee3f894023cd5a598ac29e404bb"
+],
+"tag": "f69e3bb74f9ab6ce605815741ea169528e2e9f6e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6512",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.6",
+"late_tag": "v2.11.6",
+"patch_commits": [
+"176b043b0104cee3f894023cd5a598ac29e404bb"
+],
+"tag": "7f7b62c4ea150406ce8a48a224f665ec8d785449",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6512",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.7",
+"late_tag": "v2.11.7",
+"patch_commits": [
+"176b043b0104cee3f894023cd5a598ac29e404bb"
+],
+"tag": "41a581abf674f797588c890c734bf5d9d7ebb9e6",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0784",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.4.4",
+"late_tag": "v1.4.4",
+"patch_commits": [
+"4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+],
+"tag": "99919a825ff7ecb502d95114283e237e52e8381b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1573",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.6.19",
+"late_tag": "v1.6.19",
+"patch_commits": [
+"0c314901076a74a7b797a545d2f462285fdbb8c4"
+],
+"tag": "7743e44b829b581a07653437d6e594b303a3fc9e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1573",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.6.20",
+"late_tag": "v1.6.20",
+"patch_commits": [
+"0c314901076a74a7b797a545d2f462285fdbb8c4"
+],
+"tag": "a42152a501c1507341bab49f3683e5f8f7af0a96",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1573",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.6.21",
+"late_tag": "v1.6.21",
+"patch_commits": [
+"0c314901076a74a7b797a545d2f462285fdbb8c4"
+],
+"tag": "2b0c2df9cdf89e1504ed67d267bf36020a16fc4a",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.0.8",
+"late_tag": "v2.0.8",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "0a60d6679116a8bbb9df28bc723da6b96d18f7d4",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.0.9",
+"late_tag": "v2.0.9",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "66cb654f31b9359f6b8f427086e56ab28ffc7985",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.0.10",
+"late_tag": "v2.0.10",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "7342c5ff7b8058fc072d40cbee733e827413ee57",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.1.6",
+"late_tag": "v2.1.6",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "19ba34720cf0385abc23be716a1989753deabd8e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.1.7",
+"late_tag": "v2.1.7",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "00657317d85064b4b4e276c1bb376a8f01e14d06",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.1.8",
+"late_tag": "v2.1.8",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "31c177067b4f9e394343e03771ae234f1fc00766",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.1",
+"late_tag": "v2.2.1",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "73e897752fe4eeabcc94599dd2966d51339dc533",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.2",
+"late_tag": "v2.2.2",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "75008a3d4188db5c0793ed1a7747e143bc39bea3",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.3",
+"late_tag": "v2.2.3",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"tag": "9f705bb9fbdbc16489703de345b9930e2c0af06c",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2940",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.2",
+"late_tag": "v2.6.2",
+"patch_commits": [
+"1f8ac8bfe16100b0484d6c91e1e8361687324423",
+"3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+],
+"tag": "aa70dbfda1ed46d4c9f7ed4412c0def3f210af5b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2940",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.3",
+"late_tag": "v2.6.3",
+"patch_commits": [
+"1f8ac8bfe16100b0484d6c91e1e8361687324423",
+"3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+],
+"tag": "9b4de14b5700797b6962d4aba12dce8d7ea432bb",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2940",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.4",
+"late_tag": "v2.6.4",
+"patch_commits": [
+"1f8ac8bfe16100b0484d6c91e1e8361687324423",
+"3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+],
+"tag": "ec7e12d8cb23b40d2770ff21e74b6ae9c49fb979",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3458",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.6.6",
+"late_tag": "v2.6.6",
+"patch_commits": [
+"b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+],
+"tag": "f605bed87fcd79f2c184d55fa2d325ece920ae4e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4699",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.7.3",
+"late_tag": "v2.7.3",
+"patch_commits": [
+"2f092d128917e2c059520a2ce3e22c3b5ea7ffd6"
+],
+"tag": "dd26e39882b352d5ee82bc73f812a1b7d883a21c",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0775",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.9.25",
+"late_tag": "v1.9.25",
+"patch_commits": [
+"d990df909d7839640143344e79356754384dcdd0"
+],
+"tag": "c5cef00b1f78e51a198dd76e23f90a959d8a8acf",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0871",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.8.15",
+"late_tag": "v1.8.15",
+"patch_commits": [
+"106d196ec4a6451efedc60ab15957f231fa85639"
+],
+"tag": "f1b82fd3b1d75eee252e60619c49fa91adb46fb0",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0871",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.8.16",
+"late_tag": "v1.8.16",
+"patch_commits": [
+"106d196ec4a6451efedc60ab15957f231fa85639"
+],
+"tag": "c8a9b2b8c183741643132f4d56fde18abeef5890",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0871",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.8.17",
+"late_tag": "v1.8.17",
+"patch_commits": [
+"106d196ec4a6451efedc60ab15957f231fa85639"
+],
+"tag": "b3a939b3bb589340190f5573cb392ff243e446ff",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0348",
+"path": "github.com/tharsis/evmos/v2",
+"slug": "evmos_evmos",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.0.2",
+"late_tag": "v2.0.2",
+"patch_commits": [
+"28870258d4ee9f1b8aeef5eba891681f89348f71"
+],
+"tag": "d47a48da028a8a9686be6dc2a65c630735b4e9f9",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-1200",
+"path": "github.com/ElrondNetwork/elrond-go",
+"slug": "multiversx_mx-chain-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.3.51",
+"late_tag": "v1.3.51",
+"patch_commits": [
+"39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+],
+"tag": "70d829b4122e9f8c5762fea0af10c01d0a031cb4",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-1200",
+"path": "github.com/ElrondNetwork/elrond-go",
+"slug": "multiversx_mx-chain-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.3.52",
+"late_tag": "v1.3.52",
+"patch_commits": [
+"39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+],
+"tag": "00f45f2a2a72c5501f3dfb581d3b972836a0d2a8",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1806",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.4.17",
+"late_tag": "v1.4.17",
+"patch_commits": [
+"97295471465f4b5f79e51b32f8b7111f8d921606"
+],
+"tag": "6fb8e138a9d5335e59f67fb52f08c12c82b85de1",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1806",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.4.18",
+"late_tag": "v1.4.18",
+"patch_commits": [
+"97295471465f4b5f79e51b32f8b7111f8d921606"
+],
+"tag": "e0f55a55b09f67ca1b0928362b6b83feec78be3c",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-1912",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.4.18",
+"late_tag": "v1.4.18",
+"patch_commits": [
+"babdb144f1316ab6176bf3dbd7d4621120414d43"
+],
+"tag": "b5ad83d7044e8706c231de1b54572fb5b11b1e23",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0852",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.1",
+"late_tag": "v2.2.1",
+"patch_commits": [
+"07ef71ff98f45f8c2711be4aeaf484610d891dda"
+],
+"tag": "f963571e31094fc0d181ad1f92135ae3b2b73eb3",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0852",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.2",
+"late_tag": "v2.2.2",
+"patch_commits": [
+"07ef71ff98f45f8c2711be4aeaf484610d891dda"
+],
+"tag": "f5373053999974a94e0981e8182b771ba1ede676",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2022-0852",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.3",
+"late_tag": "v2.2.3",
+"patch_commits": [
+"07ef71ff98f45f8c2711be4aeaf484610d891dda"
+],
+"tag": "fc6f96f4e788ed85456b0f5ade0cfaf24fc7eb36",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2850",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.4",
+"late_tag": "v2.2.4",
+"patch_commits": [
+"ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+],
+"tag": "32cc586aeb7744d7e030724ac4d9213df7577efe",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2850",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.5",
+"late_tag": "v2.2.5",
+"patch_commits": [
+"ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+],
+"tag": "b13df7725995290d7e6ef683234da908e1b0b9a2",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2850",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.2.6",
+"late_tag": "v2.2.6",
+"patch_commits": [
+"ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+],
+"tag": "5e486515e22299a19f448afd727b38733ce3e5a7",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4836",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.16",
+"late_tag": "v2.11.16",
+"patch_commits": [
+"b5b63cfc35a57075e09c1f57503d31721bed8099"
+],
+"tag": "4b4b46e52c03a702e9db80cb3c4c9109b374ead8",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4836",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.17",
+"late_tag": "v2.11.17",
+"patch_commits": [
+"b5b63cfc35a57075e09c1f57503d31721bed8099"
+],
+"tag": "72fea08a5744c0a677fca81831eff96e4e52dd91",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3707",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.8.14",
+"late_tag": "v1.8.14",
+"patch_commits": [
+"e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+],
+"tag": "2b252585487966f4cbac42e83bb4d25602a11745",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3707",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.8.15",
+"late_tag": "v1.8.15",
+"patch_commits": [
+"e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+],
+"tag": "9be7f63f257fea8eaca21649ffd9945accbe2922",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3707",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.8.16",
+"late_tag": "v1.8.16",
+"patch_commits": [
+"e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+],
+"tag": "c8baae90a69efb66f23e5e990cc2dd8bb3baf98a",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4446",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.11.4",
+"late_tag": "v1.11.4",
+"patch_commits": [
+"1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+],
+"tag": "87b82224f1eced234e117d9e53efd158431f451b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4446",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.11.5",
+"late_tag": "v1.11.5",
+"patch_commits": [
+"1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+],
+"tag": "738c397a45d665bbf6b3c5e8742dd15e50113d00",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-4446",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.11.6",
+"late_tag": "v1.11.6",
+"patch_commits": [
+"1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+],
+"tag": "160f8b5716719f46564aea2e19d50d5fd06c5db6",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6488",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.18.2",
+"late_tag": "v1.18.2",
+"patch_commits": [
+"171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+],
+"tag": "7ffa35dfa5f9987c99abc36c1c587731dcd77839",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6488",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"entry_dir": "bench/data/vulndb",
+"base": "v1.18.3",
+"late_tag": "v1.18.3",
+"patch_commits": [
+"171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+],
+"tag": "a61f858f3906f143c1750a0e1ad6d6fb33bae33c",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-2160",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v0.37.4",
+"late_tag": "v0.37.4",
+"patch_commits": [
+"b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+],
+"tag": "370a1f7b5f06ca8b9c4a80e5d19503b70a7e54fd",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-2160",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v0.37.5",
+"late_tag": "v0.37.5",
+"patch_commits": [
+"b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+],
+"tag": "7a55b8640e5cddef00a7e2b46ea21bac88fa937b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-2160",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v0.37.6",
+"late_tag": "v0.37.6",
+"patch_commits": [
+"b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+],
+"tag": "8bae92f05138906a77d2f4df4fc5cf88f3fab76e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-4233",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"entry_dir": "bench/data/vulndb",
+"base": "v0.57.1",
+"late_tag": "v0.57.1",
+"patch_commits": [
+"5b2d2129f8315da41e01eff0a847ab38a34e83a8"
+],
+"tag": "f0e8031dd94d16694e305aaae3dabf68a78e02e4",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2722",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.3",
+"late_tag": "v2.11.3",
+"patch_commits": [
+"240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+],
+"tag": "022ec1a221b13e90aedae78341c13c884bbdbe03",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2722",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.4",
+"late_tag": "v2.11.4",
+"patch_commits": [
+"240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+],
+"tag": "541106a64860f083344b251b25a6323bca1802bb",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2722",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.5",
+"late_tag": "v2.11.5",
+"patch_commits": [
+"240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+],
+"tag": "1674c18b41b6179be1a66608c4bcef66802d172f",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2722",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.0.0",
+"late_tag": "v3.0.0",
+"patch_commits": [
+"240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+],
+"tag": "3b7f0d6b83ac1aca7e492c7d86c916dc94cea95b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2722",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.0.1",
+"late_tag": "v3.0.1",
+"patch_commits": [
+"240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+],
+"tag": "a7e5ae6f4c38f3724b1353102a3ce93c8de7f41a",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2024-2722",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.0.2",
+"late_tag": "v3.0.2",
+"patch_commits": [
+"240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+],
+"tag": "93b7f3ec7a6305b7be94f0e33d1204bc477c82a3",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3719",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.26",
+"late_tag": "v2.11.26",
+"patch_commits": [
+"08d5dfee0164aa54dd44a467870042e18e8d3f00"
+],
+"tag": "472b2e130d67f9d460f7bda833882d90ebfcc9d1",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3719",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.27",
+"late_tag": "v2.11.27",
+"patch_commits": [
+"08d5dfee0164aa54dd44a467870042e18e8d3f00"
+],
+"tag": "db61f0e18fa99216fdc2785b0e659e53df3d2cdb",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2025-3719",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.28",
+"late_tag": "v2.11.28",
+"patch_commits": [
+"08d5dfee0164aa54dd44a467870042e18e8d3f00"
+],
+"tag": "7820b674eccab185b4780bfa0aeb39d70763d06b",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-5760",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.44",
+"late_tag": "v2.11.44",
+"patch_commits": [
+"df00d82fc7f12e07199551832b54de6d0e55414d"
+],
+"tag": "97f60987a2bc8cbadd3868945d8c9a4b8e3ef9b9",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-5760",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.45",
+"late_tag": "v2.11.45",
+"patch_commits": [
+"df00d82fc7f12e07199551832b54de6d0e55414d"
+],
+"tag": "4ab6f5747e14994ae8118db1ec0fcd0441de2293",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.55",
+"late_tag": "v2.11.55",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"tag": "8305655e8a9efd5b3bc208a3ff4b3e2ff44f4bf5",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.56",
+"late_tag": "v2.11.56",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"tag": "c6cc55bd7597a5ab75a2d0d2fefd2b1214968f2e",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.57",
+"late_tag": "v2.11.57",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"tag": "53533fc0386aed33ea110bfabc3eaa8ca6de1591",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.52",
+"late_tag": "v2.11.52",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "defa32ad9f1ee25cc12f8264bf0f47fab12672f4",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.53",
+"late_tag": "v2.11.53",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "5a0dc1c7aa93c1b50c461747fb3171fa718cc2c8",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.54",
+"late_tag": "v2.11.54",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "72ea4e2d6ab38ffee22b73ec00303d73d3ce0e33",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.6.23",
+"late_tag": "v3.6.23",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "41f0b922edde6ff6b028275a481db20aac39c28f",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.6.24",
+"late_tag": "v3.6.24",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "29b73ea6c212cae5f1b27b59b301c09f3cf6bc19",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.6.25",
+"late_tag": "v3.6.25",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "334dc2f00e0e8f5a258fd45141e37d055f2ee354",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.7.7",
+"late_tag": "v3.7.7",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "3a9c7ea8b02ea21cef9f59049e90fc2ecae962fa",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.7.8",
+"late_tag": "v3.7.8",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "dc14387f30ec48479747cbbb0fadd2e055898950",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v3.7.9",
+"late_tag": "v3.7.9",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"tag": "64c26f4ebdf7db3991ad6f75b820ba7309ad1ab4",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6454",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.57",
+"late_tag": "v2.11.57",
+"patch_commits": [
+"a8d0bc425859dde7481a6c9a324e610b81d754d0"
+],
+"tag": "22cd0e93db72576ec721a5f031c1104039885bf1",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2026-6454",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"entry_dir": "bench/data/vulndb",
+"base": "v2.11.58",
+"late_tag": "v2.11.58",
+"patch_commits": [
+"a8d0bc425859dde7481a6c9a324e610b81d754d0"
+],
+"tag": "7af69a28d5a2cf99db89cca6fab1fb77673dc7c9",
+"truth": "vuln",
+"kind": "drop"
+},
+{
+"advisory": "GO-2023-2065",
+"path": "github.com/usememos/memos",
+"slug": "usememos_memos",
+"entry_dir": "bench/data/vulndb",
+"base": "v0.15.2",
+"late_tag": "v0.15.2",
+"patch_commits": [
+"97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+],
+"tag": "ca210e608b20c276762725a1b5a59e44072b57d0",
+"truth": "vuln",
+"kind": "drop"
+}
+]

@@ -1,0 +1,68 @@
+{
+ "split": "gate",
+ "n_items": 474,
+ "n_clusters": 89,
+ "C_base": 0.4852,
+ "C_cand": 0.7215,
+ "dC": 0.2363,
+ "dC_ci95": [
+  0.1358,
+  0.3417
+ ],
+ "C_cand_ci95": [
+  0.6247,
+  0.8076
+ ],
+ "W_base": 0.0232,
+ "W_cand": 0.0211,
+ "dW": -0.0021,
+ "dW_ci95": [
+  -0.0192,
+  0.011
+ ],
+ "P(dC<=0)": 0.0,
+ "items_fixed": 112,
+ "items_broken": 0,
+ "new_wrong": 3,
+ "precision_vuln_cand": 0.9458,
+ "precision_vuln_base": 0.906,
+ "gate_pass": true,
+ "base_commit": "3660b8aea6562534530e99c2f35535680ab0caa3",
+ "cand_commit": "bfdf99aaa9189a0501259466daa78134be4f6c1d",
+ "cand_dirty": false,
+ "wall_s": [
+  183.7,
+  325.5
+ ],
+ "peak_rss_mb": [
+  310.1,
+  349.5
+ ],
+ "broken_items": [],
+ "new_wrong_items": [
+  [
+   "coredns_coredns",
+   "GO-2024-3130",
+   "github.com/coredns/coredns",
+   "v1.11.1",
+   "unknown",
+   "vuln"
+  ],
+  [
+   "coredns_coredns",
+   "GO-2024-3134",
+   "github.com/coredns/coredns",
+   "v1.11.1",
+   "unknown",
+   "vuln"
+  ],
+  [
+   "gofiber_fiber",
+   "GO-2025-3845",
+   "github.com/gofiber/fiber/v2",
+   "v2.52.7",
+   "unknown",
+   "safe"
+  ]
+ ]
+}

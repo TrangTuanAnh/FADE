@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Prevalence of the shifts. Intervals are 95\% Wilson intervals for fork versions and 95\% cluster-bootstrap intervals otherwise.}
+\label{tab:shift-prevalence}
+\small
+\begin{tabular}{@{}lp{5.6cm}rr@{}}
+\toprule
+Shift & Condition & $n$ & Share (\%) \\
+\midrule
+Identity & Fork versions with a pseudo-version or fork suffix & 207 & 87.9 [82.8, 91.7] \\
+Identity & Fork versions whose string names another base than the code & 166 & 34.9 [28.1, 42.5] \\
+Reference & Release pairs whose fix commit lies on another release line & 864 & 25.5 [16.3, 34.8] \\
+Reference & Release pairs with no fix commit in the database & 864 & 34.4 [25.8, 43.4] \\
+History & Safe real pairs whose fix commit is absent from their history & 219 & 60.3 [36.0, 84.2] \\
+\bottomrule
+\end{tabular}
+\end{table}

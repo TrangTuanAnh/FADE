@@ -1,0 +1,759 @@
+[
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "c93887ac179c97f32a9bfeedbe1bada6a1de0644",
+"base": "v0.38.2",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"5fbc97378b94b0945febe9549399e7c9c5df13ed"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "b67f91345d98cc09fa788168e3f47895937fd39f",
+"base": "v0.38.3",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"5fbc97378b94b0945febe9549399e7c9c5df13ed"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "f1dac8318cc11f3f559181b1f314f5b38ea7f6cf",
+"base": "v0.37.6",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"27c6721f9899b06f761cb46fcf3b8332e7554eb5"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "8748a5a5f81fdeb3c858e23358dfaca65e8c5dfa",
+"base": "v0.37.7",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"27c6721f9899b06f761cb46fcf3b8332e7554eb5"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "36562054ac108c786981c38f134cf5b76a1b51ae",
+"base": "v0.38.7",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"259ec76645c04472c90561f56fc62e7b84f8c60c",
+"eaee53ccb8d205e5f6b0450a818c638661939968"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "3b29b5ae6499d79fa5dd5c88ba76f0bda26d7f83",
+"base": "v0.37.10",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"3937e00a339ee6b861d75997b4f6c87d867b74f2"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "cc7d9ab89ec6124f83e91f6461c2453ba07f6025",
+"base": "v0.37.11",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"3937e00a339ee6b861d75997b4f6c87d867b74f2"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "64b2975d37d9083729d58d5d0fe73c43a49507ef",
+"base": "v0.38.11",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"52c00a537f8f56ed94b4a5c8af6e3fecff468b55"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "68bfd2b9732bf1a3c09961b91f2527715ce36485",
+"base": "v0.38.12",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"52c00a537f8f56ed94b4a5c8af6e3fecff468b55"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "afa3f4ae14aecb39f29961e52481786e1cd5bbd7",
+"base": "v0.38.14",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"17d3bb66664cab6d6798c17e27198e15bbac1905"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "300bd691b86b1df5fb88ee4c7bcb35f89a508bbb",
+"base": "v0.38.15",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"17d3bb66664cab6d6798c17e27198e15bbac1905"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "288b83d1e06b1b911f393078bb9c69b576ee9038",
+"base": "v0.38.16",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"2cebfde06ae5073c0b296a9d2ca6ab4b95397ea5"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "0cce1137ecee2ea59b736bb106f468312d723566",
+"base": "v0.38.17",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"2cebfde06ae5073c0b296a9d2ca6ab4b95397ea5"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "ec5824323230795b2a0d8fd4112d2b66319e6961",
+"base": "v0.38.16",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"415c0da223bb7694608913f725fa45bd7a7a46bf"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "7660ec48d71e4175ef35bada922a8e5f42a1cd24",
+"base": "v0.38.17",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"415c0da223bb7694608913f725fa45bd7a7a46bf"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "f5346d073c9c8cb58b952d280269219c2392359e",
+"base": "v0.37.15",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"dcb1f265b59477be40804f7ccdc4fb30612d6a4f"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "0468f44bb72ad23cb04cb3bac0dee54df6021939",
+"base": "v0.37.16",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"dcb1f265b59477be40804f7ccdc4fb30612d6a4f"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "6b3b88d105674a8d5713b2ec736ca2d734d6af33",
+"base": "v0.38.18",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"be5677c3e58f998b7f67bb6186dd2c9b81a041a1"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "c926a70476c8b4530fcc9b4c28c6520f5a68b0a6",
+"base": "v0.38.19",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"be5677c3e58f998b7f67bb6186dd2c9b81a041a1"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "ddc727a1d6fe138e4d9f059fb2113b4717d868ef",
+"base": "v0.37.17",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"5fe15d2ac698eac056b4476bb58bb78e1b8ebc53"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "8be049761be648d3b8c47368cc212b6e897f7cff",
+"base": "v0.38.20",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"35c3a75446c9e0b395e56e102b66be841ea76eed"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "e4a9f9a03657950e7949dcd1aa2fc68ed2b5154d",
+"base": "v0.47.8",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"fe32bcc1d65412c9b5737672956f0638c729ab7d"
+],
+"fix_on_line": false,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "9d0eb6be61763dd829e2e147064021888edc19d7",
+"base": "v0.50.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"c4a2fe2b89875090a16b7c080f4e3015deaa6b9a"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "13f1839a80209c9d1d0e4f17c64320ee2459b1b4",
+"base": "v0.47.8",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"54120626e9994b2f1cc7a2bebc60cfb99703028f"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "95e4ae1f930dc521092b13ee08a35cd16851a5d8",
+"base": "v0.47.9",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"54120626e9994b2f1cc7a2bebc60cfb99703028f"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "8d79c778fefcb08cdd76b1ff174c096b63a97314",
+"base": "v0.50.3",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"7dbed2fc0c3ed7c285645e21cb1037d8810372ae"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "40ee15b138d1328787825016314fe4a57d902c73",
+"base": "v0.50.4",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"7dbed2fc0c3ed7c285645e21cb1037d8810372ae"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "44a6264c629c620e4b2fd32241bebd43f5c9c59a",
+"base": "v0.47.9",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"d1b5b0c5ae2c51206cc1849e09e4d59986742cc3"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "dabb6e2d988c1471301ce0659f38a42af0cb6463",
+"base": "v0.47.10",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"d1b5b0c5ae2c51206cc1849e09e4d59986742cc3"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "d55e01439b3d618b3cfc2d631c99e1049de6726f",
+"base": "v0.50.4",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"c21c8249c853da334f56fc84846abf371f41ff6d"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "85a59f91e7d81f4d9906306278423ffe2592eced",
+"base": "v0.50.4",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"4467110df40797ebe916c23ebfd45c9ee7583897"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "75fa3486bd7c5391581bb0e4bf9b4e5951955d3b",
+"base": "v0.47.14",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"37148f69fd282bf7a52176f749f75acd3e673fbd"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "03181bdd418dde979fa8e01c0a226bf1e84263ba",
+"base": "v0.47.15",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"37148f69fd282bf7a52176f749f75acd3e673fbd"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "7cc18ac118e24d9e645b1f89929a4f2349dbc8ae",
+"base": "v0.50.10",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"ba7ac458c9f9b813a79890a8cc4786d536d3dd28"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "9b76c26ff861d395cd8759751772912a622dc55f",
+"base": "v0.50.11",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"ba7ac458c9f9b813a79890a8cc4786d536d3dd28"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "3df509d47399057d694bb4596c330e9887863733",
+"base": "v0.50.11",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"98164408932ee74369b7ce18aa13bb1a1a6ba76b"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "b2460f6f3f5466e11e758bc0ca3c7cc34cd32537",
+"base": "v0.50.12",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"98164408932ee74369b7ce18aa13bb1a1a6ba76b"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "20957dbfa849e3d9946297fa27a8f0494f83ef5d",
+"base": "v0.47.16",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"0c4872928a65b7f301b39ee85e794d4bc869f635"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "3edacbaa0332f4a713e19f101c6d06e02442baf3",
+"base": "v0.47.17",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"0c4872928a65b7f301b39ee85e794d4bc869f635"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "fbff41ce43994cb7573c6c4961527c3834fb5501",
+"base": "v0.50.12",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"7b9d2ff98d02bd5a7edd3b153dd577819cc1d777"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "e1c6f63696c54e85dc05bfa9025f5cd4dbed5f4e",
+"base": "v0.50.13",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"7b9d2ff98d02bd5a7edd3b153dd577819cc1d777"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "4bb2ea783a091661571a3bb776f42460d8ee8c18",
+"base": "v0.50.13",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"f2e6295b662fdb27ea33da1296c29588ccdaab42"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "f831a9a91397f4c89988b87ec2ad04551c0f6620",
+"base": "v0.50.14",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"f2e6295b662fdb27ea33da1296c29588ccdaab42"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "146a056ff682dc1938657a95d544ef5634260a49",
+"base": "v0.53.2",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"c4a14fa7b6828432fdabdb8b4af68ade9403ce49"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "9644b68bf568ef3c4858ac9fe13f4cfb68231d41",
+"base": "v0.53.3",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"c4a14fa7b6828432fdabdb8b4af68ade9403ce49"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "d89ac12cba458e4b5945d7b500b3fa1437821794",
+"base": "v0.6.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"82b3ef6c80887f5b3fb95b1f6ecb519f06202a7e"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "f171cbb11bffe654cd7dfa01d5add1e383900f88",
+"base": "v0.6.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"82b3ef6c80887f5b3fb95b1f6ecb519f06202a7e"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "a66a03173c3292410ba8eee7c9e74ff3f0617506",
+"base": "v0.7.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"0182da198f1f84dc0e4c937fca5e5f175d1be986"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "49f0cb874750e77955e7bf884701b38c4ebd3eb5",
+"base": "v0.7.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"0182da198f1f84dc0e4c937fca5e5f175d1be986"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4041",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "4c91ae3075b498b8fdd0fb2367440fc2788392ed",
+"base": "v0.3.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"ba20ebced378073facbf0d197346bbfe7fa165ec"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4041",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "a950a35b0cfa49bb07a505c08eba328b883f70c6",
+"base": "v0.3.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"ba20ebced378073facbf0d197346bbfe7fa165ec"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4041",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "8b266a2c45b061ce81e24d75661aaf4f4e15bd79",
+"base": "v0.4.1",
+"truth": "safe",
+"kind": "syn-backport",
+"patch_commits": [
+"fe790fb8b398cf4bc99dfe5e727d39e5ed28d195"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4041",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "2477c930396b43af8c14c68e395fd91354ef0b7c",
+"base": "v0.4.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"fe790fb8b398cf4bc99dfe5e727d39e5ed28d195"
+],
+"fix_on_line": true,
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3494",
+"path": "github.com/cosmos/ibc-go/v7",
+"slug": "cosmos_ibc-go",
+"tag": "b81b62a6d500ad363d212705f53f13d768ca4c0a",
+"base": "v7.9.2",
+"truth": "vuln",
+"kind": "syn-revert",
+"patch_commits": [
+"59987d52d959dc5876ffd4f307c9b33a52a43748"
+],
+"fix_on_line": false,
+"entry_dir": "data/raw"
+}
+]

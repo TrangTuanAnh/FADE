@@ -1,0 +1,51 @@
+{
+ "repos": {
+  "charmbracelet_soft-serve": {
+   "advisories_with_items": 9,
+   "kept": 9,
+   "items": 32
+  },
+  "cilium_cilium": {
+   "advisories_with_items": 37,
+   "kept": 12,
+   "items": 143
+  },
+  "coder_coder": {
+   "advisories_with_items": 28,
+   "kept": 12,
+   "items": 239
+  },
+  "filebrowser_filebrowser": {
+   "advisories_with_items": 34,
+   "kept": 12,
+   "items": 35
+  },
+  "hashicorp_nomad": {
+   "advisories_with_items": 34,
+   "kept": 12,
+   "items": 118
+  },
+  "hashicorp_vault": {
+   "advisories_with_items": 51,
+   "kept": 12,
+   "items": 104
+  },
+  "pterodactyl_wings": {
+   "advisories_with_items": 17,
+   "kept": 12,
+   "items": 52
+  },
+  "rclone_rclone": {
+   "advisories_with_items": 29,
+   "kept": 12,
+   "items": 26
+  }
+ },
+ "devx": {
+  "items": 749,
+  "advisories": 93,
+  "vuln": 360,
+  "safe": 389,
+  "sha256": "3a2280bcc59288b7224ed6ec62084a1a35f04784e4dc916f19b9b074716c8605"
+ }
+}

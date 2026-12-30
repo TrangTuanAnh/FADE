@@ -1,0 +1,85 @@
+{
+ "Q3_late_deployment": {
+  "FADE": {
+   "all": {
+    "n": 733,
+    "correct": 728,
+    "wrong": 3,
+    "C": 0.9932,
+    "W": 0.0041
+   },
+   "fallback_decisions": 320,
+   "without_own_fallback": {
+    "n": 413,
+    "correct": 408,
+    "wrong": 3,
+    "C": 0.9879,
+    "W": 0.0073
+   },
+   "without_either_fallback": {
+    "n": 394,
+    "correct": 391,
+    "wrong": 1,
+    "C": 0.9924,
+    "W": 0.0025
+   },
+   "by_route_without_fallback": {
+    "content|correct": 62,
+    "history|correct": 346,
+    "content|wrong": 3,
+    "none|unknown": 2
+   }
+  },
+  "LineSig": {
+   "all": {
+    "n": 733,
+    "correct": 730,
+    "wrong": 1,
+    "C": 0.9959,
+    "W": 0.0014
+   },
+   "fallback_decisions": 339,
+   "without_own_fallback": {
+    "n": 394,
+    "correct": 391,
+    "wrong": 1,
+    "C": 0.9924,
+    "W": 0.0025
+   },
+   "without_either_fallback": {
+    "n": 394,
+    "correct": 391,
+    "wrong": 1,
+    "C": 0.9924,
+    "W": 0.0025
+   },
+   "by_route_without_fallback": {
+    "content|correct": 45,
+    "history|correct": 346,
+    "content|wrong": 1,
+    "none|unknown": 2
+   }
+  }
+ },
+ "Q4_binary": {
+  "reports": 30,
+  "binaries": 11,
+  "by_link_level": {
+   "SYMBOL": 23,
+   "NOT_LINKED": 2,
+   "PACKAGE": 1,
+   "NO_SYMBOL_INFO": 4
+  },
+  "symbol_split": {
+   "function": 23
+  },
+  "labels_of_reports": {
+   "unlabelled": 14,
+   "llm_vuln": 7,
+   "identity_vuln": 7,
+   "also_llm_agree": 2,
+   "llm_safe": 2
+  },
+  "distinct_pairs": 30
+ }
+}

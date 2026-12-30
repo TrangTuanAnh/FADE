@@ -1,0 +1,16 @@
+{
+ "_doc": "Development split devx (amendment S1, 10/10/2026): general Go repos OUTSIDE pool.json, chosen from the vulndb ranking (advisories with fix commits and backport release lines) after the first gate run, to learn non-Cosmos failure modes without touching gate/final. Same item rule and cap as the other splits.",
+ "seed": 20261011,
+ "max_advisories_per_repo": 12,
+ "per_side": 3,
+ "repos": {
+  "cilium/cilium": [],
+  "hashicorp/nomad": [],
+  "hashicorp/vault": [],
+  "coder/coder": [],
+  "rclone/rclone": [],
+  "pterodactyl/wings": [],
+  "charmbracelet/soft-serve": [],
+  "filebrowser/filebrowser": []
+ }
+}

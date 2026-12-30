@@ -1,0 +1,68 @@
+{
+ "split": "final_syn",
+ "n_items": 176,
+ "n_clusters": 68,
+ "C_base": 0.7727,
+ "C_cand": 0.9375,
+ "dC": 0.1648,
+ "dC_ci95": [
+  0.0867,
+  0.2571
+ ],
+ "C_cand_ci95": [
+  0.8421,
+  1.0
+ ],
+ "W_base": 0.0909,
+ "W_cand": 0.0,
+ "dW": -0.0909,
+ "dW_ci95": [
+  -0.1455,
+  -0.0446
+ ],
+ "P(dC<=0)": 0.0,
+ "items_fixed": 32,
+ "items_broken": 3,
+ "new_wrong": 0,
+ "precision_vuln_cand": 1.0,
+ "precision_vuln_base": 0.8298,
+ "gate_pass": true,
+ "base_commit": "a5c693a756e238f3dc558a9ed54e3f278d4164a9",
+ "cand_commit": "bfdf99aaa9189a0501259466daa78134be4f6c1d",
+ "cand_dirty": false,
+ "wall_s": [
+  81.4,
+  142.0
+ ],
+ "peak_rss_mb": [
+  123.2,
+  170.1
+ ],
+ "broken_items": [
+  [
+   "traefik_traefik",
+   "GO-2024-2722",
+   "github.com/traefik/traefik/v2",
+   "fdfb8b6fc0f38287381cfc0819736ecf192e51c5",
+   "vuln",
+   "unknown"
+  ],
+  [
+   "traefik_traefik",
+   "GO-2024-2722",
+   "github.com/traefik/traefik/v3",
+   "2898bdc69f98bdcbb9625a0e92f321c5cea75694",
+   "vuln",
+   "unknown"
+  ],
+  [
+   "traefik_traefik",
+   "GO-2026-6203",
+   "github.com/traefik/traefik/v3",
+   "f312dc10f0e450a33c57cdfabf33cef3bc0d7ee1",
+   "safe",
+   "unknown"
+  ]
+ ],
+ "new_wrong_items": []
+}

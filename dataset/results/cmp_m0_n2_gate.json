@@ -1,0 +1,68 @@
+{
+ "split": "gate",
+ "n_items": 474,
+ "n_clusters": 89,
+ "C_base": 0.4852,
+ "C_cand": 0.4937,
+ "dC": 0.0084,
+ "dC_ci95": [
+  -0.0124,
+  0.0321
+ ],
+ "C_cand_ci95": [
+  0.3714,
+  0.6171
+ ],
+ "W_base": 0.0232,
+ "W_cand": 0.0148,
+ "dW": -0.0084,
+ "dW_ci95": [
+  -0.024,
+  0.0
+ ],
+ "P(dC<=0)": 0.2606,
+ "items_fixed": 7,
+ "items_broken": 3,
+ "new_wrong": 0,
+ "precision_vuln_cand": 0.9381,
+ "precision_vuln_base": 0.906,
+ "gate_pass": true,
+ "base_commit": "3660b8aea6562534530e99c2f35535680ab0caa3",
+ "cand_commit": "474d84b6f5ad361f6851d5ab22be9aa1bcca3c9e",
+ "cand_dirty": false,
+ "wall_s": [
+  183.7,
+  133.5
+ ],
+ "peak_rss_mb": [
+  310.1,
+  259.0
+ ],
+ "broken_items": [
+  [
+   "gofiber_fiber",
+   "GO-2025-3845",
+   "github.com/gofiber/fiber/v2",
+   "v2.52.10",
+   "safe",
+   "unknown"
+  ],
+  [
+   "gofiber_fiber",
+   "GO-2025-3845",
+   "github.com/gofiber/fiber/v2",
+   "v2.52.11",
+   "safe",
+   "unknown"
+  ],
+  [
+   "gofiber_fiber",
+   "GO-2025-3845",
+   "github.com/gofiber/fiber/v2",
+   "v2.52.12",
+   "safe",
+   "unknown"
+  ]
+ ],
+ "new_wrong_items": []
+}

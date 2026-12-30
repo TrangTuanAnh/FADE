@@ -1,0 +1,210 @@
+{
+ "meta": {
+  "evaluator": "bench-eval-1",
+  "evaluator_sha256": "64bfee745b4376f751157b72af6e5e6a6461cc799c415834ebe88a62751be9b3",
+  "split": "dev",
+  "split_sha256": "3f36e1ddde242f39056d1716a18008609265945e3d7b4e2a9a9ba873c56af5ff",
+  "method": "pareco",
+  "oracle_dir": "<local-path>",
+  "oracle_commit": "e0f92dbc4fbd790859977399051808a59ab7a6a2",
+  "oracle_dirty": false,
+  "oracle_s07_sha256": "2aa1dd283bb4633707c5ea9511c72ab723af146be62f6da24f58f4f7853dc5f4",
+  "workers": 4,
+  "limit": 12,
+  "flags": {},
+  "mode": "content",
+  "started": "2026-10-11T10:59:35",
+  "wall_seconds": 0.8,
+  "item_seconds_sum": 2.6,
+  "peak_rss_mb": 63.8,
+  "errors": 0
+ },
+ "metrics": {
+  "n": 12,
+  "decided": 0,
+  "TP": 0,
+  "FP": 0,
+  "TN": 0,
+  "FN": 0,
+  "C_correct_rate": 0.0,
+  "W_wrong_rate": 0.0,
+  "coverage": 0.0,
+  "accuracy_decided": null,
+  "precision_vuln": null,
+  "recall_vuln_all": 0.0,
+  "FPR_all_safe": 0.0,
+  "safe_correct_all": 0.0
+ },
+ "by_repo": {
+  "cosmos_cosmos-sdk": {
+   "n": 5,
+   "decided": 0,
+   "TP": 0,
+   "FP": 0,
+   "TN": 0,
+   "FN": 0,
+   "C_correct_rate": 0.0,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.0,
+   "accuracy_decided": null,
+   "precision_vuln": null,
+   "recall_vuln_all": 0.0,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.0
+  },
+  "cosmos_ibc-go": {
+   "n": 7,
+   "decided": 0,
+   "TP": 0,
+   "FP": 0,
+   "TN": 0,
+   "FN": 0,
+   "C_correct_rate": 0.0,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.0,
+   "accuracy_decided": null,
+   "precision_vuln": null,
+   "recall_vuln_all": 0.0,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.0
+  }
+ },
+ "how": {
+  "safe|unknown|no fix commit": 6,
+  "vuln|unknown|no fix commit": 6
+ },
+ "rows": [
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v6",
+   "slug": "cosmos_ibc-go",
+   "tag": "v6.1.2",
+   "truth": "safe",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.42
+  },
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v5",
+   "slug": "cosmos_ibc-go",
+   "tag": "v5.3.2",
+   "truth": "safe",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.42
+  },
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v4",
+   "slug": "cosmos_ibc-go",
+   "tag": "v4.1.0",
+   "truth": "vuln",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.42
+  },
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v4",
+   "slug": "cosmos_ibc-go",
+   "tag": "v4.1.1",
+   "truth": "vuln",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.42
+  },
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v4",
+   "slug": "cosmos_ibc-go",
+   "tag": "v4.2.0",
+   "truth": "vuln",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.08
+  },
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v4",
+   "slug": "cosmos_ibc-go",
+   "tag": "v4.4.2",
+   "truth": "safe",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.08
+  },
+  {
+   "advisory": "GO-2023-1860",
+   "path": "github.com/cosmos/ibc-go/v4",
+   "slug": "cosmos_ibc-go",
+   "tag": "v4.4.3",
+   "truth": "safe",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.08
+  },
+  {
+   "advisory": "GO-2023-1861",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "v0.46.9",
+   "truth": "vuln",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.14
+  },
+  {
+   "advisory": "GO-2023-1861",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "v0.46.10",
+   "truth": "vuln",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.14
+  },
+  {
+   "advisory": "GO-2023-1861",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "v0.46.11",
+   "truth": "vuln",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.14
+  },
+  {
+   "advisory": "GO-2023-1861",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "v0.46.14",
+   "truth": "safe",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.13
+  },
+  {
+   "advisory": "GO-2023-1861",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "v0.46.15",
+   "truth": "safe",
+   "label": "unknown",
+   "verdict": null,
+   "how": "no fix commit",
+   "secs": 0.13
+  }
+ ]
+}

@@ -1,0 +1,1213 @@
+{
+ "meta": {
+  "split": "final_syn2_fmt",
+  "method": "blockscope",
+  "blockscope_commit": "2bfbc6e",
+  "scope": "files changed by the database-listed fix commits",
+  "wall_seconds": 73.7
+ },
+ "metrics": {
+  "n": 117,
+  "decided": 87,
+  "TP": 18,
+  "FP": 5,
+  "TN": 41,
+  "FN": 23,
+  "C_correct_rate": 0.5043,
+  "W_wrong_rate": 0.2393,
+  "coverage": 0.7436,
+  "accuracy_decided": 0.6782,
+  "precision_vuln": 0.7826,
+  "recall_vuln_all": 0.2951,
+  "FPR_all_safe": 0.0893,
+  "safe_correct_all": 0.7321
+ },
+ "metrics_any_hunk": {
+  "n": 117,
+  "decided": 99,
+  "TP": 36,
+  "FP": 10,
+  "TN": 40,
+  "FN": 13,
+  "C_correct_rate": 0.6496,
+  "W_wrong_rate": 0.1966,
+  "coverage": 0.8462,
+  "accuracy_decided": 0.7677,
+  "precision_vuln": 0.7826,
+  "recall_vuln_all": 0.5902,
+  "FPR_all_safe": 0.1786,
+  "safe_correct_all": 0.7143
+ },
+ "rows": [
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "ba66dd11772dc4d3fa1426e23038d5537237927b",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "5de020336e779f6e726276b7d36476a471d62681",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "56508fecb339291dd9edf86ca3ee9ac09c347c43",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "fefc32f5878d6979962552d34686c4619e4dd4da",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "71a54d8a8564f6f22ea3af71176f6bf77fe1af06",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "4bc0c71a3a487ceb957a04ec171338ff9dda3126",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "f57377c39dcc937e5b9b24f3df71725d2a6b74dc",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0498",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "d44edf05e24d64f5adf0dc671000fc578f6b0879",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0499",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "8a8a554678961e7a01e8bc4a36588721e227db4f",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0499",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "9209d0a9edcd9e22d0af35849325b5001e3efc36",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0499",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "68c1eff4cfcf39e0c374e05e3708b75ba0d1ca89",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0499",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "20f0ed87f2ba354c7d07da53423919ca3e1fa31f",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0499",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "5cc20c63e3cff0e5a90ae1c5c4d54f12786930d5",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0882",
+   "path": "github.com/argoproj/argo-cd",
+   "slug": "argoproj_argo-cd",
+   "tag": "5b1bc106daf79365f023bce14c8434559fc26e96",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2022-0882",
+   "path": "github.com/argoproj/argo-cd",
+   "slug": "argoproj_argo-cd",
+   "tag": "5bd33eabaff1850848f0807cfe9875535f14279b",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "vuln",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2023-1577",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "2160082be8cc7570826367e1c77af837a2c7e4f8",
+   "truth": "safe",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-1577",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "59467edc233edff6641d881f1c0ed7e1cf44e60c",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-1577",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "70a04a0a7f2329bd872bdcc31c950da960da735f",
+   "truth": "safe",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-1577",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "bf599c2e5925b4afed30981772564a1adf064b32",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-1670",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "689104ce5e56e73690e5ea6044090af2e99ab5cf",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-1670",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "5d8d98eb681442256046a7764587ac5d6e8aeaae",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2898",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "876f45ccb75967795edd7edd922a20dc1d1d79de",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2898",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "4f6ffac34e525764c25965276f725b2519264fb8",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2898",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "c21e906f00888232d11f4bd15b4fa841e170e1ec",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2898",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "97fd3240a6470346bdd3af94c30fabf0174567a1",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2898",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "27c2fe2bae0e6de54b0c038c73af56a07ad5aa66",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2898",
+   "path": "github.com/argoproj/argo-cd/v2",
+   "slug": "argoproj_argo-cd",
+   "tag": "927a411fbb98f6ee0afd471d61d16ab4d92a05b7",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-3189",
+   "path": "github.com/btcsuite/btcd",
+   "slug": "btcsuite_btcd",
+   "tag": "fd626a27598df55bc55aee5cf3b0e2dc759af677",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-4538",
+   "path": "github.com/caddyserver/caddy/v2",
+   "slug": "caddyserver_caddy",
+   "tag": "e4cdd0aef734382da9e3eb897de0044ed931feca",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6512",
+   "path": "github.com/caddyserver/caddy/v2",
+   "slug": "caddyserver_caddy",
+   "tag": "ff365675dd1ee05119c05a7b08a80055b7a1f658",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6512",
+   "path": "github.com/caddyserver/caddy/v2",
+   "slug": "caddyserver_caddy",
+   "tag": "0bffc6b1dc2068db5e980979b74ee5c4174532f0",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2023-2098",
+   "path": "github.com/consensys/gnark",
+   "slug": "consensys_gnark",
+   "tag": "f5826d312052a8f7f603f36b103976bff0a02af2",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0784",
+   "path": "github.com/containerd/containerd",
+   "slug": "containerd_containerd",
+   "tag": "e0cbaeb030f4d3bf3578af16a4fb4b278565ebcb",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0784",
+   "path": "github.com/containerd/containerd",
+   "slug": "containerd_containerd",
+   "tag": "71009ee59f0582f4cec1d3a4ea8d2b5362c0c3fa",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0803",
+   "path": "github.com/containerd/containerd",
+   "slug": "containerd_containerd",
+   "tag": "ddb7ed60a30f881c11b161fe04eead6a7131ef8e",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2022-0938",
+   "path": "github.com/containerd/containerd",
+   "slug": "containerd_containerd",
+   "tag": "47aa64147b2c7507e88450ac6b010bd1c1fbd997",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2022-0938",
+   "path": "github.com/containerd/containerd",
+   "slug": "containerd_containerd",
+   "tag": "a159f5f5aa0b476c97d0f0f444be8075c1f07184",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "vuln",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2025-4108",
+   "path": "github.com/containerd/containerd/v2",
+   "slug": "containerd_containerd",
+   "tag": "5fa60c7dc4163077e0e8b110684c3f3f874e8cee",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-4108",
+   "path": "github.com/containerd/containerd/v2",
+   "slug": "containerd_containerd",
+   "tag": "3890df3ed38dd0b6c21cc89f6f4f80d61a9ddebd",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-4108",
+   "path": "github.com/containerd/containerd/v2",
+   "slug": "containerd_containerd",
+   "tag": "4020ef6118bfb5d1b72511cc96b6d13a5ec0f186",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-4108",
+   "path": "github.com/containerd/containerd/v2",
+   "slug": "containerd_containerd",
+   "tag": "3e08a9ab6637e957ce755aa62617faea895c7ee3",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-4108",
+   "path": "github.com/containerd/containerd/v2",
+   "slug": "containerd_containerd",
+   "tag": "82cec1d87424b9cd48a45529d321e56939e7bff6",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-4108",
+   "path": "github.com/containerd/containerd/v2",
+   "slug": "containerd_containerd",
+   "tag": "42df36c2b3372a24ca7b6931290f340a1b80bed2",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0829",
+   "path": "github.com/crypto-org-chain/cronos",
+   "slug": "crypto-org-chain_cronos",
+   "tag": "02c54d1f032905304295d9f166374415cecf373a",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2940",
+   "path": "github.com/drakkan/sftpgo/v2",
+   "slug": "drakkan_sftpgo",
+   "tag": "2428f5429e1a49b7fea9d65745e5088083aeb3d2",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2940",
+   "path": "github.com/drakkan/sftpgo/v2",
+   "slug": "drakkan_sftpgo",
+   "tag": "dfd5de54d0ce881096ac1998166adc9db9957407",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-3458",
+   "path": "github.com/drakkan/sftpgo/v2",
+   "slug": "drakkan_sftpgo",
+   "tag": "5a7ad1c56886807c6c6ccbec703fe5496fd4fbb3",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-3458",
+   "path": "github.com/drakkan/sftpgo/v2",
+   "slug": "drakkan_sftpgo",
+   "tag": "e59096f980784ec0e0e9f86f246767fdf71fb815",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2021-0063",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "ed8a0c03ec36b7e23d825ed4c9ff491076f971ee",
+   "truth": "safe",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2021-0063",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "70fde1e8e632bcf7d50f6dc6a507221a1f534114",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2021-0075",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "adf9850bbdf8dbb0b59262a85e759227a459ca0a",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-0775",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "be560c8df1939dbd12b448b9fe1f258a63a2a263",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2022-0871",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "2b692147f0f1b5613abb83d1962556b8b2d151e6",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0871",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "46d905a5ebf89c0fbf404db374625be1de1bf7f0",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-4315",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "7755f8e1e8f38b13acde96c071692f0cb1b9765c",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-4315",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "eb1577e475da49717bfed994adc7c682aec3a9f4",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-4507",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "35d485fc2c66b948d7f4783dbcee1bcf58bf5fed",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2026-4507",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "69f3a50e88879e9527828cd046a69d4beed58af4",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2026-4511",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "e7bf42e7b0ed5505435286a1abafc210397ea831",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-4511",
+   "path": "github.com/ethereum/go-ethereum",
+   "slug": "ethereum_go-ethereum",
+   "tag": "f05270468fd1020a3b3193d1c4922aa311ec3b76",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2022-0348",
+   "path": "github.com/tharsis/evmos/v2",
+   "slug": "evmos_evmos",
+   "tag": "b4f8b1f8cbc24d58a90792a9284242fc1fac5697",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "safe",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2026-6310",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "2768947e1bb8ed185f72cef522fa5712d8927a62",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "no usable hunk"
+  },
+  {
+   "advisory": "GO-2026-6310",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "3dc3f9fca06c3c220e2d521bfd81989c051a152a",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "no usable hunk"
+  },
+  {
+   "advisory": "GO-2026-6330",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "02b6f0c5ea09c432c49e9458782e74f2cdb6e442",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "no usable hunk"
+  },
+  {
+   "advisory": "GO-2026-6330",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "859962b6b3e3d0ac247169585c940be19339fc98",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "no usable hunk"
+  },
+  {
+   "advisory": "GO-2026-6581",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "97b7740cb632726653fce336baa18a6fc484689c",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6582",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "a2fbee1da8d11218e924abea53bddd951c40a58a",
+   "truth": "safe",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6582",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "d588f8ddb4bf09775f67777486f0fb7d84f31c6b",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6583",
+   "path": "github.com/klever-io/klever-go",
+   "slug": "klever-io_klever-go",
+   "tag": "6ba3bde33fb39f372e0a174b243ef51a0813ae5e",
+   "truth": "safe",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-1200",
+   "path": "github.com/ElrondNetwork/elrond-go",
+   "slug": "multiversx_mx-chain-go",
+   "tag": "f8b610856e4fafb1d218a36e3fae9c3cf1907599",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2022-1200",
+   "path": "github.com/ElrondNetwork/elrond-go",
+   "slug": "multiversx_mx-chain-go",
+   "tag": "11a45750f3ad0dc1b57cc436c93096dc56f32314",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2023-1806",
+   "path": "github.com/multiversx/mx-chain-go",
+   "slug": "multiversx_mx-chain-go",
+   "tag": "8e832f4e546cfa5fd22a5434880ba7ca02306438",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2023-1806",
+   "path": "github.com/multiversx/mx-chain-go",
+   "slug": "multiversx_mx-chain-go",
+   "tag": "9cd48f858e28b2594911c9e743cdecfa94f07ee8",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2023-1912",
+   "path": "github.com/multiversx/mx-chain-go",
+   "slug": "multiversx_mx-chain-go",
+   "tag": "ab55c4cd983af6fbeaa27b81c143dc7a28ab6d28",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-1912",
+   "path": "github.com/multiversx/mx-chain-go",
+   "slug": "multiversx_mx-chain-go",
+   "tag": "158fa63549331b93b96a57039e2c7620c5fd291e",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2850",
+   "path": "github.com/nats-io/nats-server/v2",
+   "slug": "nats-io_nats-server",
+   "tag": "2cd5cf0b90171b6b484b82f04fa1e6835b7efacb",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2024-2850",
+   "path": "github.com/nats-io/nats-server/v2",
+   "slug": "nats-io_nats-server",
+   "tag": "651c9ddc853af4db8b0be30300bb97b76ecc6f15",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-4836",
+   "path": "github.com/nats-io/nats-server/v2",
+   "slug": "nats-io_nats-server",
+   "tag": "52f23af6b594d4fa45a2049905c6047c9b10a71d",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-4836",
+   "path": "github.com/nats-io/nats-server/v2",
+   "slug": "nats-io_nats-server",
+   "tag": "7650efa24415ce883a5357447345856bb70c1a1e",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-4836",
+   "path": "github.com/nats-io/nats-server/v2",
+   "slug": "nats-io_nats-server",
+   "tag": "adccc656be162f22d6ca2812758ff1013bf6d3bf",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-4836",
+   "path": "github.com/nats-io/nats-server/v2",
+   "slug": "nats-io_nats-server",
+   "tag": "d60cac4b0524499ab082ae05b50dd8b0a7945927",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-1080",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "832238a02c3d61dd139916cbe1e854b9f10c116e",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-1081",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "de86d14ebd1b866dd24ae225ead6af46491444f7",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2022-1099",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "49bd98b9325909a7b7ffba9a946c1f24baccd3a2",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-2477",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "674561ada8b8a4b7d05768e6b58bf00d55e30a24",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-3707",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "c0c29a872847e15ddac53af95e622143766ce6f7",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2025-3707",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "68df74625ed294857121f49fe99b9df4790aaa1e",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "2 hunks"
+  },
+  {
+   "advisory": "GO-2026-4446",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "6120a224ff5d9fabfaa1fbb5829e1a37bcbbecdd",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-4446",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "7df496c097dbf3fdee9bdd30ca61040ca643fada",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6488",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "0a508c77a023b7cd34bc1f03355a12046f9f5620",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6488",
+   "path": "github.com/openfga/openfga",
+   "slug": "openfga_openfga",
+   "tag": "8436bfd189045030a2c589321d9f41183ffa0905",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2023-2160",
+   "path": "github.com/quic-go/quic-go",
+   "slug": "quic-go_quic-go",
+   "tag": "4284ab81f0dfee0fc331af3dbaaaef0e098c96bc",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2023-2160",
+   "path": "github.com/quic-go/quic-go",
+   "slug": "quic-go_quic-go",
+   "tag": "5a559178610d06d1e6bbcd0746c4a478659a21df",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2024-3302",
+   "path": "github.com/quic-go/quic-go",
+   "slug": "quic-go_quic-go",
+   "tag": "dc1e48b9531f04a31615319ac338681d952e01e3",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2024-3302",
+   "path": "github.com/quic-go/quic-go",
+   "slug": "quic-go_quic-go",
+   "tag": "728615818747537940eeb45f791d3a35b27aae4f",
+   "truth": "vuln",
+   "label": "vuln",
+   "label_any": "vuln",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2025-3719",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "c0e3823abf06c62536f259939e774bd6d2fbfe4e",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2025-3719",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "a44239c4abba687a3696977cb173f1935d615fb4",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-5760",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "39be1f27674ec96bda0d686a63b8e96aca89fe4b",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-5760",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "130cfaad2f4055f63a5d2baa70c5f43728b47e8b",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-5760",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "5cd50af2113dde29a536067a2535ea6a3f40e677",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-5760",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "348a37bd43b863945e76386745acb67d5a962627",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6203",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "e720e17c44fa5b8c8e5f648ea962c47fd9ac0315",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6203",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "32a18f98b673f5a9b6484b80f62ad47eca57c982",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6203",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "74985eb0de545bede4f00bca75424baaedb2131c",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6203",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "54a60f35c5395cfa208c4b0388d2a101df32733c",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6203",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "bce65be7c0cc065a97967df20ab2319ce49d3c3b",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2026-6211",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "92c6b6dde1f5eccd987f6346cc0d3a83ef619a24",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6211",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "86611e2c54c4ce9ea813fca476de1f98c3562c9e",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6211",
+   "path": "github.com/traefik/traefik/v3",
+   "slug": "traefik_traefik",
+   "tag": "9f238ad0afed378c7929e5d217677354463a5fe5",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "vuln",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6454",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "48f35011de34ad79bdd8e65a8084953a148bbf21",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6454",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "88961dc23fccd617f3a99d442f9fbba8878dea25",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  },
+  {
+   "advisory": "GO-2026-6465",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "520d8c89ae9ec97938f07d84cd5422545c7eda41",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2026-6465",
+   "path": "github.com/traefik/traefik/v2",
+   "slug": "traefik_traefik",
+   "tag": "c22a67f55b3036774a487612a0fad89024edd18a",
+   "truth": "vuln",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2023-2036",
+   "path": "github.com/usememos/memos",
+   "slug": "usememos_memos",
+   "tag": "f7ddbd6ed4b8de1849a757c1091b000cfa4aa966",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "1 hunks"
+  },
+  {
+   "advisory": "GO-2023-2065",
+   "path": "github.com/usememos/memos",
+   "slug": "usememos_memos",
+   "tag": "d54c3844fff2f63d0ee2654ca1dd0594d9474ea0",
+   "truth": "safe",
+   "label": "unknown",
+   "label_any": "safe",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2023-2065",
+   "path": "github.com/usememos/memos",
+   "slug": "usememos_memos",
+   "tag": "376a6603b6b5e35433808fc15cdf05b536a3dbe9",
+   "truth": "vuln",
+   "label": "unknown",
+   "label_any": "unknown",
+   "how": "3 hunks"
+  },
+  {
+   "advisory": "GO-2025-4216",
+   "path": "github.com/usememos/memos",
+   "slug": "usememos_memos",
+   "tag": "b037f3362b694ec3c38328cfb36d7a38211de225",
+   "truth": "safe",
+   "label": "safe",
+   "label_any": "safe",
+   "how": "4 hunks"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "split": "final_syn",
+ "n_items": 176,
+ "n_clusters": 68,
+ "C_base": 0.6648,
+ "C_cand": 0.9375,
+ "dC": 0.2727,
+ "dC_ci95": [
+  0.1839,
+  0.3758
+ ],
+ "C_cand_ci95": [
+  0.8421,
+  1.0
+ ],
+ "W_base": 0.1023,
+ "W_cand": 0.0,
+ "dW": -0.1023,
+ "dW_ci95": [
+  -0.1648,
+  -0.0495
+ ],
+ "P(dC<=0)": 0.0,
+ "items_fixed": 48,
+ "items_broken": 0,
+ "new_wrong": 0,
+ "precision_vuln_cand": 1.0,
+ "precision_vuln_base": 0.8049,
+ "gate_pass": true,
+ "base_commit": "203e66690401c292034c1692cb4fe9d452570ee1",
+ "cand_commit": "bfdf99aaa9189a0501259466daa78134be4f6c1d",
+ "cand_dirty": false,
+ "wall_s": [
+  80.3,
+  142.0
+ ],
+ "peak_rss_mb": [
+  124.5,
+  170.1
+ ],
+ "broken_items": [],
+ "new_wrong_items": []
+}

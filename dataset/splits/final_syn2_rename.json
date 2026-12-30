@@ -1,0 +1,2083 @@
+[
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "c855eb9c0baab730c5c4acd9bb30087ff2078958",
+"base": "v2.1.15",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "26ab2259af06a035b0747d96376a82168ed1acdd",
+"base": "v2.1.16",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "c52f97b4f03fa77fc81de035408e7a42a115d561",
+"base": "v2.2.9",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "bb1ccf561c8642571e6f21a475ca2d2f667c447f",
+"base": "v2.2.10",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "54900b3865b0ac6261ffeedd71e39c5e7f35907d",
+"base": "v2.3.4",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "3fe678e3d0b5d413afcc95baab897df0e9e20edc",
+"base": "v2.3.5",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "7881c1c9856c5f31d113ca028ae939e0c7705cd5",
+"base": "v2.4.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0498",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "95a6ffadc569f10281f365d30a2959adc54a838c",
+"base": "v2.4.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"8bc3ef690de29c68a36f473908774346a44d4038"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "995b2323ce39859cef04ba8bf3f4756dd537d6fc",
+"base": "v2.1.16",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"reposerver/repository/repository.go",
+"util/helm/helm.go"
+]
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "5235a1bbf0707e39c386cf0268674c13eefcde60",
+"base": "v2.2.10",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"reposerver/repository/repository.go",
+"util/helm/helm.go"
+]
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "ad6bb4c80a9aae9117e07268d7e2c48052253071",
+"base": "v2.3.5",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"reposerver/repository/repository.go",
+"util/helm/helm.go"
+]
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "190b9f68c47f11b1cfd2381204d7054acc310d8e",
+"base": "v2.4.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"reposerver/repository/repository.go",
+"util/helm/helm.go"
+]
+},
+{
+"advisory": "GO-2022-0499",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "9bcad48998d0d250bfdc59c4cf7d063725f07ca2",
+"base": "v2.4.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"04c305396458508a31d03d44afea07b1c620d7cd"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"reposerver/repository/repository.go",
+"util/helm/helm.go"
+]
+},
+{
+"advisory": "GO-2022-0882",
+"path": "github.com/argoproj/argo-cd",
+"slug": "argoproj_argo-cd",
+"tag": "4948a6d25fd4086645cf081d686cc52a490019f2",
+"base": "v1.5.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/session/session.go",
+"util/session/sessionmanager.go"
+]
+},
+{
+"advisory": "GO-2022-0882",
+"path": "github.com/argoproj/argo-cd",
+"slug": "argoproj_argo-cd",
+"tag": "133b40ad276b398fad22d7a230489bd09e5f6937",
+"base": "v1.5.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/session/session.go",
+"util/session/sessionmanager.go"
+]
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "dd03bdefefcdda9bf8ad1ac33a4e5b95a254143c",
+"base": "v2.5.10",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "62e47f6fc9953782a8815f73ed1db730fa592db9",
+"base": "v2.5.11",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "4438e70c437323288f1792d0b1f2c180aff42daf",
+"base": "v2.6.1",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2023-1577",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "e79638fc9702814437b33c749a85d8b592e05ee3",
+"base": "v2.6.2",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"fbb0b99b1ac3361b253052bd30259fa43a520945"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2023-1670",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "37f564296d1ac95781e7a9872277819144e54690",
+"base": "v2.6.6",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"cmd/argocd/commands/app.go",
+"reposerver/apiclient/mocks/RepoServerService_GenerateManifestWithFilesClient.go",
+"server/application/application.go",
+"server/application/mocks/Broadcaster.go",
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2023-1670",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "faddfa985111f8cc760756ea43ab837e3372ee5b",
+"base": "v2.6.7",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"cmd/argocd/commands/app.go",
+"server/application/application.go",
+"server/server.go"
+]
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "1419ee8b4c8dd62217f279e2a0e4ddfe32f54e57",
+"base": "v2.10.11",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "a24d14baf51a7e07c47cc22b5e99c6ac54ffa88d",
+"base": "v2.10.12",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "f6ba69e5c0658ed1c7bcfd7429aa418274bddc99",
+"base": "v2.11.2",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "35ff266bf59cf0efccb8392cf3d295ebb124c1e4",
+"base": "v2.11.3",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "6311552e65c727f86b717675fdab16a60ea39751",
+"base": "v2.9.16",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2024-2898",
+"path": "github.com/argoproj/argo-cd/v2",
+"slug": "argoproj_argo-cd",
+"tag": "944757f52cf1d427c50678bec5099f61c3560282",
+"base": "v2.9.17",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"c2647055c261a550e5da075793260f6524e65ad9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/cluster/cluster.go"
+]
+},
+{
+"advisory": "GO-2024-3189",
+"path": "github.com/btcsuite/btcd",
+"slug": "btcsuite_btcd",
+"tag": "1417d09cdde41c7af71df1e715b01c5c803867ee",
+"base": "v0.24.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"04469e600e7d4a58881e2e5447d19024e49800f5"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"txscript/opcode.go",
+"txscript/script.go",
+"txscript/sigvalidate.go",
+"txscript/taproot.go"
+]
+},
+{
+"advisory": "GO-2026-4538",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"tag": "728aaee77ddaf26bdff159f3eef673eda2560d49",
+"base": "v2.11.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"a1081194bfae4e0d8c227ec44aecb95eded55d1e"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"modules/caddyhttp/matchers.go"
+]
+},
+{
+"advisory": "GO-2026-6512",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"tag": "45868da05a94e4ce3437704729af0bb56659e7d4",
+"base": "v2.11.3",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"176b043b0104cee3f894023cd5a598ac29e404bb"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"modules/caddyhttp/rewrite/rewrite.go"
+]
+},
+{
+"advisory": "GO-2026-6512",
+"path": "github.com/caddyserver/caddy/v2",
+"slug": "caddyserver_caddy",
+"tag": "8ccca5e4eba49b0c778a9ce4b5078988851e4ff1",
+"base": "v2.11.4",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"176b043b0104cee3f894023cd5a598ac29e404bb"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"modules/caddyhttp/rewrite/rewrite.go"
+]
+},
+{
+"advisory": "GO-2023-2098",
+"path": "github.com/consensys/gnark",
+"slug": "consensys_gnark",
+"tag": "c38e8f62c3c8879f31af24ade1ce7bcdd1cdbca9",
+"base": "v0.9.0",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"59a4087261a6c73f13e80d695c17b398c3d0934f"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"frontend/cs/r1cs/api.go",
+"frontend/cs/r1cs/api_assertions.go",
+"frontend/cs/scs/api.go",
+"frontend/cs/scs/api_assertions.go",
+"internal/backend/circuits/hint.go",
+"std/math/bits/conversion_binary.go"
+]
+},
+{
+"advisory": "GO-2022-0784",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"tag": "498cae622a1e759508171965b2177a92fbec4954",
+"base": "v1.4.2",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"cmd/ctr/commands/shim/shim.go",
+"runtime/v1/linux/bundle.go",
+"runtime/v1/shim/client/client.go",
+"runtime/v2/runc/v1/service.go",
+"runtime/v2/runc/v2/service.go",
+"runtime/v2/shim/shim.go",
+"runtime/v2/shim/util_unix.go"
+]
+},
+{
+"advisory": "GO-2022-0784",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"tag": "8cd325167f7f257492af53a4c69373107f1ea7ef",
+"base": "v1.4.3",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"cmd/ctr/commands/shim/shim.go",
+"runtime/v1/linux/bundle.go",
+"runtime/v1/shim/client/client.go",
+"runtime/v2/runc/v1/service.go",
+"runtime/v2/runc/v2/service.go",
+"runtime/v2/shim/shim.go",
+"runtime/v2/shim/util_windows.go"
+]
+},
+{
+"advisory": "GO-2022-0803",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"tag": "cb1cd5f4eb215e57c2890d1515238f889ca6fa7a",
+"base": "v1.2.13",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"1ead8d9deb3b175bf40413b8c47b3d19c2262726"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"remotes/docker/fetcher.go"
+]
+},
+{
+"advisory": "GO-2022-0938",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"tag": "5775a37599768bd1b71050a7a3ce8092905c7b14",
+"base": "v1.4.10",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"5b46e404f6b9f661a205e28d59c982d3634148f8"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"runtime/v1/linux/bundle.go",
+"runtime/v2/bundle.go",
+"runtime/v2/bundle_linux.go",
+"snapshots/btrfs/btrfs.go"
+]
+},
+{
+"advisory": "GO-2022-0938",
+"path": "github.com/containerd/containerd",
+"slug": "containerd_containerd",
+"tag": "5bef4187759046c8ea073f2beaf70cc2dacf4112",
+"base": "v1.4.11",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"5b46e404f6b9f661a205e28d59c982d3634148f8"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"runtime/v1/linux/bundle.go",
+"runtime/v2/bundle.go",
+"snapshots/btrfs/btrfs.go"
+]
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"tag": "e5088ec3c6cd6eb0b54705802bb030c7e35feb85",
+"base": "v2.0.6",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/cri/io/container_io.go",
+"internal/cri/server/container_attach.go"
+]
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"tag": "629df421fb110796362f08bd0f29a6ca29c07e0d",
+"base": "v2.0.7",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/cri/io/container_io.go",
+"internal/cri/server/container_attach.go"
+]
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"tag": "bf1d70b4abc0a9b8ee37f05840da9e4b56307c10",
+"base": "v2.1.4",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/cri/io/container_io.go",
+"internal/cri/server/container_attach.go"
+]
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"tag": "fdc31fc7fb050fde770e3dc232f222205e4f19f8",
+"base": "v2.1.5",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/cri/io/container_io.go",
+"internal/cri/server/container_attach.go"
+]
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"tag": "0d987cd2bf1044ed718de119b8a551d0895b5355",
+"base": "v2.2.0-rc.1",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/cri/io/container_io.go",
+"internal/cri/server/container_attach.go"
+]
+},
+{
+"advisory": "GO-2025-4108",
+"path": "github.com/containerd/containerd/v2",
+"slug": "containerd_containerd",
+"tag": "292d9acd248c8f4e712816bc7042fe676b096773",
+"base": "v2.2.0",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/cri/io/container_io.go",
+"internal/cri/server/container_attach.go"
+]
+},
+{
+"advisory": "GO-2022-0829",
+"path": "github.com/crypto-org-chain/cronos",
+"slug": "crypto-org-chain_cronos",
+"tag": "cc423a68691b2a3a9427179c7f9233164fde4f7f",
+"base": "v0.8.0",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"2f2cc88b501b47149690fdef05afbbbe5bc116c9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"app/app.go"
+]
+},
+{
+"advisory": "GO-2024-2940",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"tag": "7861f2932284a84a7d5484549d7e0fd328130d9e",
+"base": "v2.6.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"1f8ac8bfe16100b0484d6c91e1e8361687324423",
+"3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/httpd/api_admin.go",
+"internal/httpd/api_http_user.go",
+"internal/httpd/api_utils.go",
+"internal/httpd/oidc.go",
+"internal/httpd/server.go",
+"internal/httpd/webadmin.go"
+]
+},
+{
+"advisory": "GO-2024-2940",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"tag": "a7ad813de7d63222db5af74ddcdcc54d1550be26",
+"base": "v2.6.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"1f8ac8bfe16100b0484d6c91e1e8361687324423",
+"3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/httpd/api_admin.go",
+"internal/httpd/api_http_user.go",
+"internal/httpd/api_utils.go",
+"internal/httpd/oidc.go",
+"internal/httpd/server.go",
+"internal/httpd/webadmin.go"
+]
+},
+{
+"advisory": "GO-2025-3458",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"tag": "d96b10f87113defbdb8559f0b31711444d1aff6b",
+"base": "v2.6.4",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/sftpd/ssh_cmd.go"
+]
+},
+{
+"advisory": "GO-2025-3458",
+"path": "github.com/drakkan/sftpgo/v2",
+"slug": "drakkan_sftpgo",
+"tag": "7aa7bcdf232cc3eb09e4caf5fecc4d456b648bf0",
+"base": "v2.6.5",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"internal/sftpd/ssh_cmd.go"
+]
+},
+{
+"advisory": "GO-2021-0063",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "dd424d5dd2c62081479c31c794e0079ba0c4a035",
+"base": "v1.9.24",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"les/server_handler.go"
+]
+},
+{
+"advisory": "GO-2021-0063",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "7aafac6f3efe4c5d0249c448f7d17942b74ec673",
+"base": "v1.9.25",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"les/server_handler.go"
+]
+},
+{
+"advisory": "GO-2021-0075",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "448689225faac7b149f35fdac1dd11f51646e865",
+"base": "v1.8.10",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"a5237a27eaf81946a3edb4fafe13ed6359d119e4"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"les/handler.go"
+]
+},
+{
+"advisory": "GO-2022-0775",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "b45d6986b1c144efccac898ee9eb28cb7c3551a2",
+"base": "v1.9.24",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"d990df909d7839640143344e79356754384dcdd0"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"consensus/ethash/algorithm.go"
+]
+},
+{
+"advisory": "GO-2022-0871",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "183538a3d0ed5aef405a23e79c1a5a010a0c925d",
+"base": "v1.8.13",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"106d196ec4a6451efedc60ab15957f231fa85639"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"eth/api_tracer.go"
+]
+},
+{
+"advisory": "GO-2022-0871",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "eade70baa1a474b9f13f5bb298635730d0a4eab3",
+"base": "v1.8.14",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"106d196ec4a6451efedc60ab15957f231fa85639"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"eth/api_tracer.go"
+]
+},
+{
+"advisory": "GO-2026-4315",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "c8274f4c695208245be80f9606487c99d65ff5d4",
+"base": "v1.16.7",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"abeb78c647e354ed922726a1d719ac7bc64a07e2"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"crypto/ecies/ecies.go",
+"eth/fetcher/tx_fetcher.go"
+]
+},
+{
+"advisory": "GO-2026-4315",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "9be73d0897ff9bc807953f0749f5c532d5d2dba1",
+"base": "v1.16.8",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"abeb78c647e354ed922726a1d719ac7bc64a07e2"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"crypto/ecies/ecies.go",
+"eth/fetcher/tx_fetcher.go"
+]
+},
+{
+"advisory": "GO-2026-4511",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "685ef2fcf35807ce714b0d13508dd4dd730ddb77",
+"base": "v1.16.8",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"crypto/ecies/ecies.go"
+]
+},
+{
+"advisory": "GO-2026-4511",
+"path": "github.com/ethereum/go-ethereum",
+"slug": "ethereum_go-ethereum",
+"tag": "5689a68f0bb91e7cf7087109d2d07a6ad3faba5d",
+"base": "v1.16.9",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"crypto/ecies/ecies.go"
+]
+},
+{
+"advisory": "GO-2022-0348",
+"path": "github.com/tharsis/evmos/v2",
+"slug": "evmos_evmos",
+"tag": "0e1fb89b64e7806ce9069a76d397c314af308276",
+"base": "v2.0.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"28870258d4ee9f1b8aeef5eba891681f89348f71"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"client/docs/statik/statik.go",
+"x/claims/keeper/ibc_callbacks.go",
+"x/inflation/genesis.go",
+"x/inflation/keeper/hooks.go"
+]
+},
+{
+"advisory": "GO-2026-6310",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "3e1352ae643196fa8c486360873ab16df418b546",
+"base": "v1.7.18",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"common/frozenAccounts.go",
+"core/kapp/accounts/accounts.go",
+"core/kapp/ito/ito.go",
+"core/kapp/kda/create.go",
+"core/kapp/kda/kda.go",
+"core/kapp/kda/trigger.go",
+"core/kapp/kdaFeesPool/actions.go",
+"core/kapp/market/market.go",
+"core/kapp/systemAccount/systemAcount.go",
+"core/kapp/validators/validators.go",
+"core/process/block/preprocess/transactions.go",
+"core/process/transaction/txProcess.go",
+"data/state/accountsCacher.go",
+"indexer/elasticProcessor.go",
+"kvm/mock/world/worldAccountsCacher.go",
+"node/node.go",
+"node/nodeTransactions.go"
+]
+},
+{
+"advisory": "GO-2026-6310",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "e03005efbe87e8e95857daf30ccf50940c6d1a74",
+"base": "v1.7.19",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"core/kapp/accounts/accounts.go",
+"core/kapp/ito/ito.go",
+"core/kapp/kda/create.go",
+"core/kapp/kda/trigger.go",
+"core/kapp/kdaFeesPool/actions.go",
+"core/kapp/market/market.go",
+"core/kapp/systemAccount/systemAcount.go",
+"core/kapp/validators/validators.go",
+"core/process/block/preprocess/transactions.go",
+"core/process/transaction/txProcess.go",
+"indexer/elasticProcessor.go",
+"node/node.go",
+"node/nodeTransactions.go"
+]
+},
+{
+"advisory": "GO-2026-6330",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "8c42d3214dcf5edfd7f2e3eb4a93d3b5a5702d70",
+"base": "v1.7.18",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"common/frozenAccounts.go",
+"core/kapp/accounts/accounts.go",
+"core/kapp/ito/ito.go",
+"core/kapp/kda/create.go",
+"core/kapp/kda/kda.go",
+"core/kapp/kda/trigger.go",
+"core/kapp/kdaFeesPool/actions.go",
+"core/kapp/market/market.go",
+"core/kapp/systemAccount/systemAcount.go",
+"core/kapp/validators/validators.go",
+"core/process/block/preprocess/transactions.go",
+"core/process/transaction/txProcess.go",
+"data/state/accountsCacher.go",
+"indexer/elasticProcessor.go",
+"kvm/mock/world/worldAccountsCacher.go",
+"node/node.go",
+"node/nodeTransactions.go"
+]
+},
+{
+"advisory": "GO-2026-6330",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "d76d807620a195c691be2e4cbf0d8d965cfa1299",
+"base": "v1.7.19",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"core/kapp/accounts/accounts.go",
+"core/kapp/ito/ito.go",
+"core/kapp/kda/create.go",
+"core/kapp/kda/trigger.go",
+"core/kapp/kdaFeesPool/actions.go",
+"core/kapp/market/market.go",
+"core/kapp/systemAccount/systemAcount.go",
+"core/kapp/validators/validators.go",
+"core/process/block/preprocess/transactions.go",
+"core/process/transaction/txProcess.go",
+"indexer/elasticProcessor.go",
+"node/node.go",
+"node/nodeTransactions.go"
+]
+},
+{
+"advisory": "GO-2026-6581",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "bf638c91a696ae05fc92b48dd2bc706c2da8ce88",
+"base": "v1.7.20",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"b8af922e749ec1fa7451b2c6e7c9f634d8603be2"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"network/api/api.go",
+"network/api/websocket/routes.go",
+"websocket/client.go",
+"websocket/websocket.go"
+]
+},
+{
+"advisory": "GO-2026-6582",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "52815c09b4278e3d7b15e8b9f4eaf99881913b1e",
+"base": "v1.7.19",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"core/kapp/accounts/accounts.go",
+"core/kapp/builtInFunctions/kleverUpdateAccountPermission.go"
+]
+},
+{
+"advisory": "GO-2026-6582",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "fa15faeaf528dc2e86e946f4a49a0ab6242734ea",
+"base": "v1.7.20",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"core/kapp/accounts/accounts.go",
+"core/kapp/builtInFunctions/kleverUpdateAccountPermission.go"
+]
+},
+{
+"advisory": "GO-2026-6583",
+"path": "github.com/klever-io/klever-go",
+"slug": "klever-io_klever-go",
+"tag": "1b46223f6b73b3f7a68721d80722c79b6e39a05c",
+"base": "v1.7.19",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"a2740c985a788fb69e17742ea4f0c37c440733b2"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"cmd/seednode/api/api.go",
+"cmd/seednode/main.go",
+"config/api.go",
+"network/api/api.go",
+"network/api/logs/logSender.go"
+]
+},
+{
+"advisory": "GO-2022-1200",
+"path": "github.com/ElrondNetwork/elrond-go",
+"slug": "multiversx_mx-chain-go",
+"tag": "4196e4b05b0065d71df72875ba412838b8cd90d5",
+"base": "v1.3.49",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"process/block/preprocess/basePreProcess.go"
+]
+},
+{
+"advisory": "GO-2022-1200",
+"path": "github.com/ElrondNetwork/elrond-go",
+"slug": "multiversx_mx-chain-go",
+"tag": "f180932f3438804e3052e68a501627a2b7e4be34",
+"base": "v1.3.50",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"process/block/preprocess/basePreProcess.go"
+]
+},
+{
+"advisory": "GO-2023-1806",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"tag": "04f771108590f28b427f9e983fd6a5b2a5bc3289",
+"base": "v1.4.15",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"97295471465f4b5f79e51b32f8b7111f8d921606"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"process/transaction/metaProcess.go"
+]
+},
+{
+"advisory": "GO-2023-1806",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"tag": "e6746f4afb38e39841f1bdf4d861b81d5de362e3",
+"base": "v1.4.16",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"97295471465f4b5f79e51b32f8b7111f8d921606"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"process/transaction/metaProcess.go"
+]
+},
+{
+"advisory": "GO-2023-1912",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"tag": "4be524d9853c51886f76dbf56bc4a79ba8bf5d0f",
+"base": "v1.4.16",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"babdb144f1316ab6176bf3dbd7d4621120414d43"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"integrationTests/testInitializer.go",
+"process/transaction/shardProcess.go"
+]
+},
+{
+"advisory": "GO-2023-1912",
+"path": "github.com/multiversx/mx-chain-go",
+"slug": "multiversx_mx-chain-go",
+"tag": "b34330fd1193bc970ec63b83134fc38fe06dbe1c",
+"base": "v1.4.17",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"babdb144f1316ab6176bf3dbd7d4621120414d43"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"integrationTests/testInitializer.go",
+"process/transaction/shardProcess.go"
+]
+},
+{
+"advisory": "GO-2026-4836",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"tag": "023f94e5064762f1d7772b736ccf156ad53b0217",
+"base": "v2.11.14",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"b5b63cfc35a57075e09c1f57503d31721bed8099"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/auth.go",
+"server/mqtt.go"
+]
+},
+{
+"advisory": "GO-2026-4836",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"tag": "6342ed2eec4d11cc730863639a17ab1f57f939aa",
+"base": "v2.11.15",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"b5b63cfc35a57075e09c1f57503d31721bed8099"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/auth.go",
+"server/mqtt.go"
+]
+},
+{
+"advisory": "GO-2026-4836",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"tag": "05d6c38472894e9c154d27c3434f90beca3e1a87",
+"base": "v2.12.5",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"b5b63cfc35a57075e09c1f57503d31721bed8099"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/auth.go",
+"server/mqtt.go"
+]
+},
+{
+"advisory": "GO-2026-4836",
+"path": "github.com/nats-io/nats-server/v2",
+"slug": "nats-io_nats-server",
+"tag": "75f8e5d5e35a90a29900c1ef82aa7d7a3300f174",
+"base": "v2.12.6",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"b5b63cfc35a57075e09c1f57503d31721bed8099"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/auth.go",
+"server/mqtt.go"
+]
+},
+{
+"advisory": "GO-2022-1080",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "45ac48dd696eb62e77da37021cccef84a62da1a8",
+"base": "v0.2.3",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"b466769cc100b2065047786578718d313f52695b"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/commands/check.go",
+"server/commands/check_utils.go",
+"server/commands/expand.go",
+"server/test/check.go",
+"server/test/expand.go"
+]
+},
+{
+"advisory": "GO-2022-1081",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "d6f16b88183b118892e5d2dc965472e8aa23bfec",
+"base": "v0.2.3",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"c8db1ee3d2a366f18e585dd33236340e76e784c4"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/typesystem/typesystem.go",
+"server/test/write_authzmodel.go"
+]
+},
+{
+"advisory": "GO-2022-1099",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "e40d1700051e70e025387fd31eeac9e9b93d1549",
+"base": "v0.2.5",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"776e80505e8d184b2286acc8268d8d74f36a9984"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/typesystem/typesystem.go",
+"server/commands/check.go",
+"server/commands/expand.go",
+"server/commands/write.go",
+"server/test/check.go",
+"server/test/expand.go",
+"server/test/write_authzmodel.go"
+]
+},
+{
+"advisory": "GO-2024-2477",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "049d372d06787c6ce7bf558d18953d7e844fffea",
+"base": "v1.4.3",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"908ac85c8b7769c8042cca31886df8db01976c39"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/commands/list_objects.go",
+"pkg/server/test/list_objects.go",
+"pkg/server/test/reverse_expand.go",
+"pkg/testfixtures/storage/mysql.go",
+"pkg/testfixtures/storage/postgres.go"
+]
+},
+{
+"advisory": "GO-2025-3707",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "b656fd58a346207ed07d7d35da26ac5bb3ca1220",
+"base": "v1.8.12",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/storage/storagewrappers/combinedtuplereader.go"
+]
+},
+{
+"advisory": "GO-2025-3707",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "4bb76d9141e95d702875a74718192fce56621ec0",
+"base": "v1.8.13",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/storage/storagewrappers/combinedtuplereader.go"
+]
+},
+{
+"advisory": "GO-2026-4446",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "1e4859760a542ac8ced179a8ad100f1ff1279495",
+"base": "v1.11.2",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/storage/tuple_iterators.go"
+]
+},
+{
+"advisory": "GO-2026-4446",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "3d6a0e864ec92ed33cf3a21b9752d2ae87ec535e",
+"base": "v1.11.3",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/storage/tuple_iterators.go"
+]
+},
+{
+"advisory": "GO-2026-6488",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "7a718c5d53ab88a603d4ebe1c38f3bc3c261f1b8",
+"base": "v1.18.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/commands/listusers/list_users_rpc.go"
+]
+},
+{
+"advisory": "GO-2026-6488",
+"path": "github.com/openfga/openfga",
+"slug": "openfga_openfga",
+"tag": "bb10a49f2b418dc08d86e3cbfa0594d4613f9549",
+"base": "v1.18.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/commands/listusers/list_users_rpc.go"
+]
+},
+{
+"advisory": "GO-2023-2160",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"tag": "8e51cf9df4d5b7a146e6bcc87a5e496720501d8a",
+"base": "v0.37.2",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"connection.go"
+]
+},
+{
+"advisory": "GO-2023-2160",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"tag": "8e01573ee2776023067a46065c609e166cf7ef46",
+"base": "v0.37.3",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"connection.go"
+]
+},
+{
+"advisory": "GO-2024-3302",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"tag": "2064492424561bdf2f8074a90a5fe82a92253006",
+"base": "v0.48.1",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"ca31dd355cbe5fc6c5807992d9d1149c66c96a50"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"sys_conn_df_linux.go"
+]
+},
+{
+"advisory": "GO-2024-3302",
+"path": "github.com/quic-go/quic-go",
+"slug": "quic-go_quic-go",
+"tag": "51f01ef483ddeb95475a1296c32f4958dba0b629",
+"base": "v0.48.2",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"ca31dd355cbe5fc6c5807992d9d1149c66c96a50"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"sys_conn_df_linux.go"
+]
+},
+{
+"advisory": "GO-2025-3719",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "7bb2a66cd0c8cffcb411544765e3483597a70299",
+"base": "v2.11.24",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"08d5dfee0164aa54dd44a467870042e18e8d3f00"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/muxer/http/mux.go",
+"pkg/server/server_entrypoint_tcp.go"
+]
+},
+{
+"advisory": "GO-2025-3719",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "1d0d3f458d46b8c013682e306ecf38a7433c06c4",
+"base": "v2.11.25",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"08d5dfee0164aa54dd44a467870042e18e8d3f00"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/muxer/http/mux.go",
+"pkg/server/server_entrypoint_tcp.go"
+]
+},
+{
+"advisory": "GO-2026-5760",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "846df372590c10fbf370255c185bc1f7e17f47b9",
+"base": "v2.11.42",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"df00d82fc7f12e07199551832b54de6d0e55414d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes.go",
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-5760",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "c28235a3ab1c6fdb62cb38bc94cf68999813bf25",
+"base": "v2.11.43",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"df00d82fc7f12e07199551832b54de6d0e55414d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes.go",
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-5760",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "7b22fd108184a17ba4dde68137e4012221b55a44",
+"base": "v3.6.13",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"df00d82fc7f12e07199551832b54de6d0e55414d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes.go",
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-5760",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "96bc78ef28aa7e469923b65ce9bdf4292e6894de",
+"base": "v3.7.0-rc.1",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"df00d82fc7f12e07199551832b54de6d0e55414d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes.go",
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "66d6d9f920ff010de99d83d22fddacf03b003d71",
+"base": "v2.11.53",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "c89a568926576a7c64b9780277e7da6e4b5264dd",
+"base": "v2.11.54",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "d97ea16eb78d1ff3cf312474d621444e7aefae10",
+"base": "v3.6.24",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "2ab241f62a7175a7d4b9ecef64d0fbddc14e84ee",
+"base": "v3.6.25",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-6203",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "41956af41b16a8f4af470a2da5b2eab255b3f865",
+"base": "v3.7.9",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"65ebf4b47fbdc33e3856803a5844a404e094d52d"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/provider/kubernetes/crd/kubernetes_http.go"
+]
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "502977b4159f4e0c12becc373366c79799144fe6",
+"base": "v2.11.51",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/config/static/entrypoints.go",
+"pkg/server/server_entrypoint_tcp.go"
+]
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "9c1748ca0ce186aeb7ec3b9486d988f5d5f9cb37",
+"base": "v3.6.22",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/server_entrypoint_tcp.go"
+]
+},
+{
+"advisory": "GO-2026-6211",
+"path": "github.com/traefik/traefik/v3",
+"slug": "traefik_traefik",
+"tag": "e6e98ab8bf2a4c0596069b305bbc9b024bbbc61d",
+"base": "v3.7.6",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/server_entrypoint_tcp.go"
+]
+},
+{
+"advisory": "GO-2026-6454",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "49ca154844ec4e0cdba903afa874f8a63376078d",
+"base": "v2.11.55",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"a8d0bc425859dde7481a6c9a324e610b81d754d0"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/server_entrypoint_tcp_http3.go"
+]
+},
+{
+"advisory": "GO-2026-6454",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "fb6366870dd66b6efda90b906bd956142d64c0b8",
+"base": "v2.11.56",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"a8d0bc425859dde7481a6c9a324e610b81d754d0"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/server_entrypoint_tcp_http3.go"
+]
+},
+{
+"advisory": "GO-2026-6465",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "d27f3b13515b3065039139f762d1a85e8423de42",
+"base": "v2.11.56",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"58d1e9ca204526823211e30fd4634101c59d58e9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/server_entrypoint_tcp.go",
+"pkg/server/service/proxy.go"
+]
+},
+{
+"advisory": "GO-2026-6465",
+"path": "github.com/traefik/traefik/v2",
+"slug": "traefik_traefik",
+"tag": "c73c5855240a862d400b762e62c823a1fb0b59ac",
+"base": "v2.11.57",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"58d1e9ca204526823211e30fd4634101c59d58e9"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"pkg/server/server_entrypoint_tcp.go",
+"pkg/server/service/proxy.go"
+]
+},
+{
+"advisory": "GO-2023-2036",
+"path": "github.com/usememos/memos",
+"slug": "usememos_memos",
+"tag": "8c2be4910ba57ed7664603ba8d7f05b168680fde",
+"base": "v0.13.2",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"c9aa2eeb9852047e4f41915eb30726bd25f07ecd"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/jwt.go"
+]
+},
+{
+"advisory": "GO-2023-2065",
+"path": "github.com/usememos/memos",
+"slug": "usememos_memos",
+"tag": "39bde23caca75d6215720f93080c89b6f4159ec4",
+"base": "v0.15.0",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"plugin/http-getter/image.go"
+]
+},
+{
+"advisory": "GO-2023-2065",
+"path": "github.com/usememos/memos",
+"slug": "usememos_memos",
+"tag": "bedfb596b55311e380487a7bc6ff620cf4b6b633",
+"base": "v0.15.1",
+"truth": "vuln",
+"kind": "syn2-revert",
+"patch_commits": [
+"97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"plugin/http-getter/image.go"
+]
+},
+{
+"advisory": "GO-2025-4216",
+"path": "github.com/usememos/memos",
+"slug": "usememos_memos",
+"tag": "614e353ae5c86b81820cef301261062804fe3b17",
+"base": "v0.25.2",
+"truth": "safe",
+"kind": "syn2-backport",
+"patch_commits": [
+"769dcd0cf9be83d472829f6e7903b201e42f6b3c"
+],
+"entry_dir": "bench/data/vulndb",
+"variant": "rename",
+"files_changed": [
+"server/router/api/v1/idp_service.go",
+"server/router/api/v1/memo_attachment_service.go",
+"server/router/api/v1/memo_relation_service.go",
+"server/router/api/v1/reaction_service.go",
+"server/router/api/v1/user_service.go"
+]
+}
+]

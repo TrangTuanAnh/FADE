@@ -1,0 +1,52 @@
+{
+ "id": "GHSA-7g4w-cg88-2cq2",
+ "source": "repository advisory only (not in GitHub Advisory DB, OSV or Go vulndb as of 2026-10-09)",
+ "published": "2026-08-28T00:00:00Z",
+ "summary": "Balance underflow in EVM StateDB (critical; exploited 2026-08-20..25)",
+ "aliases": [],
+ "references": [
+  {
+   "type": "FIX",
+   "url": "https://github.com/cosmos/evm/pull/1176"
+  },
+  {
+   "type": "FIX",
+   "url": "https://github.com/cosmos/evm/pull/1253"
+  },
+  {
+   "type": "FIX",
+   "url": "https://github.com/cosmos/evm/pull/1254"
+  }
+ ],
+ "fix_commits_short": [
+  "82b3ef6c8",
+  "0182da198"
+ ],
+ "affected": [
+  {
+   "package": {
+    "name": "github.com/cosmos/evm",
+    "ecosystem": "Go"
+   },
+   "ranges": [
+    {
+     "type": "SEMVER",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "0.6.2"
+      },
+      {
+       "introduced": "0.7.0"
+      },
+      {
+       "fixed": "0.7.2"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

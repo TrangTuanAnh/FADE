@@ -1,0 +1,4329 @@
+{
+ "meta": {
+  "evaluator": "bench-eval-1",
+  "evaluator_sha256": "d917b57e17b953f4241f7f5917b93b60f279304c8e156381c7742b645bf4f891",
+  "split": "devx_syn",
+  "split_sha256": "3e961326d1bcd7c2fa84d37bc8faf939b496896411aee7afdbc14705ef04c39c",
+  "method": "fade",
+  "oracle_dir": "<local-path>",
+  "oracle_commit": "474d84b6f5ad361f6851d5ab22be9aa1bcca3c9e",
+  "oracle_dirty": false,
+  "oracle_s07_sha256": "a57cbb32d7d50204826ffa369e232d9c6cd5a66945fa8a030c9194d4b7bc2540",
+  "workers": 6,
+  "limit": 0,
+  "flags": {},
+  "started": "2026-10-10T23:26:39",
+  "wall_seconds": 19.9,
+  "item_seconds_sum": 116.6,
+  "peak_rss_mb": 114.5,
+  "errors": 0
+ },
+ "metrics": {
+  "n": 82,
+  "decided": 53,
+  "TP": 22,
+  "FP": 1,
+  "TN": 27,
+  "FN": 3,
+  "C_correct_rate": 0.5976,
+  "W_wrong_rate": 0.0488,
+  "coverage": 0.6463,
+  "accuracy_decided": 0.9245,
+  "precision_vuln": 0.9565,
+  "recall_vuln_all": 0.55,
+  "FPR_all_safe": 0.0238,
+  "safe_correct_all": 0.6429
+ },
+ "by_repo": {
+  "charmbracelet_soft-serve": {
+   "n": 12,
+   "decided": 8,
+   "TP": 4,
+   "FP": 0,
+   "TN": 4,
+   "FN": 0,
+   "C_correct_rate": 0.6667,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.6667,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 0.6667,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.6667
+  },
+  "cilium_cilium": {
+   "n": 11,
+   "decided": 11,
+   "TP": 5,
+   "FP": 0,
+   "TN": 6,
+   "FN": 0,
+   "C_correct_rate": 1.0,
+   "W_wrong_rate": 0.0,
+   "coverage": 1.0,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 1.0,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 1.0
+  },
+  "coder_coder": {
+   "n": 18,
+   "decided": 4,
+   "TP": 0,
+   "FP": 0,
+   "TN": 2,
+   "FN": 2,
+   "C_correct_rate": 0.1111,
+   "W_wrong_rate": 0.1111,
+   "coverage": 0.2222,
+   "accuracy_decided": 0.5,
+   "precision_vuln": null,
+   "recall_vuln_all": 0.0,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.2222
+  },
+  "filebrowser_filebrowser": {
+   "n": 10,
+   "decided": 8,
+   "TP": 3,
+   "FP": 0,
+   "TN": 5,
+   "FN": 0,
+   "C_correct_rate": 0.8,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.8,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 0.75,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.8333
+  },
+  "hashicorp_nomad": {
+   "n": 6,
+   "decided": 4,
+   "TP": 2,
+   "FP": 0,
+   "TN": 2,
+   "FN": 0,
+   "C_correct_rate": 0.6667,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.6667,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 0.6667,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.6667
+  },
+  "hashicorp_vault": {
+   "n": 8,
+   "decided": 6,
+   "TP": 3,
+   "FP": 0,
+   "TN": 3,
+   "FN": 0,
+   "C_correct_rate": 0.75,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.75,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 0.75,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.75
+  },
+  "pterodactyl_wings": {
+   "n": 10,
+   "decided": 9,
+   "TP": 4,
+   "FP": 1,
+   "TN": 4,
+   "FN": 0,
+   "C_correct_rate": 0.8,
+   "W_wrong_rate": 0.1,
+   "coverage": 0.9,
+   "accuracy_decided": 0.8889,
+   "precision_vuln": 0.8,
+   "recall_vuln_all": 0.8,
+   "FPR_all_safe": 0.2,
+   "safe_correct_all": 0.8
+  },
+  "rclone_rclone": {
+   "n": 7,
+   "decided": 3,
+   "TP": 1,
+   "FP": 0,
+   "TN": 1,
+   "FN": 1,
+   "C_correct_rate": 0.2857,
+   "W_wrong_rate": 0.1429,
+   "coverage": 0.4286,
+   "accuracy_decided": 0.6667,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 0.25,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.3333
+  }
+ },
+ "how": {
+  "safe|safe|content": 26,
+  "vuln|vuln|content": 21,
+  "vuln|unknown|no conclusive evidence": 15,
+  "safe|unknown|no conclusive evidence": 14,
+  "vuln|safe|vulnerable-symbols-absent": 2,
+  "safe|vuln|content-partial": 1,
+  "vuln|safe|content": 1,
+  "safe|safe|content-partial": 1,
+  "vuln|vuln|content-partial": 1
+ },
+ "rows": [
+  {
+   "advisory": "GO-2023-2097",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "e530d6a32a265380154e788bc729c25d392acd0c",
+   "truth": "safe",
+   "base": "v0.6.1",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.6.2",
+    "eol_line": false,
+    "scope": [
+     "server/ssh/middleware.go",
+     "server/ssh/ssh.go"
+    ],
+    "prev_tag": "v0.6.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "server/ssh/middleware.go",
+       "used": "server/ssh/middleware.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "server/ssh/ssh.go",
+       "used": "server/ssh/ssh.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 18,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.96
+  },
+  {
+   "advisory": "GO-2023-2097",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "d853c1c29aa61305639aee4b1a60b61328ddb911",
+   "truth": "vuln",
+   "base": "v0.6.2",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.6.2",
+    "eol_line": false,
+    "scope": [
+     "server/ssh/middleware.go",
+     "server/ssh/ssh.go"
+    ],
+    "prev_tag": "v0.6.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "server/ssh/middleware.go",
+       "used": "server/ssh/middleware.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "server/ssh/ssh.go",
+       "used": "server/ssh/ssh.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 18,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.94
+  },
+  {
+   "advisory": "GO-2024-3019",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "13cfc6b60a21394aacad92997e42c8dff4a2a682",
+   "truth": "safe",
+   "base": "v0.7.4",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.7.5",
+    "eol_line": false,
+    "scope": [
+     "pkg/ssh/cmd/git.go"
+    ],
+    "prev_tag": "v0.7.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "pkg/ssh/cmd/git.go",
+       "used": "pkg/ssh/cmd/git.go",
+       "A": 0.0,
+       "R": 0.3333333333333333,
+       "n_add": 1,
+       "n_rem": 3,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.48
+  },
+  {
+   "advisory": "GO-2024-3019",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "23cd30d7da642a89d84b541132587bd6c6837ae1",
+   "truth": "vuln",
+   "base": "v0.7.5",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.7.5",
+    "eol_line": false,
+    "scope": [
+     "pkg/ssh/cmd/git.go"
+    ],
+    "prev_tag": "v0.7.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "pkg/ssh/cmd/git.go",
+       "used": "pkg/ssh/cmd/git.go",
+       "A": 1.0,
+       "R": 0.6666666666666666,
+       "n_add": 1,
+       "n_rem": 3,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.15
+  },
+  {
+   "advisory": "GO-2025-3374",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "a2c1dfe2a5f55a27f20ae1e1244ce22a26cf914e",
+   "truth": "safe",
+   "base": "v0.8.1",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.8.2",
+    "eol_line": false,
+    "scope": [
+     "pkg/backend/repo.go",
+     "pkg/ssh/cmd/cmd.go",
+     "pkg/utils/utils.go"
+    ],
+    "prev_tag": "v0.8.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/backend/repo.go",
+       "used": "pkg/backend/repo.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 9,
+       "n_rem": 11,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "pkg/utils/utils.go",
+       "used": "pkg/utils/utils.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.99
+  },
+  {
+   "advisory": "GO-2025-4111",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "3796839940974cd69c4ff8f862370090fa82cf55",
+   "truth": "safe",
+   "base": "v0.11.0",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.11.1",
+    "eol_line": false,
+    "scope": [
+     "pkg/backend/webhooks.go",
+     "pkg/webhook/validator.go",
+     "pkg/webhook/webhook.go"
+    ],
+    "prev_tag": "v0.11.0",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/backend/webhooks.go",
+       "used": "pkg/backend/webhooks.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "pkg/webhook/webhook.go",
+       "used": "pkg/webhook/webhook.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 20,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.09
+  },
+  {
+   "advisory": "GO-2025-4111",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "8de031aa0b3d37e36817df7fe71bfeb20ada7759",
+   "truth": "vuln",
+   "base": "v0.11.1",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.11.1",
+    "eol_line": false,
+    "scope": [
+     "pkg/backend/webhooks.go",
+     "pkg/webhook/validator.go",
+     "pkg/webhook/webhook.go"
+    ],
+    "prev_tag": "v0.11.0",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/backend/webhooks.go",
+       "used": "pkg/backend/webhooks.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "pkg/webhook/webhook.go",
+       "used": "pkg/webhook/webhook.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 20,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.38
+  },
+  {
+   "advisory": "GO-2026-4290",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "5fde94a7703bf6279e2c08297f916aeebdd2732d",
+   "truth": "safe",
+   "base": "v0.11.1",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.11.2",
+    "eol_line": false,
+    "scope": [
+     "pkg/web/git_lfs.go"
+    ],
+    "prev_tag": "v0.11.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "pkg/web/git_lfs.go",
+       "used": "pkg/web/git_lfs.go",
+       "A": 0.75,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.5
+  },
+  {
+   "advisory": "GO-2026-4290",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "130fa3512859c6ab4318b8f9acd0e4c2ad5d2b88",
+   "truth": "vuln",
+   "base": "v0.11.2",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.11.2",
+    "eol_line": false,
+    "scope": [
+     "pkg/web/git_lfs.go"
+    ],
+    "prev_tag": "v0.11.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "pkg/web/git_lfs.go",
+       "used": "pkg/web/git_lfs.go",
+       "A": 0.25,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.11
+  },
+  {
+   "advisory": "GO-2026-4353",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "e4db4b280dad779e17a703067e86cef430f70895",
+   "truth": "safe",
+   "base": "v0.11.2",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.11.3",
+    "eol_line": false,
+    "scope": [
+     "pkg/ssh/middleware.go",
+     "pkg/ssh/ssh.go"
+    ],
+    "prev_tag": "v0.11.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/ssh/middleware.go",
+       "used": "pkg/ssh/middleware.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 11,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "pkg/ssh/ssh.go",
+       "used": "pkg/ssh/ssh.go",
+       "A": null,
+       "R": 0.2222222222222222,
+       "n_add": 0,
+       "n_rem": 9,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.97
+  },
+  {
+   "advisory": "GO-2026-4353",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "a0545e7d9ffb3e85aa0b7b8101af23a476346105",
+   "truth": "vuln",
+   "base": "v0.11.3",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.11.3",
+    "eol_line": false,
+    "scope": [
+     "pkg/ssh/middleware.go",
+     "pkg/ssh/ssh.go"
+    ],
+    "prev_tag": "v0.11.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/ssh/middleware.go",
+       "used": "pkg/ssh/middleware.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "pkg/ssh/ssh.go",
+       "used": "pkg/ssh/ssh.go",
+       "A": null,
+       "R": 0.7777777777777778,
+       "n_add": 0,
+       "n_rem": 9,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.91
+  },
+  {
+   "advisory": "GO-2026-4634",
+   "path": "github.com/charmbracelet/soft-serve",
+   "slug": "charmbracelet_soft-serve",
+   "tag": "59561aa80825df2ce10d811dd83a7b46f2a8ceb5",
+   "truth": "vuln",
+   "base": "v0.11.4",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.11.4",
+    "eol_line": false,
+    "scope": [
+     "pkg/ssrf/ssrf.go"
+    ],
+    "prev_tag": "v0.11.3",
+    "signature_calibration": {
+     "source": "fix-commit-self-calibrated",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/ssrf/ssrf.go",
+       "used": "pkg/ssrf/ssrf.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 5,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.41
+  },
+  {
+   "advisory": "GO-2024-3208",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "9b412e1aa6131a1a8be6659daf0e38b1ad547e5e",
+   "truth": "safe",
+   "base": "v1.14.15",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.14.16",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/mapstate.go"
+    ],
+    "prev_tag": "v1.14.15",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/mapstate.go",
+       "used": "pkg/policy/mapstate.go",
+       "A": 1.0,
+       "R": 0.15384615384615385,
+       "n_add": 32,
+       "n_rem": 13,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.03
+  },
+  {
+   "advisory": "GO-2024-3208",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "31619bc6b7becd6a9c534a4c3f663ea0c8cf3603",
+   "truth": "vuln",
+   "base": "v1.14.16",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.14.16",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/mapstate.go"
+    ],
+    "prev_tag": "v1.14.15",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/mapstate.go",
+       "used": "pkg/policy/mapstate.go",
+       "A": 0.0,
+       "R": 0.8461538461538461,
+       "n_add": 32,
+       "n_rem": 13,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.47
+  },
+  {
+   "advisory": "GO-2024-3208",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "9884068920d04c161ccaacb09fc5dd5526ff6ec9",
+   "truth": "safe",
+   "base": "v1.15.9",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.15.10",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/mapstate.go"
+    ],
+    "prev_tag": "v1.15.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/mapstate.go",
+       "used": "pkg/policy/mapstate.go",
+       "A": 1.0,
+       "R": 0.16666666666666666,
+       "n_add": 27,
+       "n_rem": 12,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.94
+  },
+  {
+   "advisory": "GO-2025-4167",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "59db7a5fb4d1a3fd8c3c5b8424764ae563831627",
+   "truth": "safe",
+   "base": "v1.16.16",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.16.17",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/api/egress.go",
+     "pkg/policy/api/ingress.go"
+    ],
+    "prev_tag": "v1.16.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/api/egress.go",
+       "used": "pkg/policy/api/egress.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "pkg/policy/api/ingress.go",
+       "used": "pkg/policy/api/ingress.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 3,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.07
+  },
+  {
+   "advisory": "GO-2025-4167",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "385a5c416992f6479733a1a8bd97aebb0503f061",
+   "truth": "vuln",
+   "base": "v1.16.17",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.16.17",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/api/egress.go",
+     "pkg/policy/api/ingress.go"
+    ],
+    "prev_tag": "v1.16.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/api/egress.go",
+       "used": "pkg/policy/api/egress.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "pkg/policy/api/ingress.go",
+       "used": "pkg/policy/api/ingress.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 3,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.93
+  },
+  {
+   "advisory": "GO-2025-4167",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "abf08cf8c6bd2115262447b8ed85821972e256e8",
+   "truth": "safe",
+   "base": "v1.17.9",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.17.10",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/api/egress.go",
+     "pkg/policy/api/ingress.go"
+    ],
+    "prev_tag": "v1.17.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/api/egress.go",
+       "used": "pkg/policy/api/egress.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "pkg/policy/api/ingress.go",
+       "used": "pkg/policy/api/ingress.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 3,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.17
+  },
+  {
+   "advisory": "GO-2025-4167",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "1900f6d351ff71ebe00ac292d8608d6ef18d42ec",
+   "truth": "vuln",
+   "base": "v1.17.10",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.17.10",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/api/egress.go",
+     "pkg/policy/api/ingress.go"
+    ],
+    "prev_tag": "v1.17.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/api/egress.go",
+       "used": "pkg/policy/api/egress.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "pkg/policy/api/ingress.go",
+       "used": "pkg/policy/api/ingress.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 3,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.11
+  },
+  {
+   "advisory": "GO-2025-4167",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "d090f3f36b7a6f6c055b05ada6d4d2b742d4a2e9",
+   "truth": "safe",
+   "base": "v1.18.3",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.18.4",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/api/egress.go",
+     "pkg/policy/api/ingress.go"
+    ],
+    "prev_tag": "v1.18.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/api/egress.go",
+       "used": "pkg/policy/api/egress.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "pkg/policy/api/ingress.go",
+       "used": "pkg/policy/api/ingress.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 3,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.17
+  },
+  {
+   "advisory": "GO-2025-4167",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "d18c7000daddd21b3fb37662db24f51b2146b7e0",
+   "truth": "vuln",
+   "base": "v1.18.4",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.18.4",
+    "eol_line": false,
+    "scope": [
+     "pkg/policy/api/egress.go",
+     "pkg/policy/api/ingress.go"
+    ],
+    "prev_tag": "v1.18.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/policy/api/egress.go",
+       "used": "pkg/policy/api/egress.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "pkg/policy/api/ingress.go",
+       "used": "pkg/policy/api/ingress.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 3,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.89
+  },
+  {
+   "advisory": "GO-2026-6367",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "d7020f1a0fc6672268630050ad52693d7a7d7886",
+   "truth": "safe",
+   "base": "v1.19.4",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.19.5",
+    "eol_line": false,
+    "scope": [
+     "pkg/k8s/network_policy.go"
+    ],
+    "prev_tag": "v1.19.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "pkg/k8s/network_policy.go",
+       "used": "pkg/k8s/network_policy.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 18,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.07
+  },
+  {
+   "advisory": "GO-2026-6367",
+   "path": "github.com/cilium/cilium",
+   "slug": "cilium_cilium",
+   "tag": "795943c593cc05aaf6a32ff1aa7334b408844677",
+   "truth": "vuln",
+   "base": "v1.19.5",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.19.5",
+    "eol_line": false,
+    "scope": [
+     "pkg/k8s/network_policy.go"
+    ],
+    "prev_tag": "v1.19.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "pkg/k8s/network_policy.go",
+       "used": "pkg/k8s/network_policy.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 18,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.89
+  },
+  {
+   "advisory": "GO-2024-2602",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "651f6d016aa5d3e779a99c8dfdc6a04ec21e13fe",
+   "truth": "safe",
+   "base": "v2.7.2",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.7.3",
+    "eol_line": false,
+    "scope": [
+     "coderd/userauth.go"
+    ],
+    "prev_tag": "v2.7.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "coderd/userauth.go",
+       "used": "coderd/userauth.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.76
+  },
+  {
+   "advisory": "GO-2024-2602",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "ad0875a7329f1e747e04ead43bdc10f0f028f486",
+   "truth": "vuln",
+   "base": "v2.7.3",
+   "kind": "syn-revert",
+   "label": "safe",
+   "verdict": "NOT_AFFECTED",
+   "how": "vulnerable-symbols-absent",
+   "rec": {
+    "line_fix": "v2.7.3",
+    "eol_line": false,
+    "scope": [
+     "coderd/userauth.go"
+    ],
+    "prev_tag": "v2.7.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "coderd/userauth.go",
+       "used": "coderd/userauth.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "NOT_AFFECTED",
+    "method": "vulnerable-symbols-absent"
+   },
+   "secs": 2.23
+  },
+  {
+   "advisory": "GO-2024-2602",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "ad8c0fef4f800ad36cb7599afe6ae20f11afd757",
+   "truth": "safe",
+   "base": "v2.8.3",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.8.4",
+    "eol_line": false,
+    "scope": [
+     "coderd/userauth.go"
+    ],
+    "prev_tag": "v2.8.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "coderd/userauth.go",
+       "used": "coderd/userauth.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.78
+  },
+  {
+   "advisory": "GO-2024-2602",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "b06323afa0324f74f73417811c0752a4ba024a0f",
+   "truth": "vuln",
+   "base": "v2.8.4",
+   "kind": "syn-revert",
+   "label": "safe",
+   "verdict": "NOT_AFFECTED",
+   "how": "vulnerable-symbols-absent",
+   "rec": {
+    "line_fix": "v2.8.4",
+    "eol_line": false,
+    "scope": [
+     "coderd/userauth.go"
+    ],
+    "prev_tag": "v2.8.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "coderd/userauth.go",
+       "used": "coderd/userauth.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "NOT_AFFECTED",
+    "method": "vulnerable-symbols-absent"
+   },
+   "secs": 2.18
+  },
+  {
+   "advisory": "GO-2025-4182",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "203a1ce0d56947047bf6735a57ae247578d02f94",
+   "truth": "safe",
+   "base": "v2.26.4",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.26.5",
+    "eol_line": false,
+    "scope": [
+     "agent/agent.go"
+    ],
+    "prev_tag": "v2.26.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "agent/agent.go",
+       "used": "agent/agent.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.74
+  },
+  {
+   "advisory": "GO-2025-4182",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "333ca3819fa9b6a8b23b905be4a4b917ae550872",
+   "truth": "vuln",
+   "base": "v2.26.5",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.26.5",
+    "eol_line": false,
+    "scope": [
+     "agent/agent.go"
+    ],
+    "prev_tag": "v2.26.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "agent/agent.go",
+       "used": "agent/agent.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.22
+  },
+  {
+   "advisory": "GO-2025-4182",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "cfb88b4cabb4a34fb327b85ce371c9f56c54633b",
+   "truth": "safe",
+   "base": "v2.27.6",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.27.7",
+    "eol_line": false,
+    "scope": [
+     "agent/agent.go"
+    ],
+    "prev_tag": "v2.27.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "agent/agent.go",
+       "used": "agent/agent.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.55
+  },
+  {
+   "advisory": "GO-2025-4182",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "f880f159fca294f73bd49c10adde778c6612f416",
+   "truth": "vuln",
+   "base": "v2.27.7",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.27.7",
+    "eol_line": false,
+    "scope": [
+     "agent/agent.go"
+    ],
+    "prev_tag": "v2.27.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "agent/agent.go",
+       "used": "agent/agent.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.42
+  },
+  {
+   "advisory": "GO-2025-4182",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "3693115dfb7d4548c56e2bcb9711a2f67621dc2d",
+   "truth": "safe",
+   "base": "v2.28.3",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.28.4",
+    "eol_line": false,
+    "scope": [
+     "agent/agent.go"
+    ],
+    "prev_tag": "v2.28.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "agent/agent.go",
+       "used": "agent/agent.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.58
+  },
+  {
+   "advisory": "GO-2025-4182",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "c4727431c0e5a88de87dc16c1570bac902db7d59",
+   "truth": "vuln",
+   "base": "v2.28.4",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.28.4",
+    "eol_line": false,
+    "scope": [
+     "agent/agent.go"
+    ],
+    "prev_tag": "v2.28.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "agent/agent.go",
+       "used": "agent/agent.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.41
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "552f3953c0780cfd372290219c5b0796112d3ec8",
+   "truth": "safe",
+   "base": "v2.29.16",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.29.17",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.29.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.07
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "d0132c49654c869026d4dd2af817b8ebebccabf2",
+   "truth": "vuln",
+   "base": "v2.29.17",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.29.17",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.29.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.89
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "9d5229993b641a7608bb99acb71e0562cc35ab89",
+   "truth": "safe",
+   "base": "v2.32.6",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.32.7",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.32.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.04
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "32560fb32e2d878e49c279a2cf328353509557cd",
+   "truth": "vuln",
+   "base": "v2.32.7",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.32.7",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.32.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.85
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "8cf240526aca522a2c2c32b4fe3f376ac804970d",
+   "truth": "safe",
+   "base": "v2.33.7",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.33.8",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.33.7",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.04
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "e183f0792e3ad6680a1b44b208218d49aa1ab29a",
+   "truth": "vuln",
+   "base": "v2.33.8",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.33.8",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.33.7",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.97
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "36a1a6efea4fc4c0e78885c382d3f58976406456",
+   "truth": "safe",
+   "base": "v2.34.1",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.34.2",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.34.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.04
+  },
+  {
+   "advisory": "GO-2026-6265",
+   "path": "github.com/coder/coder/v2",
+   "slug": "coder_coder",
+   "tag": "3a555850bf4ff0c87ae424e60dcd2f1b3c5ab91a",
+   "truth": "vuln",
+   "base": "v2.34.2",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.34.2",
+    "eol_line": false,
+    "scope": [
+     "coderd/userpassword/userpassword.go"
+    ],
+    "prev_tag": "v2.34.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "coderd/userpassword/userpassword.go",
+       "used": "coderd/userpassword/userpassword.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.77
+  },
+  {
+   "advisory": "GO-2025-3786",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "bc9d97a48be5cf428d2444961d97d127cf1b6ceb",
+   "truth": "safe",
+   "base": "v2.33.9",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.33.10",
+    "eol_line": false,
+    "scope": [
+     "http/commands.go",
+     "runner/parser.go",
+     "runner/runner.go",
+     "users/users.go"
+    ],
+    "prev_tag": "v2.33.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "http/commands.go",
+       "used": "http/commands.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "runner/parser.go",
+       "used": "runner/parser.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 7,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "runner/runner.go",
+       "used": "runner/runner.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "users/users.go",
+       "used": "users/users.go",
+       "A": null,
+       "R": 0.0,
+       "n_add": 0,
+       "n_rem": 4,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.44
+  },
+  {
+   "advisory": "GO-2025-3792",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "47f4a076c6fff9dc0b989053aed0ac571a425b0e",
+   "truth": "safe",
+   "base": "v2.34.0",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.34.1",
+    "eol_line": false,
+    "scope": [
+     "auth/hook.go",
+     "auth/proxy.go",
+     "cmd/root.go",
+     "cmd/users_add.go",
+     "cmd/users_update.go",
+     "errors/errors.go",
+     "http/auth.go",
+     "http/users.go",
+     "users/assets.go",
+     "users/password.go"
+    ],
+    "prev_tag": "v2.34.0",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 10,
+     "calibrated_files": 10
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "auth/hook.go",
+       "used": "auth/hook.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "auth/proxy.go",
+       "used": "auth/proxy.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "cmd/root.go",
+       "used": "cmd/root.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "cmd/users_add.go",
+       "used": "cmd/users_add.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "cmd/users_update.go",
+       "used": "cmd/users_update.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "errors/errors.go",
+       "used": "errors/errors.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 5,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "http/auth.go",
+       "used": "http/auth.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "http/users.go",
+       "used": "http/users.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 3,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "users/assets.go",
+       "used": "users/assets.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "users/password.go",
+       "used": "users/password.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 2.48
+  },
+  {
+   "advisory": "GO-2025-3792",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "5422bac032963942e421564d5c31f0c71d61b9a1",
+   "truth": "vuln",
+   "base": "v2.34.1",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.34.1",
+    "eol_line": false,
+    "scope": [
+     "auth/hook.go",
+     "auth/proxy.go",
+     "cmd/root.go",
+     "cmd/users_add.go",
+     "cmd/users_update.go",
+     "errors/errors.go",
+     "http/auth.go",
+     "http/users.go",
+     "users/assets.go",
+     "users/password.go"
+    ],
+    "prev_tag": "v2.34.0",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 10,
+     "calibrated_files": 10
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "auth/hook.go",
+       "used": "auth/hook.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "auth/proxy.go",
+       "used": "auth/proxy.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "cmd/root.go",
+       "used": "cmd/root.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "cmd/users_add.go",
+       "used": "cmd/users_add.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "cmd/users_update.go",
+       "used": "cmd/users_update.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "errors/errors.go",
+       "used": "errors/errors.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 5,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "http/auth.go",
+       "used": "http/auth.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "http/users.go",
+       "used": "http/users.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 3,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "users/assets.go",
+       "used": "frontend/assets.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "users/password.go",
+       "used": "users/password.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 2.12
+  },
+  {
+   "advisory": "GO-2025-3795",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "c9eb22ee883318b9f4912a1c10e74e6eaf932c04",
+   "truth": "safe",
+   "base": "v2.33.9",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.33.10",
+    "eol_line": false,
+    "scope": [
+     "http/commands.go",
+     "runner/parser.go",
+     "runner/runner.go",
+     "users/users.go"
+    ],
+    "prev_tag": "v2.33.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "http/commands.go",
+       "used": "http/commands.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "runner/parser.go",
+       "used": "runner/parser.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 7,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "runner/runner.go",
+       "used": "runner/runner.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "users/users.go",
+       "used": "users/users.go",
+       "A": null,
+       "R": 0.0,
+       "n_add": 0,
+       "n_rem": 4,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.94
+  },
+  {
+   "advisory": "GO-2026-5096",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "997094fae1855034f1d0dc40ca44b748a9c0eb75",
+   "truth": "safe",
+   "base": "v2.63.6",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.63.7",
+    "eol_line": false,
+    "scope": [
+     "http/share.go"
+    ],
+    "prev_tag": "v2.63.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "http/share.go",
+       "used": "http/share.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.52
+  },
+  {
+   "advisory": "GO-2026-5096",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "822a5a7390d3c5551b039b2a478c68cc080b79ee",
+   "truth": "vuln",
+   "base": "v2.63.7",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v2.63.7",
+    "eol_line": false,
+    "scope": [
+     "http/share.go"
+    ],
+    "prev_tag": "v2.63.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "http/share.go",
+       "used": "http/share.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.1
+  },
+  {
+   "advisory": "GO-2026-5458",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "52d2560d54058e6c00f0a8e8212b6d4fc7b24da6",
+   "truth": "safe",
+   "base": "v2.63.5",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.63.6",
+    "eol_line": false,
+    "scope": [
+     "http/data.go",
+     "http/public.go"
+    ],
+    "prev_tag": "v2.63.5",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "http/data.go",
+       "used": "http/data.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "http/public.go",
+       "used": "http/public.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.02
+  },
+  {
+   "advisory": "GO-2026-5458",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "b895889bbb1ebd3ec6be99121688320eb05e9de5",
+   "truth": "vuln",
+   "base": "v2.63.6",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.63.6",
+    "eol_line": false,
+    "scope": [
+     "http/data.go",
+     "http/public.go"
+    ],
+    "prev_tag": "v2.63.5",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "http/data.go",
+       "used": "http/data.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "http/public.go",
+       "used": "http/public.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.94
+  },
+  {
+   "advisory": "GO-2026-6024",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "12939f39ac01fe2fc3185c489856068a5bd5fcd4",
+   "truth": "safe",
+   "base": "v2.63.16",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.63.17",
+    "eol_line": false,
+    "scope": [
+     "http/auth.go",
+     "storage/bolt/users.go",
+     "users/storage.go"
+    ],
+    "prev_tag": "v2.63.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "http/auth.go",
+       "used": "http/auth.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "storage/bolt/users.go",
+       "used": "storage/bolt/users.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 5,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "users/storage.go",
+       "used": "users/storage.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 3,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.22
+  },
+  {
+   "advisory": "GO-2026-6024",
+   "path": "github.com/filebrowser/filebrowser/v2",
+   "slug": "filebrowser_filebrowser",
+   "tag": "07cd92e134857790c9af1f7be2ea8ba4794904c7",
+   "truth": "vuln",
+   "base": "v2.63.17",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v2.63.17",
+    "eol_line": false,
+    "scope": [
+     "http/auth.go",
+     "storage/bolt/users.go",
+     "users/storage.go"
+    ],
+    "prev_tag": "v2.63.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "http/auth.go",
+       "used": "http/auth.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "storage/bolt/users.go",
+       "used": "storage/bolt/users.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 5,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "users/storage.go",
+       "used": "users/storage.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 3,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.88
+  },
+  {
+   "advisory": "GO-2022-0634",
+   "path": "github.com/hashicorp/nomad",
+   "slug": "hashicorp_nomad",
+   "tag": "09a6d0c65252c64dbe2fed2172f5743f4f8b03df",
+   "truth": "safe",
+   "base": "v0.9.4+pro",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.9.5",
+    "eol_line": false,
+    "scope": [
+     "client/allocrunner/taskrunner/template/template.go"
+    ],
+    "prev_tag": "v0.9.4+pro",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "client/allocrunner/taskrunner/template/template.go",
+       "used": "client/allocrunner/taskrunner/template/template.go",
+       "A": 0.5,
+       "R": 0.8333333333333334,
+       "n_add": 16,
+       "n_rem": 6,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.68
+  },
+  {
+   "advisory": "GO-2022-0634",
+   "path": "github.com/hashicorp/nomad",
+   "slug": "hashicorp_nomad",
+   "tag": "0a491c8c3125093b736831a409c5f96747a59015",
+   "truth": "vuln",
+   "base": "v0.9.5",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.9.5",
+    "eol_line": false,
+    "scope": [
+     "client/allocrunner/taskrunner/template/template.go"
+    ],
+    "prev_tag": "v0.9.4+pro",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "client/allocrunner/taskrunner/template/template.go",
+       "used": "client/allocrunner/taskrunner/template/template.go",
+       "A": 0.5,
+       "R": 0.16666666666666666,
+       "n_add": 16,
+       "n_rem": 6,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.27
+  },
+  {
+   "advisory": "GO-2024-2671",
+   "path": "github.com/hashicorp/nomad",
+   "slug": "hashicorp_nomad",
+   "tag": "cc536e8e704151880cf5191a07a426ce0dbc60b9",
+   "truth": "safe",
+   "base": "v1.4.10",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.4.11",
+    "eol_line": false,
+    "scope": [
+     "acl/acl.go",
+     "nomad/search_endpoint.go",
+     "nomad/search_endpoint_oss.go"
+    ],
+    "prev_tag": "v1.4.10",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "acl/acl.go",
+       "used": "acl/acl.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint.go",
+       "used": "nomad/search_endpoint.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 10,
+       "n_rem": 8,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint_oss.go",
+       "used": "nomad/search_endpoint_oss.go",
+       "A": null,
+       "R": 0.0,
+       "n_add": 0,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.2
+  },
+  {
+   "advisory": "GO-2024-2671",
+   "path": "github.com/hashicorp/nomad",
+   "slug": "hashicorp_nomad",
+   "tag": "9d380e55268d0636a66a82af1aadcf0df63dc22a",
+   "truth": "vuln",
+   "base": "v1.4.11",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.4.11",
+    "eol_line": false,
+    "scope": [
+     "acl/acl.go",
+     "nomad/search_endpoint.go",
+     "nomad/search_endpoint_oss.go"
+    ],
+    "prev_tag": "v1.4.10",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "acl/acl.go",
+       "used": "acl/acl.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint.go",
+       "used": "nomad/search_endpoint.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 10,
+       "n_rem": 8,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint_oss.go",
+       "used": "nomad/search_endpoint_oss.go",
+       "A": null,
+       "R": 1.0,
+       "n_add": 0,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.36
+  },
+  {
+   "advisory": "GO-2024-2671",
+   "path": "github.com/hashicorp/nomad",
+   "slug": "hashicorp_nomad",
+   "tag": "814d8290988928617b4463f349e7b30c3ef4b7c8",
+   "truth": "safe",
+   "base": "v1.5.6",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.5.7",
+    "eol_line": false,
+    "scope": [
+     "acl/acl.go",
+     "nomad/search_endpoint.go",
+     "nomad/search_endpoint_oss.go"
+    ],
+    "prev_tag": "v1.5.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "acl/acl.go",
+       "used": "acl/acl.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint.go",
+       "used": "nomad/search_endpoint.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 10,
+       "n_rem": 8,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint_oss.go",
+       "used": "nomad/search_endpoint_oss.go",
+       "A": null,
+       "R": 0.0,
+       "n_add": 0,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.24
+  },
+  {
+   "advisory": "GO-2024-2671",
+   "path": "github.com/hashicorp/nomad",
+   "slug": "hashicorp_nomad",
+   "tag": "05a439bddc31bc9ff0c91572256f387b1158e3ed",
+   "truth": "vuln",
+   "base": "v1.5.7",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.5.7",
+    "eol_line": false,
+    "scope": [
+     "acl/acl.go",
+     "nomad/search_endpoint.go",
+     "nomad/search_endpoint_oss.go"
+    ],
+    "prev_tag": "v1.5.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "acl/acl.go",
+       "used": "acl/acl.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint.go",
+       "used": "nomad/search_endpoint.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 10,
+       "n_rem": 8,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "nomad/search_endpoint_oss.go",
+       "used": "nomad/search_endpoint_oss.go",
+       "A": null,
+       "R": 1.0,
+       "n_add": 0,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.48
+  },
+  {
+   "advisory": "GO-2022-0590",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "b23f2bb4fab1a20bd205f2888106c16f6b24b445",
+   "truth": "safe",
+   "base": "v1.10.2",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.10.3",
+    "eol_line": false,
+    "scope": [
+     "vault/core.go",
+     "vault/core_util.go",
+     "vault/login_mfa.go"
+    ],
+    "prev_tag": "v1.10.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "vault/core.go",
+       "used": "vault/core.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 17,
+       "n_rem": 3,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "vault/core_util.go",
+       "used": "vault/core_util.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "vault/login_mfa.go",
+       "used": "vault/login_mfa.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 51,
+       "n_rem": 7,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.32
+  },
+  {
+   "advisory": "GO-2022-0590",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "af030ffca2a68add871351caf92d402184bd5492",
+   "truth": "vuln",
+   "base": "v1.10.3",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.10.3",
+    "eol_line": false,
+    "scope": [
+     "vault/core.go",
+     "vault/core_util.go",
+     "vault/login_mfa.go"
+    ],
+    "prev_tag": "v1.10.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "vault/core.go",
+       "used": "vault/core.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 17,
+       "n_rem": 3,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "vault/core_util.go",
+       "used": "vault/core_util.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "vault/login_mfa.go",
+       "used": "vault/login_mfa.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 51,
+       "n_rem": 7,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.31
+  },
+  {
+   "advisory": "GO-2022-0778",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "f1734b4818a03b2d361bd94148e810f7720d703c",
+   "truth": "safe",
+   "base": "v1.3.5",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.3.6",
+    "eol_line": false,
+    "scope": [
+     "command/server.go"
+    ],
+    "prev_tag": "v1.3.5",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "command/server.go",
+       "used": "command/server.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 15,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.01
+  },
+  {
+   "advisory": "GO-2022-0778",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "d56e5258169aaf97e1fec899eefba8266aac3739",
+   "truth": "vuln",
+   "base": "v1.3.6",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.3.6",
+    "eol_line": false,
+    "scope": [
+     "command/server.go"
+    ],
+    "prev_tag": "v1.3.5",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "command/server.go",
+       "used": "command/server.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 15,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.88
+  },
+  {
+   "advisory": "GO-2022-0778",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "eb8ef19861172884c966d48dce0266ca24f25842",
+   "truth": "safe",
+   "base": "v1.4.1",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.4.2",
+    "eol_line": false,
+    "scope": [
+     "command/server.go"
+    ],
+    "prev_tag": "v1.4.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "command/server.go",
+       "used": "command/server.go",
+       "A": 0.7894736842105263,
+       "R": 0.6,
+       "n_add": 19,
+       "n_rem": 5,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.22
+  },
+  {
+   "advisory": "GO-2022-0778",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "2fbbcb5c54fd51df24a4135212d419f5422fa19d",
+   "truth": "vuln",
+   "base": "v1.4.2",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.4.2",
+    "eol_line": false,
+    "scope": [
+     "command/server.go"
+    ],
+    "prev_tag": "v1.4.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "command/server.go",
+       "used": "command/server.go",
+       "A": 0.21052631578947367,
+       "R": 0.4,
+       "n_add": 19,
+       "n_rem": 5,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.99
+  },
+  {
+   "advisory": "GO-2024-2485",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "77e0efba25642faf177e987a7ed44b831d892369",
+   "truth": "safe",
+   "base": "v1.3.3",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.3.4",
+    "eol_line": false,
+    "scope": [
+     "helper/testhelpers/ldap/ldaphelper.go",
+     "vault/expiration.go",
+     "vault/request_handling.go"
+    ],
+    "prev_tag": "v1.3.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "helper/testhelpers/ldap/ldaphelper.go",
+       "used": "helper/testhelpers/ldap/ldaphelper.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "vault/expiration.go",
+       "used": "vault/expiration.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "vault/request_handling.go",
+       "used": "vault/request_handling.go",
+       "A": null,
+       "R": 0.0,
+       "n_add": 0,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 1.22
+  },
+  {
+   "advisory": "GO-2024-2485",
+   "path": "github.com/hashicorp/vault",
+   "slug": "hashicorp_vault",
+   "tag": "43516ec38da50f221ade64dc4d51142581029834",
+   "truth": "vuln",
+   "base": "v1.3.4",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.3.4",
+    "eol_line": false,
+    "scope": [
+     "helper/testhelpers/ldap/ldaphelper.go",
+     "vault/expiration.go",
+     "vault/request_handling.go"
+    ],
+    "prev_tag": "v1.3.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "helper/testhelpers/ldap/ldaphelper.go",
+       "used": "helper/testhelpers/ldap/ldaphelper.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "vault/expiration.go",
+       "used": "vault/expiration.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "vault/request_handling.go",
+       "used": "vault/request_handling.go",
+       "A": null,
+       "R": 1.0,
+       "n_add": 0,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.23
+  },
+  {
+   "advisory": "GO-2022-0919",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "99147e424762dd0ba75124896406199aed73d571",
+   "truth": "safe",
+   "base": "v1.4.3",
+   "kind": "syn-backport",
+   "label": "vuln",
+   "verdict": "LIKELY_UNPATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v1.4.4",
+    "eol_line": false,
+    "scope": [
+     "config/config_docker.go",
+     "environment/docker/container.go",
+     "environment/settings.go"
+    ],
+    "prev_tag": "v1.4.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED?",
+     "files": [
+      {
+       "file": "config/config_docker.go",
+       "used": "config/config_docker.go",
+       "A": 0.2,
+       "R": null,
+       "n_add": 5,
+       "n_rem": 0,
+       "verdict": "UNKNOWN"
+      },
+      {
+       "file": "environment/docker/container.go",
+       "used": "environment/docker/container.go",
+       "A": 0.6666666666666666,
+       "R": 1.0,
+       "n_add": 3,
+       "n_rem": 1,
+       "verdict": "UNKNOWN"
+      },
+      {
+       "file": "environment/settings.go",
+       "used": "environment/settings.go",
+       "A": 0.07142857142857142,
+       "R": 1.0,
+       "n_add": 28,
+       "n_rem": 11,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "UNPATCHED?",
+    "verdict": "LIKELY_UNPATCHED",
+    "method": "content-partial"
+   },
+   "secs": 1.98
+  },
+  {
+   "advisory": "GO-2023-1555",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "3b680edb36c7ddb3ff222915ee99335ec0e73eeb",
+   "truth": "safe",
+   "base": "v1.11.3",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.11.4",
+    "eol_line": false,
+    "scope": [
+     "server/filesystem/filesystem.go"
+    ],
+    "prev_tag": "v1.11.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "server/filesystem/filesystem.go",
+       "used": "server/filesystem/filesystem.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 11,
+       "n_rem": 5,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.98
+  },
+  {
+   "advisory": "GO-2023-1555",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "c16cfa64c717ec7bb958539a745d14da6166a4fe",
+   "truth": "vuln",
+   "base": "v1.11.4",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.11.4",
+    "eol_line": false,
+    "scope": [
+     "server/filesystem/filesystem.go"
+    ],
+    "prev_tag": "v1.11.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "server/filesystem/filesystem.go",
+       "used": "server/filesystem/filesystem.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 5,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.38
+  },
+  {
+   "advisory": "GO-2023-1555",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "de01799cc3a43ffb0b2e084ff69f915aec6c9b0d",
+   "truth": "safe",
+   "base": "v1.7.3",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.7.4",
+    "eol_line": false,
+    "scope": [
+     "server/filesystem/filesystem.go"
+    ],
+    "prev_tag": "v1.7.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "server/filesystem/filesystem.go",
+       "used": "server/filesystem/filesystem.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 11,
+       "n_rem": 5,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.83
+  },
+  {
+   "advisory": "GO-2023-1555",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "b2f155d3bccf77b07ddcbf80be072b27ffdd1dfa",
+   "truth": "vuln",
+   "base": "v1.7.4",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.7.4",
+    "eol_line": false,
+    "scope": [
+     "server/filesystem/filesystem.go"
+    ],
+    "prev_tag": "v1.7.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "server/filesystem/filesystem.go",
+       "used": "server/filesystem/filesystem.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 5,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.82
+  },
+  {
+   "advisory": "GO-2024-2642",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "b6783c9830aab157f6e30085ece13ac99be50388",
+   "truth": "vuln",
+   "base": "v1.11.9",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.11.9",
+    "eol_line": false,
+    "scope": [
+     "config/config.go",
+     "internal/ufs/doc.go",
+     "internal/ufs/error.go",
+     "internal/ufs/file.go",
+     "internal/ufs/file_posix.go",
+     "internal/ufs/filesystem.go",
+     "internal/ufs/fs_quota.go",
+     "internal/ufs/fs_unix.go",
+     "internal/ufs/mkdir_unix.go",
+     "internal/ufs/path_unix.go",
+     "internal/ufs/quota_writer.go",
+     "internal/ufs/removeall_unix.go",
+     "internal/ufs/stat_unix.go",
+     "internal/ufs/walk.go",
+     "internal/ufs/walk_unix.go",
+     "parser/helpers.go",
+     "parser/parser.go",
+     "router/downloader/downloader.go",
+     "router/router_download.go",
+     "router/router_server.go"
+    ],
+    "prev_tag": "v1.11.8",
+    "signature_calibration": null,
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.27
+  },
+  {
+   "advisory": "GO-2024-2814",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "cf21875c82aca485d4724fd4f4ff9e41ff46242c",
+   "truth": "safe",
+   "base": "v1.11.11",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.11.12",
+    "eol_line": false,
+    "scope": [
+     "config/config.go"
+    ],
+    "prev_tag": "v1.11.11",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "config/config.go",
+       "used": "config/config.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 10,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.79
+  },
+  {
+   "advisory": "GO-2024-2814",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "8ad18c8bb36522e3c811b6109c8d5f7861106df4",
+   "truth": "vuln",
+   "base": "v1.11.12",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.11.12",
+    "eol_line": false,
+    "scope": [
+     "config/config.go"
+    ],
+    "prev_tag": "v1.11.11",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "config/config.go",
+       "used": "config/config.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 10,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.75
+  },
+  {
+   "advisory": "GO-2026-6158",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "5a293e767d8ce58d8d4a7256eece7b8cfe06c06e",
+   "truth": "safe",
+   "base": "v1.12.2",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.12.3",
+    "eol_line": false,
+    "scope": [
+     "parser/helpers.go",
+     "parser/parser.go"
+    ],
+    "prev_tag": "v1.12.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "parser/helpers.go",
+       "used": "parser/helpers.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 2,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "parser/parser.go",
+       "used": "parser/parser.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 11,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.95
+  },
+  {
+   "advisory": "GO-2026-6158",
+   "path": "github.com/pterodactyl/wings",
+   "slug": "pterodactyl_wings",
+   "tag": "b5ebf9baf3cfda7977c528e26b990fca0f576c14",
+   "truth": "vuln",
+   "base": "v1.12.3",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.12.3",
+    "eol_line": false,
+    "scope": [
+     "parser/helpers.go",
+     "parser/parser.go"
+    ],
+    "prev_tag": "v1.12.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "parser/helpers.go",
+       "used": "parser/helpers.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 2,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "parser/parser.go",
+       "used": "parser/parser.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 0.93
+  },
+  {
+   "advisory": "GO-2026-6191",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "88b0cb672117f6691e2c5934319511027a26d66b",
+   "truth": "safe",
+   "base": "v1.74.3",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.74.4",
+    "eol_line": false,
+    "scope": [
+     "backend/local/local.go"
+    ],
+    "prev_tag": "v1.74.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "backend/local/local.go",
+       "used": "backend/local/local.go",
+       "A": 0.48,
+       "R": 0.0,
+       "n_add": 50,
+       "n_rem": 10,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.24
+  },
+  {
+   "advisory": "GO-2026-6191",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "6aab34da80254c686978bede8bd584dc17279f95",
+   "truth": "vuln",
+   "base": "v1.74.4",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.74.4",
+    "eol_line": false,
+    "scope": [
+     "backend/local/local.go"
+    ],
+    "prev_tag": "v1.74.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "backend/local/local.go",
+       "used": "backend/local/local.go",
+       "A": 0.52,
+       "R": 1.0,
+       "n_add": 50,
+       "n_rem": 10,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.71
+  },
+  {
+   "advisory": "GO-2026-6195",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "bd3075d910c38ba066c6588ce65d4a51cb6bf7b8",
+   "truth": "safe",
+   "base": "v1.74.3",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.74.4",
+    "eol_line": false,
+    "scope": [
+     "cmd/serve/restic/restic.go"
+    ],
+    "prev_tag": "v1.74.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "cmd/serve/restic/restic.go",
+       "used": "cmd/serve/restic/restic.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 2.02
+  },
+  {
+   "advisory": "GO-2026-6195",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "18e6020634d3217cfe3e977e95a6145e04bb5041",
+   "truth": "vuln",
+   "base": "v1.74.4",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v1.74.4",
+    "eol_line": false,
+    "scope": [
+     "cmd/serve/restic/restic.go"
+    ],
+    "prev_tag": "v1.74.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "cmd/serve/restic/restic.go",
+       "used": "cmd/serve/restic/restic.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 1.96
+  },
+  {
+   "advisory": "GO-2026-6196",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "e18809b5b5f8777753cdeb57c23870231c6fef5f",
+   "truth": "vuln",
+   "base": "v1.74.4",
+   "kind": "syn-revert",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v1.74.4",
+    "eol_line": false,
+    "scope": [
+     "backend/s3/s3.go"
+    ],
+    "prev_tag": "v1.74.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "backend/s3/s3.go",
+       "used": "backend/s3/s3.go",
+       "A": 0.8636363636363636,
+       "R": 0.0,
+       "n_add": 22,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 0.98
+  },
+  {
+   "advisory": "GO-2026-6457",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "7d5bd1b59bf5bdba9aea5032b5cf7c7d656f483e",
+   "truth": "safe",
+   "base": "v1.75.0",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "LIKELY_PATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v1.75.1",
+    "eol_line": false,
+    "scope": [
+     "fs/list/list.go",
+     "fs/operations/lsjson.go",
+     "fs/walk/walk.go"
+    ],
+    "prev_tag": "v1.75.0",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED?",
+     "files": [
+      {
+       "file": "fs/list/list.go",
+       "used": "fs/list/list.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "fs/operations/lsjson.go",
+       "used": "fs/operations/lsjson.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "fs/walk/walk.go",
+       "used": "fs/walk/walk.go",
+       "A": 0.3333333333333333,
+       "R": null,
+       "n_add": 3,
+       "n_rem": 0,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "PATCHED?",
+    "verdict": "LIKELY_PATCHED",
+    "method": "content-partial"
+   },
+   "secs": 1.82
+  },
+  {
+   "advisory": "GO-2026-6457",
+   "path": "github.com/rclone/rclone",
+   "slug": "rclone_rclone",
+   "tag": "45cdbf39972672f7af3c85d92b3c85742e6e7811",
+   "truth": "vuln",
+   "base": "v1.75.1",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "LIKELY_UNPATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v1.75.1",
+    "eol_line": false,
+    "scope": [
+     "fs/list/list.go",
+     "fs/operations/lsjson.go",
+     "fs/walk/walk.go"
+    ],
+    "prev_tag": "v1.75.0",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "UNPATCHED?",
+     "files": [
+      {
+       "file": "fs/list/list.go",
+       "used": "fs/list/list.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "fs/operations/lsjson.go",
+       "used": "fs/operations/lsjson.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "fs/walk/walk.go",
+       "used": "fs/walk/walk.go",
+       "A": 0.6666666666666666,
+       "R": null,
+       "n_add": 3,
+       "n_rem": 0,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNPATCHED?",
+    "verdict": "LIKELY_UNPATCHED",
+    "method": "content-partial"
+   },
+   "secs": 0.95
+  }
+ ]
+}

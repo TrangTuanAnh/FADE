@@ -1,0 +1,5994 @@
+[
+{
+"advisory": "GO-2023-2097",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.6.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3019",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.7.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3019",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.7.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3019",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.7.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3019",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.7.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3374",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.8.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3374",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.8.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3374",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.8.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3374",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.8.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4106",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4106",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4106",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4111",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4111",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4111",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4290",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4290",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4290",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4290",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4353",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4634",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4634",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4634",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4634",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4634",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4788",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4788",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4788",
+"path": "github.com/charmbracelet/soft-serve",
+"slug": "charmbracelet_soft-serve",
+"tag": "v0.11.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.7.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.7.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.7.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.7.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.8.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.8.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.8.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.8.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.8.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.8.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0393",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.9.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.10.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.10.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.10.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.10.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.10.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.10.14",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0458",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1643",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.11.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.12.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1785",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1862",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1862",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1862",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1862",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1862",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1862",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.13.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2569",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2569",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2569",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2569",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2569",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2569",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.14.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.15.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.15.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.15.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.15.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.15.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3208",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.15.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3561",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.16.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4167",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4522",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4522",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4522",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4522",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4522",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4522",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.15",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.17.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.18.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4856",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6367",
+"path": "github.com/cilium/cilium",
+"slug": "cilium_cilium",
+"tag": "v1.19.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.7.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.7.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.8.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.8.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.8.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2602",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.8.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.26.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.26.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.26.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.26.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.27.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.27.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.27.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.27.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.27.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.27.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.28.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.28.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.28.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.28.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.28.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-4182",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.28.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.24.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.24.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.24.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.24.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.30.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.30.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.30.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.30.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.31.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.31.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.31.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.31.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.31.14",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5196",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5906",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5907",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5909",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5913",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5915",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5920",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.16",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.17",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.21",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5923",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5926",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.29.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.32.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.33.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6265",
+"path": "github.com/coder/coder/v2",
+"slug": "coder_coder",
+"tag": "v2.34.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3786",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3786",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.33.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3786",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.33.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3792",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.34.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3795",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.33.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3795",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.33.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3795",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.33.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4711",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4711",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4738",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4738",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5096",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5156",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5205",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5205",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5205",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5458",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5747",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5754",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.62.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.13",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.14",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.15",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.18",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.19",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6024",
+"path": "github.com/filebrowser/filebrowser/v2",
+"slug": "filebrowser_filebrowser",
+"tag": "v2.63.20",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.0.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.0.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.0.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.0.15",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.0.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.0.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0573",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.3+pro",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0634",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.12",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.15",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.1.17",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0732",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0770",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.10.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.11.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0806",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.12.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.11",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.14",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.15",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.2.16",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-1062",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.3.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1928",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1928",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.0+pro",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1928",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1928",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.3+pro",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1928",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v0.9.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.14",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2669",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.4.14",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2671",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.5.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3073",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.8.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3073",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.8.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3073",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.8.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3758",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.10.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3758",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.10.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3758",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.10.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3758",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.10.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5076",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.11.0",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5076",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.11.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5076",
+"path": "github.com/hashicorp/nomad",
+"slug": "hashicorp_nomad",
+"tag": "v1.11.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0590",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.4.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.4.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.4.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0778",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.4.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1685",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1849",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.9.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.9.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.9.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.10.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1897",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.11.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.12.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.14.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.14.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.14.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.14.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2063",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.14.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2088",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2088",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-2088",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.13.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2485",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.3.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.5.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.5.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.5.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.5.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.5.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.5.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.6.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.6.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2508",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.6.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2982",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.16.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2982",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.16.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2982",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2982",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2982",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.4",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2982",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3162",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3162",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-3162",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.17.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3788",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.20.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3788",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.20.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2025-3788",
+"path": "github.com/hashicorp/vault",
+"slug": "hashicorp_vault",
+"tag": "v1.20.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0389",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.2.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0389",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.2.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.4.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.4.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.4.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.4.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.4.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2022-0919",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.4.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.5",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.6",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1555",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.7.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.4",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.7",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.8",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2023-1768",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.9",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.5",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.6",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.7",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.10",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.11",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2642",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.12",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.8",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.9",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.10",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2024-2814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.11.13",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4283",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4283",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4283",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4331",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4331",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4331",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4497",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4497",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-5814",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6158",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6158",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.12.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6159",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.13.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6159",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.13.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6159",
+"path": "github.com/pterodactyl/wings",
+"slug": "pterodactyl_wings",
+"tag": "v1.13.3",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4964",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.73.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4964",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.73.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-4964",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.73.3",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6181",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6181",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6182",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6182",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6184",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6184",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6186",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6186",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6187",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6187",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6191",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6191",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6191",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6195",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6195",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6195",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6196",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.0",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6196",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.1",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6196",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.74.2",
+"truth": "vuln",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6199",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.1",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6199",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6457",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+},
+{
+"advisory": "GO-2026-6460",
+"path": "github.com/rclone/rclone",
+"slug": "rclone_rclone",
+"tag": "v1.75.2",
+"truth": "safe",
+"entry_dir": "bench/data/vulndb"
+}
+]

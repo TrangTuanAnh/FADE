@@ -1,0 +1,3116 @@
+{
+ "meta": {
+  "evaluator": "bench-eval-1",
+  "evaluator_sha256": "155f28a9fdee1a11e14043d3e9116cf3b057b5809b06d7b97eb85e827f85b93a",
+  "split": "dev_syn",
+  "split_sha256": "5d257a216235ec2b5200f614b2d7ec425eeb0a07b2e420f1d90c5ea202c7e3b5",
+  "method": "fade",
+  "oracle_dir": "<local-path>",
+  "oracle_commit": "bfa251a6dfac72e52383dcd7bbc1f33f9b85e60a",
+  "oracle_dirty": false,
+  "oracle_s07_sha256": "c6e19bae8b3e9af8a2d1a803e576faa79a790c67d6856532095f7ef10f8c58af",
+  "workers": 4,
+  "limit": 0,
+  "started": "2026-10-10T22:39:36",
+  "wall_seconds": 84.1,
+  "item_seconds_sum": 333.3,
+  "peak_rss_mb": 84.1,
+  "errors": 0
+ },
+ "metrics": {
+  "n": 54,
+  "decided": 48,
+  "TP": 22,
+  "FP": 1,
+  "TN": 25,
+  "FN": 0,
+  "C_correct_rate": 0.8704,
+  "W_wrong_rate": 0.0185,
+  "coverage": 0.8889,
+  "accuracy_decided": 0.9792,
+  "precision_vuln": 0.9565,
+  "recall_vuln_all": 0.9167,
+  "FPR_all_safe": 0.0333,
+  "safe_correct_all": 0.8333
+ },
+ "by_repo": {
+  "cometbft_cometbft": {
+   "n": 21,
+   "decided": 21,
+   "TP": 9,
+   "FP": 1,
+   "TN": 11,
+   "FN": 0,
+   "C_correct_rate": 0.9524,
+   "W_wrong_rate": 0.0476,
+   "coverage": 1.0,
+   "accuracy_decided": 0.9524,
+   "precision_vuln": 0.9,
+   "recall_vuln_all": 1.0,
+   "FPR_all_safe": 0.0833,
+   "safe_correct_all": 0.9167
+  },
+  "cosmos_cosmos-sdk": {
+   "n": 24,
+   "decided": 18,
+   "TP": 8,
+   "FP": 0,
+   "TN": 10,
+   "FN": 0,
+   "C_correct_rate": 0.75,
+   "W_wrong_rate": 0.0,
+   "coverage": 0.75,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 0.8,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 0.7143
+  },
+  "cosmos_evm": {
+   "n": 8,
+   "decided": 8,
+   "TP": 4,
+   "FP": 0,
+   "TN": 4,
+   "FN": 0,
+   "C_correct_rate": 1.0,
+   "W_wrong_rate": 0.0,
+   "coverage": 1.0,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 1.0,
+   "FPR_all_safe": 0.0,
+   "safe_correct_all": 1.0
+  },
+  "cosmos_ibc-go": {
+   "n": 1,
+   "decided": 1,
+   "TP": 1,
+   "FP": 0,
+   "TN": 0,
+   "FN": 0,
+   "C_correct_rate": 1.0,
+   "W_wrong_rate": 0.0,
+   "coverage": 1.0,
+   "accuracy_decided": 1.0,
+   "precision_vuln": 1.0,
+   "recall_vuln_all": 1.0,
+   "FPR_all_safe": null,
+   "safe_correct_all": null
+  }
+ },
+ "how": {
+  "safe|safe|content": 21,
+  "vuln|vuln|content": 20,
+  "safe|safe|content-partial": 4,
+  "safe|unknown|no conclusive evidence": 4,
+  "vuln|vuln|content-partial": 2,
+  "vuln|unknown|no conclusive evidence": 2,
+  "safe|vuln|content-partial": 1
+ },
+ "rows": [
+  {
+   "advisory": "GO-2024-2471",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "c93887ac179c97f32a9bfeedbe1bada6a1de0644",
+   "truth": "safe",
+   "base": "v0.38.2",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.3",
+    "eol_line": false,
+    "scope": [
+     "types/params.go"
+    ],
+    "prev_tag": "v0.38.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "types/params.go",
+       "used": "types/params.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 12,
+       "n_rem": 8,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 3.48
+  },
+  {
+   "advisory": "GO-2024-2471",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "b67f91345d98cc09fa788168e3f47895937fd39f",
+   "truth": "vuln",
+   "base": "v0.38.3",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.3",
+    "eol_line": false,
+    "scope": [
+     "types/params.go"
+    ],
+    "prev_tag": "v0.38.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "types/params.go",
+       "used": "types/params.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 12,
+       "n_rem": 8,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 4.95
+  },
+  {
+   "advisory": "GO-2024-2951",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "f1dac8318cc11f3f559181b1f314f5b38ea7f6cf",
+   "truth": "safe",
+   "base": "v0.37.6",
+   "kind": "syn-backport",
+   "label": "vuln",
+   "verdict": "PARTIAL",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.37.7",
+    "eol_line": false,
+    "scope": [
+     "blocksync/pool.go",
+     "blocksync/reactor.go"
+    ],
+    "prev_tag": "v0.37.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PARTIAL",
+     "files": [
+      {
+       "file": "blocksync/pool.go",
+       "used": "blocksync/pool.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 14,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "blocksync/reactor.go",
+       "used": "blocksync/reactor.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "PARTIAL",
+    "verdict": "PARTIAL",
+    "method": "content-partial"
+   },
+   "secs": 8.13
+  },
+  {
+   "advisory": "GO-2024-2951",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "8748a5a5f81fdeb3c858e23358dfaca65e8c5dfa",
+   "truth": "vuln",
+   "base": "v0.37.7",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "PARTIAL",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.37.7",
+    "eol_line": false,
+    "scope": [
+     "blocksync/pool.go",
+     "blocksync/reactor.go"
+    ],
+    "prev_tag": "v0.37.6",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PARTIAL",
+     "files": [
+      {
+       "file": "blocksync/pool.go",
+       "used": "blocksync/pool.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 14,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "blocksync/reactor.go",
+       "used": "blocksync/reactor.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "PARTIAL",
+    "verdict": "PARTIAL",
+    "method": "content-partial"
+   },
+   "secs": 6.5
+  },
+  {
+   "advisory": "GO-2024-2951",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "36562054ac108c786981c38f134cf5b76a1b51ae",
+   "truth": "safe",
+   "base": "v0.38.7",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.8",
+    "eol_line": false,
+    "scope": [
+     "blocksync/pool.go",
+     "blocksync/reactor.go"
+    ],
+    "prev_tag": "v0.38.7",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "blocksync/pool.go",
+       "used": "blocksync/pool.go",
+       "A": 0.9285714285714286,
+       "R": null,
+       "n_add": 14,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "blocksync/reactor.go",
+       "used": "blocksync/reactor.go",
+       "A": 0.8888888888888888,
+       "R": 0.16666666666666666,
+       "n_add": 9,
+       "n_rem": 6,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 5.4
+  },
+  {
+   "advisory": "GO-2024-3112",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "3b29b5ae6499d79fa5dd5c88ba76f0bda26d7f83",
+   "truth": "safe",
+   "base": "v0.37.10",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.37.11",
+    "eol_line": false,
+    "scope": [
+     "light/client.go",
+     "light/detector.go",
+     "light/errors.go",
+     "types/validator_set.go"
+    ],
+    "prev_tag": "v0.37.10",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "light/client.go",
+       "used": "light/client.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 11,
+       "n_rem": 8,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "light/detector.go",
+       "used": "light/detector.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 13,
+       "n_rem": 6,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "light/errors.go",
+       "used": "light/errors.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "types/validator_set.go",
+       "used": "types/validator_set.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 6.49
+  },
+  {
+   "advisory": "GO-2024-3112",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "cc7d9ab89ec6124f83e91f6461c2453ba07f6025",
+   "truth": "vuln",
+   "base": "v0.37.11",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.37.11",
+    "eol_line": false,
+    "scope": [
+     "light/client.go",
+     "light/detector.go",
+     "light/errors.go",
+     "types/validator_set.go"
+    ],
+    "prev_tag": "v0.37.10",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "light/client.go",
+       "used": "light/client.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 8,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "light/detector.go",
+       "used": "light/detector.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 13,
+       "n_rem": 6,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "light/errors.go",
+       "used": "light/errors.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "types/validator_set.go",
+       "used": "types/validator_set.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.22
+  },
+  {
+   "advisory": "GO-2024-3112",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "64b2975d37d9083729d58d5d0fe73c43a49507ef",
+   "truth": "safe",
+   "base": "v0.38.11",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.12",
+    "eol_line": false,
+    "scope": [
+     "light/client.go",
+     "light/detector.go",
+     "light/errors.go",
+     "types/validator_set.go"
+    ],
+    "prev_tag": "v0.38.11",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "light/client.go",
+       "used": "light/client.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 11,
+       "n_rem": 8,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "light/detector.go",
+       "used": "light/detector.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 13,
+       "n_rem": 6,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "light/errors.go",
+       "used": "light/errors.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "types/validator_set.go",
+       "used": "types/validator_set.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 6.17
+  },
+  {
+   "advisory": "GO-2024-3112",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "68bfd2b9732bf1a3c09961b91f2527715ce36485",
+   "truth": "vuln",
+   "base": "v0.38.12",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.12",
+    "eol_line": false,
+    "scope": [
+     "light/client.go",
+     "light/detector.go",
+     "light/errors.go",
+     "types/validator_set.go"
+    ],
+    "prev_tag": "v0.38.11",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "light/client.go",
+       "used": "light/client.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 8,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "light/detector.go",
+       "used": "light/detector.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 13,
+       "n_rem": 6,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "light/errors.go",
+       "used": "light/errors.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "types/validator_set.go",
+       "used": "types/validator_set.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 11,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.84
+  },
+  {
+   "advisory": "GO-2024-3259",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "afa3f4ae14aecb39f29961e52481786e1cd5bbd7",
+   "truth": "safe",
+   "base": "v0.38.14",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.15",
+    "eol_line": false,
+    "scope": [
+     "state/indexer/block/kv/kv.go"
+    ],
+    "prev_tag": "v0.38.14",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "state/indexer/block/kv/kv.go",
+       "used": "state/indexer/block/kv/kv.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 5,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 3.64
+  },
+  {
+   "advisory": "GO-2024-3259",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "300bd691b86b1df5fb88ee4c7bcb35f89a508bbb",
+   "truth": "vuln",
+   "base": "v0.38.15",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.15",
+    "eol_line": false,
+    "scope": [
+     "state/indexer/block/kv/kv.go"
+    ],
+    "prev_tag": "v0.38.14",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "state/indexer/block/kv/kv.go",
+       "used": "state/indexer/block/kv/kv.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 5,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 4.41
+  },
+  {
+   "advisory": "GO-2025-3442",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "288b83d1e06b1b911f393078bb9c69b576ee9038",
+   "truth": "safe",
+   "base": "v0.38.16",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.17",
+    "eol_line": false,
+    "scope": [
+     "blocksync/pool.go",
+     "internal/blocksync/pool.go"
+    ],
+    "prev_tag": "v0.38.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "blocksync/pool.go",
+       "used": "blocksync/pool.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 6,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 4.08
+  },
+  {
+   "advisory": "GO-2025-3442",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "0cce1137ecee2ea59b736bb106f468312d723566",
+   "truth": "vuln",
+   "base": "v0.38.17",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.17",
+    "eol_line": false,
+    "scope": [
+     "blocksync/pool.go",
+     "internal/blocksync/pool.go"
+    ],
+    "prev_tag": "v0.38.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "blocksync/pool.go",
+       "used": "blocksync/pool.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 6,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 5.01
+  },
+  {
+   "advisory": "GO-2025-3443",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "ec5824323230795b2a0d8fd4112d2b66319e6961",
+   "truth": "safe",
+   "base": "v0.38.16",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.17",
+    "eol_line": false,
+    "scope": [
+     "types/part_set.go"
+    ],
+    "prev_tag": "v0.38.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "types/part_set.go",
+       "used": "types/part_set.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 9,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 4.09
+  },
+  {
+   "advisory": "GO-2025-3443",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "7660ec48d71e4175ef35bada922a8e5f42a1cd24",
+   "truth": "vuln",
+   "base": "v0.38.17",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.38.17",
+    "eol_line": false,
+    "scope": [
+     "types/part_set.go"
+    ],
+    "prev_tag": "v0.38.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "types/part_set.go",
+       "used": "types/part_set.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 9,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 5.0
+  },
+  {
+   "advisory": "GO-2025-4025",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "f5346d073c9c8cb58b952d280269219c2392359e",
+   "truth": "safe",
+   "base": "v0.37.15",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.37.16",
+    "eol_line": false,
+    "scope": [
+     "consensus/reactor.go",
+     "libs/bits/bit_array.go"
+    ],
+    "prev_tag": "v0.37.15",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "consensus/reactor.go",
+       "used": "consensus/reactor.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 6,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "libs/bits/bit_array.go",
+       "used": "libs/bits/bit_array.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 10,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 4.94
+  },
+  {
+   "advisory": "GO-2025-4025",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "0468f44bb72ad23cb04cb3bac0dee54df6021939",
+   "truth": "vuln",
+   "base": "v0.37.16",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.37.16",
+    "eol_line": false,
+    "scope": [
+     "consensus/reactor.go",
+     "libs/bits/bit_array.go"
+    ],
+    "prev_tag": "v0.37.15",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "consensus/reactor.go",
+       "used": "consensus/reactor.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 6,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "libs/bits/bit_array.go",
+       "used": "libs/bits/bit_array.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 10,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 5.34
+  },
+  {
+   "advisory": "GO-2025-4025",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "6b3b88d105674a8d5713b2ec736ca2d734d6af33",
+   "truth": "safe",
+   "base": "v0.38.18",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "LIKELY_PATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.38.19",
+    "eol_line": false,
+    "scope": [
+     "consensus/reactor.go",
+     "libs/bits/bit_array.go"
+    ],
+    "prev_tag": "v0.38.18",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED?",
+     "files": [
+      {
+       "file": "consensus/reactor.go",
+       "used": "consensus/reactor.go",
+       "A": 0.4,
+       "R": 1.0,
+       "n_add": 15,
+       "n_rem": 3,
+       "verdict": "UNKNOWN"
+      },
+      {
+       "file": "libs/bits/bit_array.go",
+       "used": "libs/bits/bit_array.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 10,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "PATCHED?",
+    "verdict": "LIKELY_PATCHED",
+    "method": "content-partial"
+   },
+   "secs": 8.97
+  },
+  {
+   "advisory": "GO-2025-4025",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "c926a70476c8b4530fcc9b4c28c6520f5a68b0a6",
+   "truth": "vuln",
+   "base": "v0.38.19",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "LIKELY_UNPATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.38.19",
+    "eol_line": false,
+    "scope": [
+     "consensus/reactor.go",
+     "libs/bits/bit_array.go"
+    ],
+    "prev_tag": "v0.38.18",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED?",
+     "files": [
+      {
+       "file": "consensus/reactor.go",
+       "used": "consensus/reactor.go",
+       "A": 0.6,
+       "R": 0.0,
+       "n_add": 15,
+       "n_rem": 3,
+       "verdict": "UNKNOWN"
+      },
+      {
+       "file": "libs/bits/bit_array.go",
+       "used": "libs/bits/bit_array.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 10,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "UNPATCHED?",
+    "verdict": "LIKELY_UNPATCHED",
+    "method": "content-partial"
+   },
+   "secs": 7.77
+  },
+  {
+   "advisory": "GO-2026-4361",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "ddc727a1d6fe138e4d9f059fb2113b4717d868ef",
+   "truth": "safe",
+   "base": "v0.37.17",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "LIKELY_PATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.37.18",
+    "eol_line": false,
+    "scope": [
+     "state/execution.go",
+     "state/state.go",
+     "state/validation.go",
+     "types/validation.go"
+    ],
+    "prev_tag": "v0.37.17",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 3,
+     "calibrated_files": 3
+    },
+    "content_score": {
+     "verdict": "PATCHED?",
+     "files": [
+      {
+       "file": "state/execution.go",
+       "used": "state/execution.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "state/state.go",
+       "used": "state/state.go",
+       "A": 0.8888888888888888,
+       "R": 0.0,
+       "n_add": 9,
+       "n_rem": 4,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "state/validation.go",
+       "used": "state/validation.go",
+       "A": 0.6666666666666666,
+       "R": 0.0,
+       "n_add": 3,
+       "n_rem": 1,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "PATCHED?",
+    "verdict": "LIKELY_PATCHED",
+    "method": "content-partial"
+   },
+   "secs": 8.31
+  },
+  {
+   "advisory": "GO-2026-4361",
+   "path": "github.com/cometbft/cometbft",
+   "slug": "cometbft_cometbft",
+   "tag": "8be049761be648d3b8c47368cc212b6e897f7cff",
+   "truth": "safe",
+   "base": "v0.38.20",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "LIKELY_PATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.38.21",
+    "eol_line": false,
+    "scope": [
+     "state/execution.go",
+     "state/state.go",
+     "state/validation.go",
+     "types/validation.go"
+    ],
+    "prev_tag": "v0.38.20",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 4,
+     "calibrated_files": 4
+    },
+    "content_score": {
+     "verdict": "PATCHED?",
+     "files": [
+      {
+       "file": "state/execution.go",
+       "used": "state/execution.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "state/state.go",
+       "used": "state/state.go",
+       "A": 0.8888888888888888,
+       "R": 0.0,
+       "n_add": 9,
+       "n_rem": 4,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "state/validation.go",
+       "used": "state/validation.go",
+       "A": 0.6666666666666666,
+       "R": 0.0,
+       "n_add": 3,
+       "n_rem": 1,
+       "verdict": "UNKNOWN"
+      },
+      {
+       "file": "types/validation.go",
+       "used": "types/validation.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 3,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "PATCHED?",
+    "verdict": "LIKELY_PATCHED",
+    "method": "content-partial"
+   },
+   "secs": 9.75
+  },
+  {
+   "advisory": "GO-2024-2571",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "e4a9f9a03657950e7949dcd1aa2fc68ed2b5154d",
+   "truth": "safe",
+   "base": "v0.47.8",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.47.9",
+    "eol_line": false,
+    "scope": [
+     "baseapp/abci_utils.go"
+    ],
+    "prev_tag": "v0.47.8",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "baseapp/abci_utils.go",
+       "used": "baseapp/abci_utils.go",
+       "A": 0.5714285714285714,
+       "R": null,
+       "n_add": 21,
+       "n_rem": 0,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 11.15
+  },
+  {
+   "advisory": "GO-2024-2571",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "9d0eb6be61763dd829e2e147064021888edc19d7",
+   "truth": "safe",
+   "base": "v0.50.3",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.50.4",
+    "eol_line": false,
+    "scope": [
+     "baseapp/abci_utils.go"
+    ],
+    "prev_tag": "v0.50.3",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNKNOWN",
+     "files": [
+      {
+       "file": "baseapp/abci_utils.go",
+       "used": "baseapp/abci_utils.go",
+       "A": 0.8,
+       "R": 1.0,
+       "n_add": 25,
+       "n_rem": 6,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "UNKNOWN",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 11.59
+  },
+  {
+   "advisory": "GO-2024-2572",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "13f1839a80209c9d1d0e4f17c64320ee2459b1b4",
+   "truth": "safe",
+   "base": "v0.47.8",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.47.9",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go"
+    ],
+    "prev_tag": "v0.47.8",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/auth/vesting/msg_server.go",
+       "used": "x/auth/vesting/msg_server.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 9.95
+  },
+  {
+   "advisory": "GO-2024-2572",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "95e4ae1f930dc521092b13ee08a35cd16851a5d8",
+   "truth": "vuln",
+   "base": "v0.47.9",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.47.9",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go"
+    ],
+    "prev_tag": "v0.47.8",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/auth/vesting/msg_server.go",
+       "used": "x/auth/vesting/msg_server.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "content_verdict": "WEAK",
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 8.15
+  },
+  {
+   "advisory": "GO-2024-2572",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "8d79c778fefcb08cdd76b1ff174c096b63a97314",
+   "truth": "safe",
+   "base": "v0.50.3",
+   "kind": "syn-backport",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.50.4",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go"
+    ],
+    "prev_tag": "v0.50.3",
+    "signature_calibration": null,
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 10.57
+  },
+  {
+   "advisory": "GO-2024-2572",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "40ee15b138d1328787825016314fe4a57d902c73",
+   "truth": "vuln",
+   "base": "v0.50.4",
+   "kind": "syn-revert",
+   "label": "unknown",
+   "verdict": "UNKNOWN",
+   "how": "no conclusive evidence",
+   "rec": {
+    "line_fix": "v0.50.4",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go"
+    ],
+    "prev_tag": "v0.50.3",
+    "signature_calibration": null,
+    "verdict": "UNKNOWN",
+    "method": "no conclusive evidence"
+   },
+   "secs": 9.25
+  },
+  {
+   "advisory": "GO-2024-2584",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "44a6264c629c620e4b2fd32241bebd43f5c9c59a",
+   "truth": "safe",
+   "base": "v0.47.9",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.47.10",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go",
+     "x/staking/keeper/slash.go"
+    ],
+    "prev_tag": "v0.47.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/staking/keeper/slash.go",
+       "used": "x/staking/keeper/slash.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 10,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 5.42
+  },
+  {
+   "advisory": "GO-2024-2584",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "dabb6e2d988c1471301ce0659f38a42af0cb6463",
+   "truth": "vuln",
+   "base": "v0.47.10",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.47.10",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go",
+     "x/staking/keeper/slash.go"
+    ],
+    "prev_tag": "v0.47.9",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/staking/keeper/slash.go",
+       "used": "x/staking/keeper/slash.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 10,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.65
+  },
+  {
+   "advisory": "GO-2024-2584",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "d55e01439b3d618b3cfc2d631c99e1049de6726f",
+   "truth": "safe",
+   "base": "v0.50.4",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.5",
+    "eol_line": false,
+    "scope": [
+     "x/auth/vesting/msg_server.go",
+     "x/staking/keeper/slash.go"
+    ],
+    "prev_tag": "v0.50.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/staking/keeper/slash.go",
+       "used": "x/staking/keeper/slash.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 9,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 5.52
+  },
+  {
+   "advisory": "GO-2024-2638",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "85a59f91e7d81f4d9906306278423ffe2592eced",
+   "truth": "safe",
+   "base": "v0.50.4",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "LIKELY_PATCHED",
+   "how": "content-partial",
+   "rec": {
+    "line_fix": "v0.50.5",
+    "eol_line": false,
+    "scope": [
+     "baseapp/abci_utils.go",
+     "baseapp/info.go"
+    ],
+    "prev_tag": "v0.50.4",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED?",
+     "files": [
+      {
+       "file": "baseapp/abci_utils.go",
+       "used": "baseapp/abci_utils.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 26,
+       "n_rem": 6,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "baseapp/info.go",
+       "used": "baseapp/info.go",
+       "A": 0.9090909090909091,
+       "R": 1.0,
+       "n_add": 11,
+       "n_rem": 1,
+       "verdict": "UNKNOWN"
+      }
+     ]
+    },
+    "content_verdict": "PATCHED?",
+    "verdict": "LIKELY_PATCHED",
+    "method": "content-partial"
+   },
+   "secs": 10.41
+  },
+  {
+   "advisory": "GO-2024-3339",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "75fa3486bd7c5391581bb0e4bf9b4e5951955d3b",
+   "truth": "safe",
+   "base": "v0.47.14",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.47.15",
+    "eol_line": false,
+    "scope": [
+     "codec/types/interface_registry.go",
+     "codec/unknownproto/unknown_fields.go"
+    ],
+    "prev_tag": "v0.47.14",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "codec/types/interface_registry.go",
+       "used": "codec/types/interface_registry.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 26,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "codec/unknownproto/unknown_fields.go",
+       "used": "codec/unknownproto/unknown_fields.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 6.04
+  },
+  {
+   "advisory": "GO-2024-3339",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "03181bdd418dde979fa8e01c0a226bf1e84263ba",
+   "truth": "vuln",
+   "base": "v0.47.15",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.47.15",
+    "eol_line": false,
+    "scope": [
+     "codec/types/interface_registry.go",
+     "codec/unknownproto/unknown_fields.go"
+    ],
+    "prev_tag": "v0.47.14",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "codec/types/interface_registry.go",
+       "used": "codec/types/interface_registry.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 26,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "codec/unknownproto/unknown_fields.go",
+       "used": "codec/unknownproto/unknown_fields.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 7.79
+  },
+  {
+   "advisory": "GO-2024-3339",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "7cc18ac118e24d9e645b1f89929a4f2349dbc8ae",
+   "truth": "safe",
+   "base": "v0.50.10",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.11",
+    "eol_line": false,
+    "scope": [
+     "codec/types/interface_registry.go",
+     "codec/unknownproto/unknown_fields.go"
+    ],
+    "prev_tag": "v0.50.10",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "codec/types/interface_registry.go",
+       "used": "codec/types/interface_registry.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 26,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "codec/unknownproto/unknown_fields.go",
+       "used": "codec/unknownproto/unknown_fields.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 6.28
+  },
+  {
+   "advisory": "GO-2024-3339",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "9b76c26ff861d395cd8759751772912a622dc55f",
+   "truth": "vuln",
+   "base": "v0.50.11",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.11",
+    "eol_line": false,
+    "scope": [
+     "codec/types/interface_registry.go",
+     "codec/unknownproto/unknown_fields.go"
+    ],
+    "prev_tag": "v0.50.10",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "codec/types/interface_registry.go",
+       "used": "codec/types/interface_registry.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 26,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "codec/unknownproto/unknown_fields.go",
+       "used": "codec/unknownproto/unknown_fields.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 4.34
+  },
+  {
+   "advisory": "GO-2025-3476",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "3df509d47399057d694bb4596c330e9887863733",
+   "truth": "safe",
+   "base": "v0.50.11",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.12",
+    "eol_line": false,
+    "scope": [
+     "x/group/keeper/msg_server.go",
+     "x/group/simulation/msg_factory.go",
+     "x/group/types.go"
+    ],
+    "prev_tag": "v0.50.11",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/group/keeper/msg_server.go",
+       "used": "x/group/keeper/msg_server.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/group/types.go",
+       "used": "x/group/types.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 5.8
+  },
+  {
+   "advisory": "GO-2025-3476",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "b2460f6f3f5466e11e758bc0ca3c7cc34cd32537",
+   "truth": "vuln",
+   "base": "v0.50.12",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.12",
+    "eol_line": false,
+    "scope": [
+     "x/group/keeper/msg_server.go",
+     "x/group/simulation/msg_factory.go",
+     "x/group/types.go"
+    ],
+    "prev_tag": "v0.50.11",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/group/keeper/msg_server.go",
+       "used": "x/group/keeper/msg_server.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 2,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/group/types.go",
+       "used": "x/group/types.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 1,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 7.47
+  },
+  {
+   "advisory": "GO-2025-3516",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "20957dbfa849e3d9946297fa27a8f0494f83ef5d",
+   "truth": "safe",
+   "base": "v0.47.16",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.47.17",
+    "eol_line": false,
+    "scope": [
+     "x/group/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.47.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/group/keeper/msg_server.go",
+       "used": "x/group/keeper/msg_server.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 13,
+       "n_rem": 9,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 4.98
+  },
+  {
+   "advisory": "GO-2025-3516",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "3edacbaa0332f4a713e19f101c6d06e02442baf3",
+   "truth": "vuln",
+   "base": "v0.47.17",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.47.17",
+    "eol_line": false,
+    "scope": [
+     "x/group/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.47.16",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/group/keeper/msg_server.go",
+       "used": "x/group/keeper/msg_server.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 13,
+       "n_rem": 9,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.03
+  },
+  {
+   "advisory": "GO-2025-3516",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "fbff41ce43994cb7573c6c4961527c3834fb5501",
+   "truth": "safe",
+   "base": "v0.50.12",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.13",
+    "eol_line": false,
+    "scope": [
+     "x/group/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.50.12",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/group/keeper/msg_server.go",
+       "used": "x/group/keeper/msg_server.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 13,
+       "n_rem": 9,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 4.7
+  },
+  {
+   "advisory": "GO-2025-3516",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "e1c6f63696c54e85dc05bfa9025f5cd4dbed5f4e",
+   "truth": "vuln",
+   "base": "v0.50.13",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.13",
+    "eol_line": false,
+    "scope": [
+     "x/group/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.50.12",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/group/keeper/msg_server.go",
+       "used": "x/group/keeper/msg_server.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 13,
+       "n_rem": 9,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.09
+  },
+  {
+   "advisory": "GO-2025-3803",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "4bb2ea783a091661571a3bb776f42460d8ee8c18",
+   "truth": "safe",
+   "base": "v0.50.13",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.14",
+    "eol_line": false,
+    "scope": [
+     "x/distribution/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.50.13",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/distribution/keeper/msg_server.go",
+       "used": "x/distribution/keeper/msg_server.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 12,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 5.49
+  },
+  {
+   "advisory": "GO-2025-3803",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "f831a9a91397f4c89988b87ec2ad04551c0f6620",
+   "truth": "vuln",
+   "base": "v0.50.14",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.50.14",
+    "eol_line": false,
+    "scope": [
+     "x/distribution/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.50.13",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/distribution/keeper/msg_server.go",
+       "used": "x/distribution/keeper/msg_server.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 12,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.68
+  },
+  {
+   "advisory": "GO-2025-3803",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "146a056ff682dc1938657a95d544ef5634260a49",
+   "truth": "safe",
+   "base": "v0.53.2",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.53.3",
+    "eol_line": false,
+    "scope": [
+     "x/distribution/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.53.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "x/distribution/keeper/msg_server.go",
+       "used": "x/distribution/keeper/msg_server.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 12,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 5.54
+  },
+  {
+   "advisory": "GO-2025-3803",
+   "path": "github.com/cosmos/cosmos-sdk",
+   "slug": "cosmos_cosmos-sdk",
+   "tag": "9644b68bf568ef3c4858ac9fe13f4cfb68231d41",
+   "truth": "vuln",
+   "base": "v0.53.3",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.53.3",
+    "eol_line": false,
+    "scope": [
+     "x/distribution/keeper/msg_server.go"
+    ],
+    "prev_tag": "v0.53.2",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "x/distribution/keeper/msg_server.go",
+       "used": "x/distribution/keeper/msg_server.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 12,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.41
+  },
+  {
+   "advisory": "GHSA-7g4w-cg88-2cq2",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "d89ac12cba458e4b5945d7b500b3fa1437821794",
+   "truth": "safe",
+   "base": "v0.6.1",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.6.2",
+    "eol_line": false,
+    "scope": [
+     "precompiles/common/utils.go",
+     "x/vm/statedb/state_object.go"
+    ],
+    "prev_tag": "v0.6.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "precompiles/common/utils.go",
+       "used": "precompiles/common/utils.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 6,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/vm/statedb/state_object.go",
+       "used": "x/vm/statedb/state_object.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 2.7
+  },
+  {
+   "advisory": "GHSA-7g4w-cg88-2cq2",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "f171cbb11bffe654cd7dfa01d5add1e383900f88",
+   "truth": "vuln",
+   "base": "v0.6.2",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.6.2",
+    "eol_line": false,
+    "scope": [
+     "precompiles/common/utils.go",
+     "x/vm/statedb/state_object.go"
+    ],
+    "prev_tag": "v0.6.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "precompiles/common/utils.go",
+       "used": "precompiles/common/utils.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 6,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/vm/statedb/state_object.go",
+       "used": "x/vm/statedb/state_object.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 1.21
+  },
+  {
+   "advisory": "GHSA-7g4w-cg88-2cq2",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "a66a03173c3292410ba8eee7c9e74ff3f0617506",
+   "truth": "safe",
+   "base": "v0.7.1",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.7.2",
+    "eol_line": false,
+    "scope": [
+     "precompiles/common/utils.go",
+     "x/vm/statedb/state_object.go"
+    ],
+    "prev_tag": "v0.7.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "precompiles/common/utils.go",
+       "used": "precompiles/common/utils.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 7,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/vm/statedb/state_object.go",
+       "used": "x/vm/statedb/state_object.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 2.44
+  },
+  {
+   "advisory": "GHSA-7g4w-cg88-2cq2",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "49f0cb874750e77955e7bf884701b38c4ebd3eb5",
+   "truth": "vuln",
+   "base": "v0.7.2",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.7.2",
+    "eol_line": false,
+    "scope": [
+     "precompiles/common/utils.go",
+     "x/vm/statedb/state_object.go"
+    ],
+    "prev_tag": "v0.7.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 2,
+     "calibrated_files": 2
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "precompiles/common/utils.go",
+       "used": "precompiles/common/utils.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 7,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/vm/statedb/state_object.go",
+       "used": "x/vm/statedb/state_object.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 2.41
+  },
+  {
+   "advisory": "GO-2025-4041",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "4c91ae3075b498b8fdd0fb2367440fc2788392ed",
+   "truth": "safe",
+   "base": "v0.3.1",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.3.2",
+    "eol_line": false,
+    "scope": [
+     "contracts/debug_precompile_caller.go",
+     "contracts/erc20_recursive_non_reverting.go",
+     "contracts/erc20_recursive_reverting.go",
+     "evmd/tests/integration/balance_handler/helper.go",
+     "evmd/tests/testdata/debug/debug.go",
+     "evmd/tests/testdata/debug/interface.go",
+     "precompiles/common/balance_handler.go",
+     "precompiles/common/precompile.go",
+     "precompiles/distribution/distribution.go",
+     "precompiles/erc20/erc20.go",
+     "precompiles/gov/gov.go",
+     "precompiles/ics20/ics20.go",
+     "precompiles/slashing/slashing.go",
+     "precompiles/staking/staking.go",
+     "x/vm/keeper/static_precompiles.go",
+     "x/vm/statedb/statedb.go"
+    ],
+    "prev_tag": "v0.3.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 14,
+     "calibrated_files": 10
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "evmd/tests/testdata/debug/debug.go",
+       "used": "evmd/tests/testdata/debug/debug.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 69,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/common/balance_handler.go",
+       "used": "precompiles/common/balance_handler.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 7,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/common/precompile.go",
+       "used": "precompiles/common/precompile.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 5,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/distribution/distribution.go",
+       "used": "precompiles/distribution/distribution.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/gov/gov.go",
+       "used": "precompiles/gov/gov.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/ics20/ics20.go",
+       "used": "precompiles/ics20/ics20.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/slashing/slashing.go",
+       "used": "precompiles/slashing/slashing.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/staking/staking.go",
+       "used": "precompiles/staking/staking.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/vm/keeper/static_precompiles.go",
+       "used": "x/vm/keeper/static_precompiles.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/vm/statedb/statedb.go",
+       "used": "x/vm/statedb/statedb.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 6.16
+  },
+  {
+   "advisory": "GO-2025-4041",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "a950a35b0cfa49bb07a505c08eba328b883f70c6",
+   "truth": "vuln",
+   "base": "v0.3.2",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.3.2",
+    "eol_line": false,
+    "scope": [
+     "contracts/debug_precompile_caller.go",
+     "contracts/erc20_recursive_non_reverting.go",
+     "contracts/erc20_recursive_reverting.go",
+     "evmd/tests/integration/balance_handler/helper.go",
+     "evmd/tests/testdata/debug/debug.go",
+     "evmd/tests/testdata/debug/interface.go",
+     "precompiles/common/balance_handler.go",
+     "precompiles/common/precompile.go",
+     "precompiles/distribution/distribution.go",
+     "precompiles/erc20/erc20.go",
+     "precompiles/gov/gov.go",
+     "precompiles/ics20/ics20.go",
+     "precompiles/slashing/slashing.go",
+     "precompiles/staking/staking.go",
+     "x/vm/keeper/static_precompiles.go",
+     "x/vm/statedb/statedb.go"
+    ],
+    "prev_tag": "v0.3.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 14,
+     "calibrated_files": 10
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "evmd/tests/testdata/debug/debug.go",
+       "used": "client/debug/debug.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 69,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/common/balance_handler.go",
+       "used": "precompiles/common/balance_handler.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 7,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/common/precompile.go",
+       "used": "precompiles/common/precompile.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 5,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/distribution/distribution.go",
+       "used": "precompiles/distribution/distribution.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/gov/gov.go",
+       "used": "precompiles/gov/gov.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/ics20/ics20.go",
+       "used": "precompiles/ics20/ics20.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/slashing/slashing.go",
+       "used": "precompiles/slashing/slashing.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/staking/staking.go",
+       "used": "precompiles/staking/staking.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/vm/keeper/static_precompiles.go",
+       "used": "x/vm/keeper/static_precompiles.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/vm/statedb/statedb.go",
+       "used": "x/vm/statedb/statedb.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 4.47
+  },
+  {
+   "advisory": "GO-2025-4041",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "8b266a2c45b061ce81e24d75661aaf4f4e15bd79",
+   "truth": "safe",
+   "base": "v0.4.1",
+   "kind": "syn-backport",
+   "label": "safe",
+   "verdict": "PATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.4.2",
+    "eol_line": false,
+    "scope": [
+     "contracts/debug_precompile_caller.go",
+     "contracts/erc20_recursive_non_reverting.go",
+     "contracts/erc20_recursive_reverting.go",
+     "evmd/tests/integration/balance_handler/helper.go",
+     "evmd/tests/testdata/debug/debug.go",
+     "evmd/tests/testdata/debug/interface.go",
+     "precompiles/common/balance_handler.go",
+     "precompiles/common/precompile.go",
+     "precompiles/distribution/distribution.go",
+     "precompiles/erc20/erc20.go",
+     "precompiles/gov/gov.go",
+     "precompiles/ics20/ics20.go",
+     "precompiles/slashing/slashing.go",
+     "precompiles/staking/staking.go",
+     "x/vm/keeper/static_precompiles.go",
+     "x/vm/statedb/statedb.go"
+    ],
+    "prev_tag": "v0.4.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 15,
+     "calibrated_files": 11
+    },
+    "content_score": {
+     "verdict": "PATCHED",
+     "files": [
+      {
+       "file": "evmd/tests/testdata/debug/debug.go",
+       "used": "evmd/tests/testdata/debug/debug.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 69,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "evmd/tests/testdata/debug/interface.go",
+       "used": "evmd/tests/testdata/debug/interface.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 12,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/common/balance_handler.go",
+       "used": "precompiles/common/balance_handler.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 7,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/common/precompile.go",
+       "used": "precompiles/common/precompile.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 1,
+       "n_rem": 5,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/distribution/distribution.go",
+       "used": "precompiles/distribution/distribution.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/gov/gov.go",
+       "used": "precompiles/gov/gov.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/ics20/ics20.go",
+       "used": "precompiles/ics20/ics20.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 7,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/slashing/slashing.go",
+       "used": "precompiles/slashing/slashing.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "precompiles/staking/staking.go",
+       "used": "precompiles/staking/staking.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/vm/keeper/static_precompiles.go",
+       "used": "x/vm/keeper/static_precompiles.go",
+       "A": 1.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "PATCHED"
+      },
+      {
+       "file": "x/vm/statedb/statedb.go",
+       "used": "x/vm/statedb/statedb.go",
+       "A": 1.0,
+       "R": 0.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "PATCHED"
+      }
+     ]
+    },
+    "verdict": "PATCHED",
+    "method": "content"
+   },
+   "secs": 6.72
+  },
+  {
+   "advisory": "GO-2025-4041",
+   "path": "github.com/cosmos/evm",
+   "slug": "cosmos_evm",
+   "tag": "2477c930396b43af8c14c68e395fd91354ef0b7c",
+   "truth": "vuln",
+   "base": "v0.4.2",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v0.4.2",
+    "eol_line": false,
+    "scope": [
+     "contracts/debug_precompile_caller.go",
+     "contracts/erc20_recursive_non_reverting.go",
+     "contracts/erc20_recursive_reverting.go",
+     "evmd/tests/integration/balance_handler/helper.go",
+     "evmd/tests/testdata/debug/debug.go",
+     "evmd/tests/testdata/debug/interface.go",
+     "precompiles/common/balance_handler.go",
+     "precompiles/common/precompile.go",
+     "precompiles/distribution/distribution.go",
+     "precompiles/erc20/erc20.go",
+     "precompiles/gov/gov.go",
+     "precompiles/ics20/ics20.go",
+     "precompiles/slashing/slashing.go",
+     "precompiles/staking/staking.go",
+     "x/vm/keeper/static_precompiles.go",
+     "x/vm/statedb/statedb.go"
+    ],
+    "prev_tag": "v0.4.1",
+    "signature_calibration": {
+     "source": "window-files",
+     "files": 15,
+     "calibrated_files": 11
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "evmd/tests/testdata/debug/debug.go",
+       "used": "client/debug/debug.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 69,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "evmd/tests/testdata/debug/interface.go",
+       "used": "mempool/interface.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 12,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/common/balance_handler.go",
+       "used": "precompiles/common/balance_handler.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 7,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/common/precompile.go",
+       "used": "precompiles/common/precompile.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 1,
+       "n_rem": 5,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/distribution/distribution.go",
+       "used": "precompiles/distribution/distribution.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/gov/gov.go",
+       "used": "precompiles/gov/gov.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/ics20/ics20.go",
+       "used": "precompiles/ics20/ics20.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 7,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/slashing/slashing.go",
+       "used": "precompiles/slashing/slashing.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "precompiles/staking/staking.go",
+       "used": "precompiles/staking/staking.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 8,
+       "n_rem": 2,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/vm/keeper/static_precompiles.go",
+       "used": "x/vm/keeper/static_precompiles.go",
+       "A": 0.0,
+       "R": null,
+       "n_add": 4,
+       "n_rem": 0,
+       "verdict": "UNPATCHED"
+      },
+      {
+       "file": "x/vm/statedb/statedb.go",
+       "used": "x/vm/statedb/statedb.go",
+       "A": 0.0,
+       "R": 1.0,
+       "n_add": 4,
+       "n_rem": 1,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 6.52
+  },
+  {
+   "advisory": "GO-2025-3494",
+   "path": "github.com/cosmos/ibc-go/v7",
+   "slug": "cosmos_ibc-go",
+   "tag": "b81b62a6d500ad363d212705f53f13d768ca4c0a",
+   "truth": "vuln",
+   "base": "v7.9.2",
+   "kind": "syn-revert",
+   "label": "vuln",
+   "verdict": "UNPATCHED",
+   "how": "content",
+   "rec": {
+    "line_fix": "v7.9.2",
+    "eol_line": false,
+    "scope": [
+     "modules/apps/transfer/ibc_module.go"
+    ],
+    "prev_tag": "v7.9.1",
+    "signature_calibration": {
+     "source": "fix-commit-self-calibrated",
+     "files": 1,
+     "calibrated_files": 1
+    },
+    "content_score": {
+     "verdict": "UNPATCHED",
+     "files": [
+      {
+       "file": "modules/apps/transfer/ibc_module.go",
+       "used": "modules/apps/transfer/ibc_module.go",
+       "A": null,
+       "R": 1.0,
+       "n_add": 0,
+       "n_rem": 4,
+       "verdict": "UNPATCHED"
+      }
+     ]
+    },
+    "verdict": "UNPATCHED",
+    "method": "content"
+   },
+   "secs": 2.84
+  }
+ ]
+}

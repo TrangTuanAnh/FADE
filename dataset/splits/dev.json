@@ -1,0 +1,1634 @@
+[
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v6",
+"slug": "cosmos_ibc-go",
+"tag": "v6.1.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v5",
+"slug": "cosmos_ibc-go",
+"tag": "v5.3.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v4",
+"slug": "cosmos_ibc-go",
+"tag": "v4.1.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v4",
+"slug": "cosmos_ibc-go",
+"tag": "v4.1.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v4",
+"slug": "cosmos_ibc-go",
+"tag": "v4.2.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v4",
+"slug": "cosmos_ibc-go",
+"tag": "v4.4.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1860",
+"path": "github.com/cosmos/ibc-go/v4",
+"slug": "cosmos_ibc-go",
+"tag": "v4.4.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.46.9",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.46.10",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.46.11",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.46.14",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.46.15",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.46.16",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1861",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1882",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1882",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1882",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1883",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1883",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1883",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2023-1883",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2471",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.5",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.6",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.7",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.10",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.11",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.12",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.2",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2571",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.7",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.5",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.6",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.7",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.10",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.11",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.12",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.2",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2572",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.7",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.6",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.7",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.8",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.11",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.12",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.13",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.2",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.3",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.7",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2584",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.8",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.2",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.3",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.7",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2638",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.8",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2694",
+"path": "github.com/cosmos/ibc-go/v6",
+"slug": "cosmos_ibc-go",
+"tag": "v6.3.1",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2694",
+"path": "github.com/cosmos/ibc-go/v7",
+"slug": "cosmos_ibc-go",
+"tag": "v7.4.1",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2694",
+"path": "github.com/cosmos/ibc-go/v8",
+"slug": "cosmos_ibc-go",
+"tag": "v8.2.1",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.3",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.4",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.5",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.8",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.9",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.10",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.4",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.5",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.6",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.9",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.10",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-2951",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.11",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3081",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.1",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3081",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3081",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3082",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.1",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3082",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3082",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.7",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.8",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.9",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.12",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.13",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.14",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.8",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.9",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.10",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.13",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.14",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3112",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.15",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.11",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.12",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.16",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.17",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3259",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.18",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3319",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3319",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3319",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.11",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.12",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.16",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.17",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.7",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.8",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.9",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.12",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.13",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2024-3339",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.14",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.14",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.15",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.18",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.19",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3442",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.20",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.14",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.15",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.18",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.19",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3443",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.20",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.12",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.14",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.16",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.17",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.8",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.9",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.10",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.13",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.14",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3476",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.15",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3494",
+"path": "github.com/cosmos/ibc-go/v7",
+"slug": "cosmos_ibc-go",
+"tag": "v7.9.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.14",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.47.15",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.9",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.10",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.11",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.14",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3516",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.15",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.53.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.54.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.54.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.54.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.60.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.60.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3755",
+"path": "github.com/CosmWasm/wasmd",
+"slug": "CosmWasm_wasmd",
+"tag": "v0.60.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.10",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.11",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.12",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.50.15",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.53.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.53.1",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.53.4",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.53.5",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-3803",
+"path": "github.com/cosmos/cosmos-sdk",
+"slug": "cosmos_cosmos-sdk",
+"tag": "v0.53.6",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.12",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.13",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.14",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.17",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.18",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.15",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.16",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.17",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.20",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.21",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4025",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.22",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4041",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.3.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2025-4041",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.4.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.14",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.15",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.37.16",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.17",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.18",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.19",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.22",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.23",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4361",
+"path": "github.com/cometbft/cometbft",
+"slug": "cometbft_cometbft",
+"tag": "v0.38.24",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4677",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.6.1",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4677",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.6.2",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GO-2026-4677",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.6.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.6.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.6.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.7.0",
+"truth": "vuln",
+"entry_dir": "data/raw"
+},
+{
+"advisory": "GHSA-7g4w-cg88-2cq2",
+"path": "github.com/cosmos/evm",
+"slug": "cosmos_evm",
+"tag": "v0.7.3",
+"truth": "safe",
+"entry_dir": "data/raw"
+}
+]

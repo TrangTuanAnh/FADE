@@ -1,0 +1,2662 @@
+{
+ "meta": {
+  "split": "final_syn",
+  "oracle": "oracles/fade"
+ },
+ "anchors": {
+  "argoproj_argo-cd|GO-2022-0304|github.com/argoproj/argo-cd/v2|7ed7da6175004304f4840bf0a0114229f1aa7e29": {
+   "adv": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "fade": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "line": [
+    "b7d9f0071b2ae5f490695b7c6e6655ffbadc0a1a"
+   ],
+   "rule": null,
+   "fixtag": "v2.1.9",
+   "prev_tag": "v2.1.8"
+  },
+  "argoproj_argo-cd|GO-2022-0304|github.com/argoproj/argo-cd/v2|8f952b2a774e07a3888cde04b036897ecbcb5e84": {
+   "adv": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "fade": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "line": [
+    "b7d9f0071b2ae5f490695b7c6e6655ffbadc0a1a"
+   ],
+   "rule": null,
+   "fixtag": "v2.1.9",
+   "prev_tag": "v2.1.8"
+  },
+  "argoproj_argo-cd|GO-2022-0304|github.com/argoproj/argo-cd/v2|97d7c016327b347178beac591e3c282a3ebae8ad": {
+   "adv": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "fade": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "line": [
+    "02e61797b3ce407e3d4baa772a0863bba8cd2899"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.4",
+   "prev_tag": "v2.2.3"
+  },
+  "argoproj_argo-cd|GO-2022-0304|github.com/argoproj/argo-cd/v2|d7a375e5da15e97d60994644d4f58d81d4e080bd": {
+   "adv": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "fade": [
+    "78c2084f0febd159039ff785ddc2bd4ba1cecf88"
+   ],
+   "line": [
+    "02e61797b3ce407e3d4baa772a0863bba8cd2899"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.4",
+   "prev_tag": "v2.2.3"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|10224eb2230fb36064e4da43a3603ce4fd7446cd": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.1.16",
+   "prev_tag": "v2.1.15"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|dd34571237dc7160a94d380d34e6d5c3a7a1d8d0": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.1.16",
+   "prev_tag": "v2.1.15"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|2b865be8b14ca2e6d8e805c996d913ee506e2097": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.2.10",
+   "prev_tag": "v2.2.9"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|f736bd543b23a509de2b8f537f27120fa9980e99": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.2.10",
+   "prev_tag": "v2.2.9"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|99029b580bc1bfce5edb1c2bc888871bc242f440": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.3.5",
+   "prev_tag": "v2.3.4"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|5dd19128f1bea90f3ffcb1f9e259cb7bb5cdc1b3": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.3.5",
+   "prev_tag": "v2.3.4"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|2b60f6c46bd962625e2ef613b4ea9bf5940e6ef1": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "rule": null,
+   "fixtag": "v2.4.1",
+   "prev_tag": "v2.4.0"
+  },
+  "argoproj_argo-cd|GO-2022-0498|github.com/argoproj/argo-cd/v2|35ec4b3503b66ef0880b290139f0eebb92b45fc2": {
+   "adv": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "fade": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "line": [
+    "8bc3ef690de29c68a36f473908774346a44d4038"
+   ],
+   "rule": null,
+   "fixtag": "v2.4.1",
+   "prev_tag": "v2.4.0"
+  },
+  "argoproj_argo-cd|GO-2022-0499|github.com/argoproj/argo-cd/v2|fde80a12a16f115d11c9508dd66e6f62f6eb0f8a": {
+   "adv": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "fade": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "line": [
+    "45ddd05cefee3ad52c66668577f5f925a3b48627"
+   ],
+   "rule": null,
+   "fixtag": "v2.1.16",
+   "prev_tag": "v2.1.15"
+  },
+  "argoproj_argo-cd|GO-2022-0499|github.com/argoproj/argo-cd/v2|69bf9c48f068d754b38efeac6e5716a95d01af58": {
+   "adv": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "fade": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "line": [
+    "265a64409e7978669369f1581bf7d74e5d7ab95f"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.10",
+   "prev_tag": "v2.2.9"
+  },
+  "argoproj_argo-cd|GO-2022-0499|github.com/argoproj/argo-cd/v2|0c95313a9aa893c79661ca20b90f0ee2fe4cd722": {
+   "adv": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "fade": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "line": [
+    "336d61cac6e212f1b3c9c909244e03228ace9202"
+   ],
+   "rule": null,
+   "fixtag": "v2.3.5",
+   "prev_tag": "v2.3.4"
+  },
+  "argoproj_argo-cd|GO-2022-0499|github.com/argoproj/argo-cd/v2|555dab9ef18ac64e93a3843e57102dcc20bc1938": {
+   "adv": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "fade": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "line": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "rule": null,
+   "fixtag": "v2.4.1",
+   "prev_tag": "v2.4.0"
+  },
+  "argoproj_argo-cd|GO-2022-0499|github.com/argoproj/argo-cd/v2|0e8c94a523b0732ebc3c17e26202cecf49d7d491": {
+   "adv": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "fade": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "line": [
+    "04c305396458508a31d03d44afea07b1c620d7cd"
+   ],
+   "rule": null,
+   "fixtag": "v2.4.1",
+   "prev_tag": "v2.4.0"
+  },
+  "argoproj_argo-cd|GO-2022-0882|github.com/argoproj/argo-cd|9693cc8ed04fb0b1cb227c628cfaa75e1fc72d97": {
+   "adv": [
+    "35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+   ],
+   "fade": [
+    "35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+   ],
+   "line": [
+    "35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.1",
+   "prev_tag": "v1.5.0"
+  },
+  "argoproj_argo-cd|GO-2022-0882|github.com/argoproj/argo-cd|57a232b318ca179063d8a1c4c65c59de8ee56d9e": {
+   "adv": [
+    "35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+   ],
+   "fade": [
+    "35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+   ],
+   "line": [
+    "35a7350b7444bcaf53ee0bb11b9d8e3ae4b717a1"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.1",
+   "prev_tag": "v1.5.0"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|0ceb30644438194a1e02e2869724ecb0766fb0de": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "9d092ddff8343e87f09dd90b5bee67f84efaec07"
+   ],
+   "rule": null,
+   "fixtag": "v2.3.17",
+   "prev_tag": "v2.3.16"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|6a7d844e6e54e1e55d3ffea01482713fa87ae4bd": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "9d092ddff8343e87f09dd90b5bee67f84efaec07"
+   ],
+   "rule": null,
+   "fixtag": "v2.3.17",
+   "prev_tag": "v2.3.16"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|15df2ff10c641b6b34ae8341ed9a4b58c80a0c6a": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "5831a573aa6ae1ee83dbfea85e52f6359375dc4a"
+   ],
+   "rule": null,
+   "fixtag": "v2.4.23",
+   "prev_tag": "v2.4.22"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|bfab7f962ac45eafddcf14553764cb1a917f1a9a": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "5831a573aa6ae1ee83dbfea85e52f6359375dc4a"
+   ],
+   "rule": null,
+   "fixtag": "v2.4.23",
+   "prev_tag": "v2.4.22"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|f07ab326fbe0e9cff9bebfd1c694ee77dfdc7cf3": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "5a21561d6e55575448cc2b2a0261c32ddeb6bc4b"
+   ],
+   "rule": null,
+   "fixtag": "v2.5.11",
+   "prev_tag": "v2.5.10"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|8c4f8d8f9b8ddf9b9ee1840fa5bf715b64780ac6": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "5a21561d6e55575448cc2b2a0261c32ddeb6bc4b"
+   ],
+   "rule": null,
+   "fixtag": "v2.5.11",
+   "prev_tag": "v2.5.10"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|b0c337b70740f1c6bd8e1a29af405ac0d86dcf90": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "74726cf11e853ae94f5a9ae12cd43f3fa7228159"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.2",
+   "prev_tag": "v2.6.1"
+  },
+  "argoproj_argo-cd|GO-2023-1577|github.com/argoproj/argo-cd/v2|f1361466f12cc10ad5c9ca9660ab2737e3bd1445": {
+   "adv": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "fade": [
+    "fbb0b99b1ac3361b253052bd30259fa43a520945"
+   ],
+   "line": [
+    "74726cf11e853ae94f5a9ae12cd43f3fa7228159"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.2",
+   "prev_tag": "v2.6.1"
+  },
+  "argoproj_argo-cd|GO-2023-1670|github.com/argoproj/argo-cd/v2|d2248faf0282e81cf40208d2f7b19cb429a3ef31": {
+   "adv": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "fade": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "line": [
+    "06b9a25f6d95ebebcd636331e55139dded143ee5"
+   ],
+   "rule": null,
+   "fixtag": "v2.5.16",
+   "prev_tag": "v2.5.15"
+  },
+  "argoproj_argo-cd|GO-2023-1670|github.com/argoproj/argo-cd/v2|af459a9b94fad8d450353c07ad1f7b55126eb5c5": {
+   "adv": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "fade": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "line": [
+    "06b9a25f6d95ebebcd636331e55139dded143ee5"
+   ],
+   "rule": null,
+   "fixtag": "v2.5.16",
+   "prev_tag": "v2.5.15"
+  },
+  "argoproj_argo-cd|GO-2023-1670|github.com/argoproj/argo-cd/v2|1b3c0a4707d2b655820a70ad8c3367e33f383d0f": {
+   "adv": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "fade": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "line": [
+    "ccb64f1c7ef57aa18c2edf0ede9a8ffa64de7927"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.7",
+   "prev_tag": "v2.6.6"
+  },
+  "argoproj_argo-cd|GO-2023-1670|github.com/argoproj/argo-cd/v2|2ee0e877c5afd55d7cfdb7fa40a9ffe1b8164cd9": {
+   "adv": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "fade": [
+    "3a28c8a18cc2aa84fe81492625545d25c7a90bc3"
+   ],
+   "line": [
+    "ccb64f1c7ef57aa18c2edf0ede9a8ffa64de7927"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.7",
+   "prev_tag": "v2.6.6"
+  },
+  "argoproj_argo-cd|GO-2023-2049|github.com/argoproj/argo-cd/v2|6044b1fe93745d16d821cdf38a04ff7cfc40d81c": {
+   "adv": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "fade": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "line": [
+    "0c6cfa306d1aa84dc37e2cae85ce212da825ccae",
+    "3b50226e762b5e54a85131ee835faac838a4bdc6"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.15",
+   "prev_tag": "v2.6.14"
+  },
+  "argoproj_argo-cd|GO-2023-2049|github.com/argoproj/argo-cd/v2|4b994e9829657359c83bd8680ed02dcc43c325c2": {
+   "adv": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "fade": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "line": [
+    "0c6cfa306d1aa84dc37e2cae85ce212da825ccae",
+    "3b50226e762b5e54a85131ee835faac838a4bdc6"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.15",
+   "prev_tag": "v2.6.14"
+  },
+  "argoproj_argo-cd|GO-2023-2049|github.com/argoproj/argo-cd/v2|593ede66023fb450159a16f6c143519fc34f6c3f": {
+   "adv": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "fade": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "line": [
+    "33e32d01da4f67b0faefa5b3f1d1eb5462e10750",
+    "582a3f4816c82dfa147f70ddef85599c4a873adc"
+   ],
+   "rule": null,
+   "fixtag": "v2.7.14",
+   "prev_tag": "v2.7.13"
+  },
+  "argoproj_argo-cd|GO-2023-2049|github.com/argoproj/argo-cd/v2|0c47abcbdb03f7a19ebc45142a00a183e4f0ac44": {
+   "adv": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "fade": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "line": [
+    "33e32d01da4f67b0faefa5b3f1d1eb5462e10750",
+    "582a3f4816c82dfa147f70ddef85599c4a873adc"
+   ],
+   "rule": null,
+   "fixtag": "v2.7.14",
+   "prev_tag": "v2.7.13"
+  },
+  "argoproj_argo-cd|GO-2023-2049|github.com/argoproj/argo-cd/v2|a91541bc852e82bf9785127e5bc845c3ddf6c4b0": {
+   "adv": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "fade": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "line": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "1391ba72149655e4884d357586d3201f15bc92dc"
+   ],
+   "rule": null,
+   "fixtag": "v2.8.3",
+   "prev_tag": "v2.8.2"
+  },
+  "argoproj_argo-cd|GO-2023-2049|github.com/argoproj/argo-cd/v2|1555143ff800a96bf9b29f6dc3c2b803f4b242e7": {
+   "adv": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "fade": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "4b2e5b06bff2ffd8ed1970654ddd8e55fc4a41c4",
+    "7122b83fc346ec2729227405a2f9c2aa84b0bf80"
+   ],
+   "line": [
+    "44e52c4ae76e6da1343bdd54e57a822d93549f28",
+    "1391ba72149655e4884d357586d3201f15bc92dc"
+   ],
+   "rule": null,
+   "fixtag": "v2.8.3",
+   "prev_tag": "v2.8.2"
+  },
+  "argoproj_argo-cd|GO-2024-2898|github.com/argoproj/argo-cd/v2|767aca10f253a6234cee9ef377011d8647c8b31d": {
+   "adv": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "fade": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "line": [
+    "ec35043a64563e685abf6bbcb833ec880cc0ce39"
+   ],
+   "rule": null,
+   "fixtag": "v2.10.12",
+   "prev_tag": "v2.10.11"
+  },
+  "argoproj_argo-cd|GO-2024-2898|github.com/argoproj/argo-cd/v2|c06960e0530e07dbcbc5e6a06b319c1df101d20d": {
+   "adv": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "fade": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "line": [
+    "ec35043a64563e685abf6bbcb833ec880cc0ce39"
+   ],
+   "rule": null,
+   "fixtag": "v2.10.12",
+   "prev_tag": "v2.10.11"
+  },
+  "argoproj_argo-cd|GO-2024-2898|github.com/argoproj/argo-cd/v2|fc32b7fe59d085aa8d89230a0b305e0c18a6a5c3": {
+   "adv": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "fade": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "line": [
+    "e01bb5303ae664d5af0dc1560ce0b2f819494c12"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.3",
+   "prev_tag": "v2.11.2"
+  },
+  "argoproj_argo-cd|GO-2024-2898|github.com/argoproj/argo-cd/v2|3971b8dbb499e6b010e121c9acea1f770eceb077": {
+   "adv": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "fade": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "line": [
+    "e01bb5303ae664d5af0dc1560ce0b2f819494c12"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.3",
+   "prev_tag": "v2.11.2"
+  },
+  "argoproj_argo-cd|GO-2024-2898|github.com/argoproj/argo-cd/v2|54281d984798c1bda32c4326b5760f85a49ad3ad": {
+   "adv": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "fade": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "line": [
+    "4fad51f895a8c0f865ee15ee8f9e6c42e44f6494"
+   ],
+   "rule": null,
+   "fixtag": "v2.9.17",
+   "prev_tag": "v2.9.16"
+  },
+  "argoproj_argo-cd|GO-2024-2898|github.com/argoproj/argo-cd/v2|b4e166e0b29ef65a4a0885f08ebd1fcbb67a52e3": {
+   "adv": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "fade": [
+    "c2647055c261a550e5da075793260f6524e65ad9"
+   ],
+   "line": [
+    "4fad51f895a8c0f865ee15ee8f9e6c42e44f6494"
+   ],
+   "rule": null,
+   "fixtag": "v2.9.17",
+   "prev_tag": "v2.9.16"
+  },
+  "btcsuite_btcd|GO-2024-3189|github.com/btcsuite/btcd|58b3e9079aee2f047fc63d0daf54667242ea753f": {
+   "adv": [
+    "04469e600e7d4a58881e2e5447d19024e49800f5"
+   ],
+   "fade": [
+    "04469e600e7d4a58881e2e5447d19024e49800f5"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v0.24.2-beta.rc1",
+   "prev_tag": "v0.24.0"
+  },
+  "caddyserver_caddy|GO-2026-4538|github.com/caddyserver/caddy/v2|215803c726a086186adfe9d086ff8a6a42bca782": {
+   "adv": [
+    "a1081194bfae4e0d8c227ec44aecb95eded55d1e"
+   ],
+   "fade": [
+    "a1081194bfae4e0d8c227ec44aecb95eded55d1e"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.11.1",
+   "prev_tag": "v2.11.0"
+  },
+  "caddyserver_caddy|GO-2026-6512|github.com/caddyserver/caddy/v2|15da14488faa5fab237500b9b0e0b4f38834892d": {
+   "adv": [
+    "176b043b0104cee3f894023cd5a598ac29e404bb"
+   ],
+   "fade": [
+    "176b043b0104cee3f894023cd5a598ac29e404bb"
+   ],
+   "line": [
+    "176b043b0104cee3f894023cd5a598ac29e404bb"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.4",
+   "prev_tag": "v2.11.3"
+  },
+  "caddyserver_caddy|GO-2026-6512|github.com/caddyserver/caddy/v2|706cd842ad4748d8a4b3e3f993e9cb98e192b07a": {
+   "adv": [
+    "176b043b0104cee3f894023cd5a598ac29e404bb"
+   ],
+   "fade": [
+    "176b043b0104cee3f894023cd5a598ac29e404bb"
+   ],
+   "line": [
+    "176b043b0104cee3f894023cd5a598ac29e404bb"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.4",
+   "prev_tag": "v2.11.3"
+  },
+  "consensys_gnark|GO-2023-2098|github.com/consensys/gnark|6fa3ba5a5c8058ac77781a9e3b28dc9fcf1f2a33": {
+   "adv": [
+    "59a4087261a6c73f13e80d695c17b398c3d0934f"
+   ],
+   "fade": [
+    "59a4087261a6c73f13e80d695c17b398c3d0934f"
+   ],
+   "line": [
+    "59a4087261a6c73f13e80d695c17b398c3d0934f"
+   ],
+   "rule": null,
+   "fixtag": "v0.9.0",
+   "prev_tag": "v0.9.0-alpha"
+  },
+  "containerd_containerd|GO-2022-0360|github.com/containerd/containerd|e2152053841fbd1b0dd3b74b03e3a5f4a25f78d1": {
+   "adv": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "fade": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "line": [
+    "53e0c8c35ac4fe00f565465a7820f7e8404db23d"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.12",
+   "prev_tag": "v1.4.11"
+  },
+  "containerd_containerd|GO-2022-0360|github.com/containerd/containerd|b2a61f67cb40cb28a70c4cb247f74df0391291e8": {
+   "adv": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "fade": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "line": [
+    "53e0c8c35ac4fe00f565465a7820f7e8404db23d"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.12",
+   "prev_tag": "v1.4.11"
+  },
+  "containerd_containerd|GO-2022-0360|github.com/containerd/containerd|c3da7ef9400492653cb7d0a77568e93a66ec3436": {
+   "adv": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "fade": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "line": [
+    "833407fbff446771e26d6a381897f2c7ae24677e"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.8",
+   "prev_tag": "v1.5.7"
+  },
+  "containerd_containerd|GO-2022-0360|github.com/containerd/containerd|63d3abface4b1f603e58c1136c602262877d4f51": {
+   "adv": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "fade": [
+    "26c76a3014e71af5ad2f396ec76e0e0ecc8e25a3",
+    "db00065a969a983ceb0a409833f93f705f284ea4"
+   ],
+   "line": [
+    "833407fbff446771e26d6a381897f2c7ae24677e"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.8",
+   "prev_tag": "v1.5.7"
+  },
+  "containerd_containerd|GO-2022-0784|github.com/containerd/containerd|21151412b50aca80660183b5b039450c03e37884": {
+   "adv": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "fade": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "line": [
+    "689d92ce1c3d827e33b320d5d2bdab8c218d73fc",
+    "85d3b5c7894ac34724513a932e8a9fe4c11fd011"
+   ],
+   "rule": null,
+   "fixtag": "v1.3.9",
+   "prev_tag": "v1.3.8"
+  },
+  "containerd_containerd|GO-2022-0784|github.com/containerd/containerd|4ae1c9929af740b5d8a6c61bfb94af12bd303278": {
+   "adv": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "fade": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "line": [
+    "689d92ce1c3d827e33b320d5d2bdab8c218d73fc",
+    "85d3b5c7894ac34724513a932e8a9fe4c11fd011"
+   ],
+   "rule": null,
+   "fixtag": "v1.3.9",
+   "prev_tag": "v1.3.8"
+  },
+  "containerd_containerd|GO-2022-0784|github.com/containerd/containerd|614da2b92c7b6dbd1bafef17bd24e8303e60cb9a": {
+   "adv": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "fade": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "line": [
+    "428f10fd27eb1f9bd0b9aaa33a6579416c3a8b12",
+    "ae3a64aa10d6d9b1567adce057778800c9cc45ed"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.3",
+   "prev_tag": "v1.4.2"
+  },
+  "containerd_containerd|GO-2022-0784|github.com/containerd/containerd|fd6ced26672491662a336791b80ec6f43199d23a": {
+   "adv": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "fade": [
+    "4a4bb851f5da563ff6e68a83dc837c7699c469ad"
+   ],
+   "line": [
+    "428f10fd27eb1f9bd0b9aaa33a6579416c3a8b12",
+    "ae3a64aa10d6d9b1567adce057778800c9cc45ed"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.3",
+   "prev_tag": "v1.4.2"
+  },
+  "containerd_containerd|GO-2022-0803|github.com/containerd/containerd|2b7a42513c6bdc33056b95199422986ab2ab0d21": {
+   "adv": [
+    "1ead8d9deb3b175bf40413b8c47b3d19c2262726"
+   ],
+   "fade": [
+    "1ead8d9deb3b175bf40413b8c47b3d19c2262726"
+   ],
+   "line": [
+    "1ead8d9deb3b175bf40413b8c47b3d19c2262726"
+   ],
+   "rule": null,
+   "fixtag": "v1.2.14",
+   "prev_tag": "v1.2.13"
+  },
+  "containerd_containerd|GO-2022-0921|github.com/containerd/containerd|ae7d7298b1eb8050654dc9e9b72fc1d89afc3d96": {
+   "adv": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "fade": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "line": [
+    "03aa748c11663e87a72fab92b7ab7c88c28bf13e"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.8",
+   "prev_tag": "v1.4.7"
+  },
+  "containerd_containerd|GO-2022-0921|github.com/containerd/containerd|110831e5511564b4493237b1af7e1c9ccbb81ade": {
+   "adv": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "fade": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "line": [
+    "03aa748c11663e87a72fab92b7ab7c88c28bf13e"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.8",
+   "prev_tag": "v1.4.7"
+  },
+  "containerd_containerd|GO-2022-0921|github.com/containerd/containerd|aa8649c959648ba0a1efb81a71b42363b7c9f505": {
+   "adv": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "fade": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "line": [
+    "37a44de17d5d09e258e3c8c29d32ae99797e7c11"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.4",
+   "prev_tag": "v1.5.3"
+  },
+  "containerd_containerd|GO-2022-0921|github.com/containerd/containerd|98c6f2317a958d602496a8d1e2a4032be282da7b": {
+   "adv": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "fade": [
+    "22e9a70c71eff6507be71955947a611f2ed91e6c",
+    "7ad08c69e09ee4930a48dbf2aab3cd612458617f"
+   ],
+   "line": [
+    "37a44de17d5d09e258e3c8c29d32ae99797e7c11"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.4",
+   "prev_tag": "v1.5.3"
+  },
+  "containerd_containerd|GO-2022-0938|github.com/containerd/containerd|48b2fbc4c0e81e43b5ce5860496fc8092634adbe": {
+   "adv": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "fade": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "line": [
+    "403846c9540f5bfdaf1fe5349cce5fd3bc60f507",
+    "38532c6ed7bb9dd683ba9eaca62dd7cce0330cbb"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.11",
+   "prev_tag": "v1.4.10"
+  },
+  "containerd_containerd|GO-2022-0938|github.com/containerd/containerd|78841478d7874b60070edcaebcdfb9abd5495f8e": {
+   "adv": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "fade": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "line": [
+    "403846c9540f5bfdaf1fe5349cce5fd3bc60f507",
+    "38532c6ed7bb9dd683ba9eaca62dd7cce0330cbb"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.11",
+   "prev_tag": "v1.4.10"
+  },
+  "containerd_containerd|GO-2022-0938|github.com/containerd/containerd|976102aa0a9eb1e59560bd638cebdf3afbb6a548": {
+   "adv": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "fade": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "line": [
+    "97db45e83d03f735495e899aeebf2069ede728ff",
+    "68119b417e29c5295a5b8b21b3127f0329ce2090"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.7",
+   "prev_tag": "v1.5.6"
+  },
+  "containerd_containerd|GO-2022-0938|github.com/containerd/containerd|cef3cc94477d2620d1ef8555aa44af23f9a626bf": {
+   "adv": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "fade": [
+    "5b46e404f6b9f661a205e28d59c982d3634148f8"
+   ],
+   "line": [
+    "97db45e83d03f735495e899aeebf2069ede728ff",
+    "68119b417e29c5295a5b8b21b3127f0329ce2090"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.7",
+   "prev_tag": "v1.5.6"
+  },
+  "containerd_containerd|GO-2023-1573|github.com/containerd/containerd|cb108113250f8849955b0fa8acf78d37360d5737": {
+   "adv": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "fade": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "line": [
+    "19a347e456f3ab66909edca5351aa6f4ed1be177"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.18",
+   "prev_tag": "v1.5.17"
+  },
+  "containerd_containerd|GO-2023-1573|github.com/containerd/containerd|403a76b7902843cbe9f84b3dea8f15f413946dd4": {
+   "adv": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "fade": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "line": [
+    "19a347e456f3ab66909edca5351aa6f4ed1be177"
+   ],
+   "rule": null,
+   "fixtag": "v1.5.18",
+   "prev_tag": "v1.5.17"
+  },
+  "containerd_containerd|GO-2023-1573|github.com/containerd/containerd|38ccdd8f86d1acc938eb91d9bbe20a46cf15d636": {
+   "adv": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "fade": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "line": [
+    "84936fd1f6a0670ab8c7665cb87fae6b87b0b908"
+   ],
+   "rule": null,
+   "fixtag": "v1.6.18",
+   "prev_tag": "v1.6.17"
+  },
+  "containerd_containerd|GO-2023-1573|github.com/containerd/containerd|35a16c6955a1a89b92b12461ff4f51e5a5abe1fc": {
+   "adv": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "fade": [
+    "0c314901076a74a7b797a545d2f462285fdbb8c4"
+   ],
+   "line": [
+    "84936fd1f6a0670ab8c7665cb87fae6b87b0b908"
+   ],
+   "rule": null,
+   "fixtag": "v1.6.18",
+   "prev_tag": "v1.6.17"
+  },
+  "containerd_containerd|GO-2023-2412|github.com/containerd/containerd|ac94887f1a4e9188a5c1c84e5d5f7d7f7fc0d338": {
+   "adv": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "fade": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "line": [
+    "c94577e78d2924ddeb90d1601e31b50ee3acac48",
+    "02f07fe1994a3ddda3626c1ede2e32bc82b8e426"
+   ],
+   "rule": null,
+   "fixtag": "v1.6.26",
+   "prev_tag": "v1.6.25"
+  },
+  "containerd_containerd|GO-2023-2412|github.com/containerd/containerd|198988a45f178ad8bc1a816f85c61d727c0ba118": {
+   "adv": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "fade": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "line": [
+    "c94577e78d2924ddeb90d1601e31b50ee3acac48",
+    "02f07fe1994a3ddda3626c1ede2e32bc82b8e426"
+   ],
+   "rule": null,
+   "fixtag": "v1.6.26",
+   "prev_tag": "v1.6.25"
+  },
+  "containerd_containerd|GO-2023-2412|github.com/containerd/containerd|e5a076f668a5e3d151db47f198f3e3bfdb3f6b13": {
+   "adv": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "fade": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "line": [
+    "40162a576232b7d95325f85334590ea295d2ed2e",
+    "cb804da2101074c769a2a327597c9595b38bb4f0"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.11",
+   "prev_tag": "v1.7.10"
+  },
+  "containerd_containerd|GO-2023-2412|github.com/containerd/containerd|13bb9a3c4dd193910754674d575801738858f9e4": {
+   "adv": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "fade": [
+    "67d356cb3095f3e8f8ad7d36f9a733fea1e7e28c",
+    "746b910f05855c8bfdb4415a1c0f958b234910e5"
+   ],
+   "line": [
+    "40162a576232b7d95325f85334590ea295d2ed2e",
+    "cb804da2101074c769a2a327597c9595b38bb4f0"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.11",
+   "prev_tag": "v1.7.10"
+  },
+  "containerd_containerd|GO-2025-3528|github.com/containerd/containerd|af63ab21c54674b5b24e65d81bfd2dbd66a90915": {
+   "adv": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "fade": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "line": [
+    "9639b9625554183d0c4d8d072dccb84fedd2320f"
+   ],
+   "rule": null,
+   "fixtag": "v1.6.38",
+   "prev_tag": "v1.6.37"
+  },
+  "containerd_containerd|GO-2025-3528|github.com/containerd/containerd|3de9f270b39cf6727831e57b887674b4784e171b": {
+   "adv": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "fade": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "line": [
+    "9639b9625554183d0c4d8d072dccb84fedd2320f"
+   ],
+   "rule": null,
+   "fixtag": "v1.6.38",
+   "prev_tag": "v1.6.37"
+  },
+  "containerd_containerd|GO-2025-3528|github.com/containerd/containerd|e16c42256cc94ff70997df6f0c7f5b1f8a5ed3ec": {
+   "adv": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "fade": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "line": [
+    "11504c3fc5f45634f2d93d57743a998194430b82"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.27",
+   "prev_tag": "v1.7.26"
+  },
+  "containerd_containerd|GO-2025-3528|github.com/containerd/containerd|62743ed3cf3bb6e5e639ab85b43c053d449710a9": {
+   "adv": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "fade": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "line": [
+    "11504c3fc5f45634f2d93d57743a998194430b82"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.27",
+   "prev_tag": "v1.7.26"
+  },
+  "containerd_containerd|GO-2025-3528|github.com/containerd/containerd/v2|78df224ebc488729d5121c6e6a24e902de7adde2": {
+   "adv": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "fade": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "line": [
+    "07a0b5419c408e70ed90179ea3e5825d986f80af"
+   ],
+   "rule": null,
+   "fixtag": "v2.0.4",
+   "prev_tag": "v2.0.3"
+  },
+  "containerd_containerd|GO-2025-3528|github.com/containerd/containerd/v2|b0601888647025531c9b64e78b5d26db6473faaa": {
+   "adv": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "fade": [
+    "05044ec0a9a75232cad458027ca83437aae3f4da",
+    "1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
+    "cf158e884cfe4812a6c371b59e4ea9bc4c46e51a"
+   ],
+   "line": [
+    "07a0b5419c408e70ed90179ea3e5825d986f80af"
+   ],
+   "rule": null,
+   "fixtag": "v2.0.4",
+   "prev_tag": "v2.0.3"
+  },
+  "containerd_containerd|GO-2025-4108|github.com/containerd/containerd/v2|e9a7bf5d7b62737b424bbf84a776f15e5de29a6f": {
+   "adv": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "fade": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "line": [
+    "4d1edf4addf8c31b096680f04fee499cabc75439"
+   ],
+   "rule": null,
+   "fixtag": "v2.0.7",
+   "prev_tag": "v2.0.6"
+  },
+  "containerd_containerd|GO-2025-4108|github.com/containerd/containerd/v2|5ec9d1f70aec42f3e7d6439484b4e5d794f5e6bd": {
+   "adv": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "fade": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "line": [
+    "4d1edf4addf8c31b096680f04fee499cabc75439"
+   ],
+   "rule": null,
+   "fixtag": "v2.0.7",
+   "prev_tag": "v2.0.6"
+  },
+  "containerd_containerd|GO-2025-4108|github.com/containerd/containerd/v2|2038524dd36b06a7a98b5b793191bbfef038c22e": {
+   "adv": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "fade": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "line": [
+    "0766796e8e95ffdbf6d2b4fb08bda536c03d444c"
+   ],
+   "rule": null,
+   "fixtag": "v2.1.5",
+   "prev_tag": "v2.1.4"
+  },
+  "containerd_containerd|GO-2025-4108|github.com/containerd/containerd/v2|8994e1767838ca9dd911f7d1a37ab64650d2fa7f": {
+   "adv": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "fade": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "line": [
+    "0766796e8e95ffdbf6d2b4fb08bda536c03d444c"
+   ],
+   "rule": null,
+   "fixtag": "v2.1.5",
+   "prev_tag": "v2.1.4"
+  },
+  "containerd_containerd|GO-2025-4108|github.com/containerd/containerd/v2|cafa9c768797434c717db928be6b6f09305cda05": {
+   "adv": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "fade": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "line": [
+    "a0d0f0ef68935338d2c710db164fa7820f692530"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.0",
+   "prev_tag": "v2.2.0-rc.1"
+  },
+  "containerd_containerd|GO-2025-4108|github.com/containerd/containerd/v2|024a4eab746baee5cb0bbf8bb3ea91b39e8aebe1": {
+   "adv": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "fade": [
+    "083b53cd6f19b5de7717b0ce92c11bdf95e612df"
+   ],
+   "line": [
+    "a0d0f0ef68935338d2c710db164fa7820f692530"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.0",
+   "prev_tag": "v2.2.0-rc.1"
+  },
+  "crypto-org-chain_cronos|GO-2022-0829|github.com/crypto-org-chain/cronos|0d0c460978b6d08d6690b6dad5da7551bbaf104a": {
+   "adv": [
+    "2f2cc88b501b47149690fdef05afbbbe5bc116c9"
+   ],
+   "fade": [
+    "2f2cc88b501b47149690fdef05afbbbe5bc116c9"
+   ],
+   "line": [
+    "2f2cc88b501b47149690fdef05afbbbe5bc116c9"
+   ],
+   "rule": null,
+   "fixtag": "v0.8.0",
+   "prev_tag": "v0.8.0-gravity-alpha3-patch"
+  },
+  "drakkan_sftpgo|GO-2024-2940|github.com/drakkan/sftpgo/v2|5a6d46bad675c7d56d20695f7ce4b2284e9fcc24": {
+   "adv": [
+    "1f8ac8bfe16100b0484d6c91e1e8361687324423",
+    "3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+   ],
+   "fade": [
+    "1f8ac8bfe16100b0484d6c91e1e8361687324423",
+    "3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+   ],
+   "line": [
+    "1f8ac8bfe16100b0484d6c91e1e8361687324423",
+    "3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.1",
+   "prev_tag": "v2.6.0"
+  },
+  "drakkan_sftpgo|GO-2024-2940|github.com/drakkan/sftpgo/v2|304b836b55a8a2f77e5c6739a6a140da6e6ffde7": {
+   "adv": [
+    "1f8ac8bfe16100b0484d6c91e1e8361687324423",
+    "3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+   ],
+   "fade": [
+    "1f8ac8bfe16100b0484d6c91e1e8361687324423",
+    "3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+   ],
+   "line": [
+    "1f8ac8bfe16100b0484d6c91e1e8361687324423",
+    "3462bba3f41cbc75486474991b9e3ac1b5f1e583"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.1",
+   "prev_tag": "v2.6.0"
+  },
+  "drakkan_sftpgo|GO-2024-3283|github.com/drakkan/sftpgo/v2|d373ed3edd85bdeec9b91c0ab4ff8fcb9c463a01": {
+   "adv": [
+    "88b1850b5806eee81150873d4e565144b21021fb",
+    "b524da11e9466d05fe03304713ee1c61bb276ec4"
+   ],
+   "fade": [
+    "88b1850b5806eee81150873d4e565144b21021fb",
+    "b524da11e9466d05fe03304713ee1c61bb276ec4"
+   ],
+   "line": [
+    "5c163ed592b3ff4d48de0d0dda40940554379260",
+    "f07c9a7e01a638eb93dba3f5291e07a08468eca8"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.3",
+   "prev_tag": "v2.6.2"
+  },
+  "drakkan_sftpgo|GO-2024-3283|github.com/drakkan/sftpgo/v2|6bb4853a1f4b8748280baa914626fcc0092f8d21": {
+   "adv": [
+    "88b1850b5806eee81150873d4e565144b21021fb",
+    "b524da11e9466d05fe03304713ee1c61bb276ec4"
+   ],
+   "fade": [
+    "88b1850b5806eee81150873d4e565144b21021fb",
+    "b524da11e9466d05fe03304713ee1c61bb276ec4"
+   ],
+   "line": [
+    "5c163ed592b3ff4d48de0d0dda40940554379260",
+    "f07c9a7e01a638eb93dba3f5291e07a08468eca8"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.3",
+   "prev_tag": "v2.6.2"
+  },
+  "drakkan_sftpgo|GO-2024-3300|github.com/drakkan/sftpgo/v2|e08a9ab6ee6f0ee49ae17ad1c9c116e5444ec4a1": {
+   "adv": [
+    "f30a9a2095bf90c0661b04fe038e3b7efc788bc6"
+   ],
+   "fade": [
+    "f30a9a2095bf90c0661b04fe038e3b7efc788bc6"
+   ],
+   "line": [
+    "2658d0668247e1840255cedb6b4a943b3d0e5e63"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.4",
+   "prev_tag": "v2.6.3"
+  },
+  "drakkan_sftpgo|GO-2024-3300|github.com/drakkan/sftpgo/v2|34623016a32b858f77ecf35c75bb0602fe141a11": {
+   "adv": [
+    "f30a9a2095bf90c0661b04fe038e3b7efc788bc6"
+   ],
+   "fade": [
+    "f30a9a2095bf90c0661b04fe038e3b7efc788bc6"
+   ],
+   "line": [
+    "2658d0668247e1840255cedb6b4a943b3d0e5e63"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.4",
+   "prev_tag": "v2.6.3"
+  },
+  "drakkan_sftpgo|GO-2025-3458|github.com/drakkan/sftpgo/v2|bbfc94dc350fad263a77cfbba2f8f76f4a4a4c0c": {
+   "adv": [
+    "b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+   ],
+   "fade": [
+    "b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+   ],
+   "line": [
+    "b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.5",
+   "prev_tag": "v2.6.4"
+  },
+  "drakkan_sftpgo|GO-2025-3458|github.com/drakkan/sftpgo/v2|c53b8fe191b7cb546899124de79352ef9230bbf9": {
+   "adv": [
+    "b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+   ],
+   "fade": [
+    "b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+   ],
+   "line": [
+    "b347ab6051f6c501da205c09315fe99cd1fa3ba1"
+   ],
+   "rule": null,
+   "fixtag": "v2.6.5",
+   "prev_tag": "v2.6.4"
+  },
+  "drakkan_sftpgo|GO-2026-4699|github.com/drakkan/sftpgo/v2|e436cbfd21eb10cd96c8feda2d7a4e8386579eca": {
+   "adv": [
+    "2f092d128917e2c059520a2ce3e22c3b5ea7ffd6"
+   ],
+   "fade": [
+    "2f092d128917e2c059520a2ce3e22c3b5ea7ffd6"
+   ],
+   "line": [
+    "e746a9bc545a47f0bef0de599383fbc3e67985be"
+   ],
+   "rule": null,
+   "fixtag": "v2.7.1",
+   "prev_tag": "v2.7.0"
+  },
+  "ethereum_go-ethereum|GO-2021-0063|github.com/ethereum/go-ethereum|e529e3b219c3244a9a96cfb82e1f29671018b88a": {
+   "adv": [
+    "bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+   ],
+   "fade": [
+    "bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+   ],
+   "line": [
+    "bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+   ],
+   "rule": null,
+   "fixtag": "v1.9.25",
+   "prev_tag": "v1.9.24"
+  },
+  "ethereum_go-ethereum|GO-2021-0063|github.com/ethereum/go-ethereum|4c593108d7416a376f31fde00b1debaf4699e38a": {
+   "adv": [
+    "bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+   ],
+   "fade": [
+    "bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+   ],
+   "line": [
+    "bddd103a9f0af27ef533f04e06ea429cf76b6d46"
+   ],
+   "rule": null,
+   "fixtag": "v1.9.25",
+   "prev_tag": "v1.9.24"
+  },
+  "ethereum_go-ethereum|GO-2021-0075|github.com/ethereum/go-ethereum|a892ffb862bf4c9926f2aa6421e3e56e46640e07": {
+   "adv": [
+    "a5237a27eaf81946a3edb4fafe13ed6359d119e4"
+   ],
+   "fade": [
+    "a5237a27eaf81946a3edb4fafe13ed6359d119e4"
+   ],
+   "line": [
+    "a5237a27eaf81946a3edb4fafe13ed6359d119e4"
+   ],
+   "rule": null,
+   "fixtag": "v1.8.11",
+   "prev_tag": "v1.8.10"
+  },
+  "ethereum_go-ethereum|GO-2022-0775|github.com/ethereum/go-ethereum|5d8a3d035a6d479a3d60b259faaae337b87bad33": {
+   "adv": [
+    "d990df909d7839640143344e79356754384dcdd0"
+   ],
+   "fade": [
+    "d990df909d7839640143344e79356754384dcdd0"
+   ],
+   "line": [
+    "d990df909d7839640143344e79356754384dcdd0"
+   ],
+   "rule": null,
+   "fixtag": "v1.9.24",
+   "prev_tag": "v1.9.23"
+  },
+  "ethereum_go-ethereum|GO-2022-0871|github.com/ethereum/go-ethereum|603f0f92856b27b6333106f816705cf62905da35": {
+   "adv": [
+    "106d196ec4a6451efedc60ab15957f231fa85639"
+   ],
+   "fade": [
+    "106d196ec4a6451efedc60ab15957f231fa85639"
+   ],
+   "line": [
+    "106d196ec4a6451efedc60ab15957f231fa85639"
+   ],
+   "rule": null,
+   "fixtag": "v1.8.14",
+   "prev_tag": "v1.8.13"
+  },
+  "ethereum_go-ethereum|GO-2022-0871|github.com/ethereum/go-ethereum|7cd25a621836298cb27af965e311679373e5e455": {
+   "adv": [
+    "106d196ec4a6451efedc60ab15957f231fa85639"
+   ],
+   "fade": [
+    "106d196ec4a6451efedc60ab15957f231fa85639"
+   ],
+   "line": [
+    "106d196ec4a6451efedc60ab15957f231fa85639"
+   ],
+   "rule": null,
+   "fixtag": "v1.8.14",
+   "prev_tag": "v1.8.13"
+  },
+  "ethereum_go-ethereum|GO-2026-4315|github.com/ethereum/go-ethereum|b18c7abdd3b35b1573fc4744a06b68d5c62aa2bf": {
+   "adv": [
+    "abeb78c647e354ed922726a1d719ac7bc64a07e2"
+   ],
+   "fade": [
+    "abeb78c647e354ed922726a1d719ac7bc64a07e2"
+   ],
+   "line": [
+    "fdfd1235acc4239ef29107bcc16aa64cfdb39762"
+   ],
+   "rule": null,
+   "fixtag": "v1.16.8",
+   "prev_tag": "v1.16.7"
+  },
+  "ethereum_go-ethereum|GO-2026-4315|github.com/ethereum/go-ethereum|a0a55b5e9a8d2234e90ccc9fa9dce2647ec6eb92": {
+   "adv": [
+    "abeb78c647e354ed922726a1d719ac7bc64a07e2"
+   ],
+   "fade": [
+    "abeb78c647e354ed922726a1d719ac7bc64a07e2"
+   ],
+   "line": [
+    "fdfd1235acc4239ef29107bcc16aa64cfdb39762"
+   ],
+   "rule": null,
+   "fixtag": "v1.16.8",
+   "prev_tag": "v1.16.7"
+  },
+  "ethereum_go-ethereum|GO-2026-4507|github.com/ethereum/go-ethereum|0beb6c1a692714d9ce53969ec2b0a9d7db889bc6": {
+   "adv": [
+    "895a8597cb16c02203e38707ed2d1da5c500fe60"
+   ],
+   "fade": [
+    "895a8597cb16c02203e38707ed2d1da5c500fe60"
+   ],
+   "line": [
+    "895a8597cb16c02203e38707ed2d1da5c500fe60"
+   ],
+   "rule": null,
+   "fixtag": "v1.16.9",
+   "prev_tag": "v1.16.8"
+  },
+  "ethereum_go-ethereum|GO-2026-4507|github.com/ethereum/go-ethereum|b27e95447d4bd343f34aeeb1b45f73e31cd20b79": {
+   "adv": [
+    "895a8597cb16c02203e38707ed2d1da5c500fe60"
+   ],
+   "fade": [
+    "895a8597cb16c02203e38707ed2d1da5c500fe60"
+   ],
+   "line": [
+    "895a8597cb16c02203e38707ed2d1da5c500fe60"
+   ],
+   "rule": null,
+   "fixtag": "v1.16.9",
+   "prev_tag": "v1.16.8"
+  },
+  "ethereum_go-ethereum|GO-2026-4511|github.com/ethereum/go-ethereum|9aa69a2c9d340837d61191297ed4faa335539aba": {
+   "adv": [
+    "46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+   ],
+   "fade": [
+    "46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+   ],
+   "line": [
+    "46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+   ],
+   "rule": null,
+   "fixtag": "v1.16.9",
+   "prev_tag": "v1.16.8"
+  },
+  "ethereum_go-ethereum|GO-2026-4511|github.com/ethereum/go-ethereum|7f30848da15676ec4320665dbbb5af8f1e44c677": {
+   "adv": [
+    "46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+   ],
+   "fade": [
+    "46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+   ],
+   "line": [
+    "46bee92f9e64c0a06a12586a5d21cffc49d1ba8e"
+   ],
+   "rule": null,
+   "fixtag": "v1.16.9",
+   "prev_tag": "v1.16.8"
+  },
+  "evmos_evmos|GO-2022-0348|github.com/tharsis/evmos/v2|25ff16a2ea8fa0bea70bbb061145395a7d0eb36f": {
+   "adv": [
+    "28870258d4ee9f1b8aeef5eba891681f89348f71"
+   ],
+   "fade": [
+    "28870258d4ee9f1b8aeef5eba891681f89348f71"
+   ],
+   "line": [],
+   "rule": null,
+   "fixtag": "v2.0.1",
+   "prev_tag": "v2.0.0"
+  },
+  "klever-io_klever-go|GO-2026-5204|github.com/klever-io/klever-go|f4c9af41f53a5daecfb07fec58dd92ee7de429b3": {
+   "adv": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "fade": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "line": [
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef",
+    "333f6ec910906e227705fc5767dc897d8fbfc862"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.17",
+   "prev_tag": "v1.7.16"
+  },
+  "klever-io_klever-go|GO-2026-5204|github.com/klever-io/klever-go|eb8f1dbb78c79b008c0867335619083f0462cb9a": {
+   "adv": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "fade": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "line": [
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef",
+    "333f6ec910906e227705fc5767dc897d8fbfc862"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.17",
+   "prev_tag": "v1.7.16"
+  },
+  "klever-io_klever-go|GO-2026-5461|github.com/klever-io/klever-go|eef80c6d7e9a218d4b3e42898d134f45ba7bc553": {
+   "adv": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "fade": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "line": [
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef",
+    "333f6ec910906e227705fc5767dc897d8fbfc862"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.17",
+   "prev_tag": "v1.7.16"
+  },
+  "klever-io_klever-go|GO-2026-5461|github.com/klever-io/klever-go|7c1a3ca111ae5b9490015458e24a357c8a18bf4b": {
+   "adv": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "fade": [
+    "333f6ec910906e227705fc5767dc897d8fbfc862",
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef"
+   ],
+   "line": [
+    "68b94a40824fac2d848a4ded6eb7c91ada6ce9ef",
+    "333f6ec910906e227705fc5767dc897d8fbfc862"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.17",
+   "prev_tag": "v1.7.16"
+  },
+  "klever-io_klever-go|GO-2026-6310|github.com/klever-io/klever-go|73eef312b87b6a028a0a55e3eec4cfefca5e08fa": {
+   "adv": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "fade": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "line": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.19",
+   "prev_tag": "v1.7.18"
+  },
+  "klever-io_klever-go|GO-2026-6310|github.com/klever-io/klever-go|cd75b9a330aabc3b183834ad7751e7604970be61": {
+   "adv": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "fade": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "line": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.19",
+   "prev_tag": "v1.7.18"
+  },
+  "klever-io_klever-go|GO-2026-6330|github.com/klever-io/klever-go|48b7b92ba3dad70ab8230824d196eb4bc5b0d121": {
+   "adv": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "fade": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "line": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.19",
+   "prev_tag": "v1.7.18"
+  },
+  "klever-io_klever-go|GO-2026-6330|github.com/klever-io/klever-go|b215769bc0e71cc94da9a8b4320b6861e63cc82b": {
+   "adv": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "fade": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "line": [
+    "8bcc600b0ac88070740c63c7ce1c8a968dd85251"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.19",
+   "prev_tag": "v1.7.18"
+  },
+  "klever-io_klever-go|GO-2026-6581|github.com/klever-io/klever-go|17acb3b0f7f840de2a4f2fd43f9e157d8b310052": {
+   "adv": [
+    "b8af922e749ec1fa7451b2c6e7c9f634d8603be2"
+   ],
+   "fade": [
+    "b8af922e749ec1fa7451b2c6e7c9f634d8603be2"
+   ],
+   "line": [
+    "b8af922e749ec1fa7451b2c6e7c9f634d8603be2"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.20",
+   "prev_tag": "v1.7.19"
+  },
+  "klever-io_klever-go|GO-2026-6582|github.com/klever-io/klever-go|171284173e8da1f549ae0b8afd029ab78a7f1980": {
+   "adv": [
+    "c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+   ],
+   "fade": [
+    "c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+   ],
+   "line": [
+    "c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.20",
+   "prev_tag": "v1.7.19"
+  },
+  "klever-io_klever-go|GO-2026-6582|github.com/klever-io/klever-go|de0d250d3b742801beb401f099edf9abe8c6b18f": {
+   "adv": [
+    "c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+   ],
+   "fade": [
+    "c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+   ],
+   "line": [
+    "c58740eb74d7ee8f07db1e18a7d6214b5559ba32"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.20",
+   "prev_tag": "v1.7.19"
+  },
+  "klever-io_klever-go|GO-2026-6583|github.com/klever-io/klever-go|7b5dfb51c9fb5593aacebbee9af9636ff5b84dba": {
+   "adv": [
+    "a2740c985a788fb69e17742ea4f0c37c440733b2"
+   ],
+   "fade": [
+    "a2740c985a788fb69e17742ea4f0c37c440733b2"
+   ],
+   "line": [
+    "a2740c985a788fb69e17742ea4f0c37c440733b2"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.20",
+   "prev_tag": "v1.7.19"
+  },
+  "klever-io_klever-go|GO-2026-6586|github.com/klever-io/klever-go|d44e7a8b09a856a49ffa3c2c318bca93d3ebed10": {
+   "adv": [
+    "11606a90ccc289f93d0175994733229b332d9cff",
+    "642da967893884d635986fed3c43bdc679cbfe8f"
+   ],
+   "fade": [
+    "11606a90ccc289f93d0175994733229b332d9cff",
+    "642da967893884d635986fed3c43bdc679cbfe8f"
+   ],
+   "line": [
+    "642da967893884d635986fed3c43bdc679cbfe8f"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.20",
+   "prev_tag": "v1.7.19"
+  },
+  "klever-io_klever-go|GO-2026-6586|github.com/klever-io/klever-go|b4932c71a79c919b7a60d7edb53d10ed0c6cb7e5": {
+   "adv": [
+    "11606a90ccc289f93d0175994733229b332d9cff",
+    "642da967893884d635986fed3c43bdc679cbfe8f"
+   ],
+   "fade": [
+    "11606a90ccc289f93d0175994733229b332d9cff",
+    "642da967893884d635986fed3c43bdc679cbfe8f"
+   ],
+   "line": [
+    "642da967893884d635986fed3c43bdc679cbfe8f"
+   ],
+   "rule": null,
+   "fixtag": "v1.7.20",
+   "prev_tag": "v1.7.19"
+  },
+  "multiversx_mx-chain-go|GO-2022-1200|github.com/ElrondNetwork/elrond-go|67bbe57484a79cfaeb2ced756f005c8aae3c9bfe": {
+   "adv": [
+    "39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+   ],
+   "fade": [
+    "39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+   ],
+   "line": [
+    "6d6d498910f0dc9fe227a921de16f4441a6dbf36"
+   ],
+   "rule": null,
+   "fixtag": "v1.3.50",
+   "prev_tag": "v1.3.49"
+  },
+  "multiversx_mx-chain-go|GO-2022-1200|github.com/ElrondNetwork/elrond-go|ff4314b1a5a613ca0d4c3e32c472ad13db004904": {
+   "adv": [
+    "39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+   ],
+   "fade": [
+    "39d7ddcb08bb34217dab6daef7cd9d287fb8cab3"
+   ],
+   "line": [
+    "6d6d498910f0dc9fe227a921de16f4441a6dbf36"
+   ],
+   "rule": null,
+   "fixtag": "v1.3.50",
+   "prev_tag": "v1.3.49"
+  },
+  "multiversx_mx-chain-go|GO-2023-1806|github.com/multiversx/mx-chain-go|c220c771b976f791783f81526c6283d779f90090": {
+   "adv": [
+    "97295471465f4b5f79e51b32f8b7111f8d921606"
+   ],
+   "fade": [
+    "97295471465f4b5f79e51b32f8b7111f8d921606"
+   ],
+   "line": [
+    "9b478d6b6e50c367c316f2d17ac216f86cd8183f"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.16",
+   "prev_tag": "v1.4.15"
+  },
+  "multiversx_mx-chain-go|GO-2023-1912|github.com/multiversx/mx-chain-go|9280a83296cdd1130784ce21f15ddb672342eadd": {
+   "adv": [
+    "babdb144f1316ab6176bf3dbd7d4621120414d43"
+   ],
+   "fade": [
+    "babdb144f1316ab6176bf3dbd7d4621120414d43"
+   ],
+   "line": [
+    "0ab048f66171049fba8d255b651b6394cd6fb2b5"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.17",
+   "prev_tag": "v1.4.16"
+  },
+  "nats-io_nats-server|GO-2024-2850|github.com/nats-io/nats-server/v2|8ea09706500cbc1a3c729b738cdfd0c1f4d56acd": {
+   "adv": [
+    "ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+   ],
+   "fade": [
+    "ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+   ],
+   "line": [
+    "ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.3",
+   "prev_tag": "v2.2.2"
+  },
+  "nats-io_nats-server|GO-2024-2850|github.com/nats-io/nats-server/v2|19efa7902960443ac6a5b46dcf584b4f50153a12": {
+   "adv": [
+    "ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+   ],
+   "fade": [
+    "ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+   ],
+   "line": [
+    "ffccc2e1bd7aa2466bd9e631e976bfd7ca46f225"
+   ],
+   "rule": null,
+   "fixtag": "v2.2.3",
+   "prev_tag": "v2.2.2"
+  },
+  "nats-io_nats-server|GO-2026-4836|github.com/nats-io/nats-server/v2|18f3366b6bbb24d3188ede7db8da5beec2db1f1f": {
+   "adv": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "fade": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "line": [
+    "a774eb002d5a1e74f3af4e4a8b6b38ee688fdc30"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.15",
+   "prev_tag": "v2.11.14"
+  },
+  "nats-io_nats-server|GO-2026-4836|github.com/nats-io/nats-server/v2|6f4bb52cbddf3f32fa0328785fccf0e4fe798efe": {
+   "adv": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "fade": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "line": [
+    "a774eb002d5a1e74f3af4e4a8b6b38ee688fdc30"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.15",
+   "prev_tag": "v2.11.14"
+  },
+  "nats-io_nats-server|GO-2026-4836|github.com/nats-io/nats-server/v2|c2924b475fea385ee1aecc79e3b3abc757c2ffba": {
+   "adv": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "fade": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "line": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "rule": null,
+   "fixtag": "v2.12.6",
+   "prev_tag": "v2.12.5"
+  },
+  "nats-io_nats-server|GO-2026-4836|github.com/nats-io/nats-server/v2|dd1db0d679ca2e08b93ae49993b8124ca2c489d3": {
+   "adv": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "fade": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "line": [
+    "b5b63cfc35a57075e09c1f57503d31721bed8099"
+   ],
+   "rule": null,
+   "fixtag": "v2.12.6",
+   "prev_tag": "v2.12.5"
+  },
+  "openfga_openfga|GO-2022-1080|github.com/openfga/openfga|ad592ff02ccf4974f0729f6e4a87a2620b874a2e": {
+   "adv": [
+    "b466769cc100b2065047786578718d313f52695b"
+   ],
+   "fade": [
+    "b466769cc100b2065047786578718d313f52695b"
+   ],
+   "line": [
+    "b466769cc100b2065047786578718d313f52695b"
+   ],
+   "rule": null,
+   "fixtag": "v0.2.4",
+   "prev_tag": "v0.2.3"
+  },
+  "openfga_openfga|GO-2022-1081|github.com/openfga/openfga|af74b249fe6aea5325c489d9e9d343d6294ea1df": {
+   "adv": [
+    "c8db1ee3d2a366f18e585dd33236340e76e784c4"
+   ],
+   "fade": [
+    "c8db1ee3d2a366f18e585dd33236340e76e784c4"
+   ],
+   "line": [
+    "c8db1ee3d2a366f18e585dd33236340e76e784c4"
+   ],
+   "rule": null,
+   "fixtag": "v0.2.4",
+   "prev_tag": "v0.2.3"
+  },
+  "openfga_openfga|GO-2022-1099|github.com/openfga/openfga|3074bd9a272166390b8d9db82e9e245b62654b73": {
+   "adv": [
+    "776e80505e8d184b2286acc8268d8d74f36a9984"
+   ],
+   "fade": [
+    "776e80505e8d184b2286acc8268d8d74f36a9984"
+   ],
+   "line": [
+    "776e80505e8d184b2286acc8268d8d74f36a9984"
+   ],
+   "rule": null,
+   "fixtag": "v0.2.5",
+   "prev_tag": "v0.2.4"
+  },
+  "openfga_openfga|GO-2024-2477|github.com/openfga/openfga|4fc9388c59aa2d5345efccff8c74d103665467b8": {
+   "adv": [
+    "908ac85c8b7769c8042cca31886df8db01976c39"
+   ],
+   "fade": [
+    "908ac85c8b7769c8042cca31886df8db01976c39"
+   ],
+   "line": [
+    "908ac85c8b7769c8042cca31886df8db01976c39"
+   ],
+   "rule": null,
+   "fixtag": "v1.4.3",
+   "prev_tag": "v1.4.2"
+  },
+  "openfga_openfga|GO-2025-3707|github.com/openfga/openfga|861736fd609bbb464b35b081c3600e80aef13172": {
+   "adv": [
+    "e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+   ],
+   "fade": [
+    "e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+   ],
+   "line": [
+    "e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+   ],
+   "rule": null,
+   "fixtag": "v1.8.13",
+   "prev_tag": "v1.8.12"
+  },
+  "openfga_openfga|GO-2025-3707|github.com/openfga/openfga|815babd81edb59854999000f5a513b751933f764": {
+   "adv": [
+    "e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+   ],
+   "fade": [
+    "e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+   ],
+   "line": [
+    "e5960d4eba92b723de8ff3a5346a07f50c1379ca"
+   ],
+   "rule": null,
+   "fixtag": "v1.8.13",
+   "prev_tag": "v1.8.12"
+  },
+  "openfga_openfga|GO-2026-4446|github.com/openfga/openfga|7ee9fcac2e9a57daa5769bc47a604aa4791a31df": {
+   "adv": [
+    "1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+   ],
+   "fade": [
+    "1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+   ],
+   "line": [
+    "1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+   ],
+   "rule": null,
+   "fixtag": "v1.11.3",
+   "prev_tag": "v1.11.2"
+  },
+  "openfga_openfga|GO-2026-4446|github.com/openfga/openfga|dbcc54dd1e6a50a95b4ac09d7c5f0597a1290ae7": {
+   "adv": [
+    "1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+   ],
+   "fade": [
+    "1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+   ],
+   "line": [
+    "1bb5eddf4a3d2fc718aab7914b8f9a1200d2f7ee"
+   ],
+   "rule": null,
+   "fixtag": "v1.11.3",
+   "prev_tag": "v1.11.2"
+  },
+  "openfga_openfga|GO-2026-6488|github.com/openfga/openfga|998b0ae9a0253fbe590dcf074d10ded345f9c267": {
+   "adv": [
+    "171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+   ],
+   "fade": [
+    "171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+   ],
+   "line": [
+    "171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+   ],
+   "rule": null,
+   "fixtag": "v1.18.1",
+   "prev_tag": "v1.18.0"
+  },
+  "openfga_openfga|GO-2026-6488|github.com/openfga/openfga|cc195c7e45118862959e6d1b4a920e9e506822a1": {
+   "adv": [
+    "171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+   ],
+   "fade": [
+    "171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+   ],
+   "line": [
+    "171806c93b86bca29e0212ceb8b6ee9c48eb9ac3"
+   ],
+   "rule": null,
+   "fixtag": "v1.18.1",
+   "prev_tag": "v1.18.0"
+  },
+  "quic-go_quic-go|GO-2023-2160|github.com/quic-go/quic-go|e970486657f1df7c2798a46d5fb4d0c5748cefbf": {
+   "adv": [
+    "b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+   ],
+   "fade": [
+    "b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+   ],
+   "line": [
+    "b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+   ],
+   "rule": null,
+   "fixtag": "v0.37.3",
+   "prev_tag": "v0.37.2"
+  },
+  "quic-go_quic-go|GO-2023-2160|github.com/quic-go/quic-go|d64a98b4c7f162abdf664763e2ffa7578fea4e40": {
+   "adv": [
+    "b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+   ],
+   "fade": [
+    "b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+   ],
+   "line": [
+    "b6a4725b60f1fe04e8f1ddcc3114e290fcea1617"
+   ],
+   "rule": null,
+   "fixtag": "v0.37.3",
+   "prev_tag": "v0.37.2"
+  },
+  "quic-go_quic-go|GO-2024-2459|github.com/quic-go/quic-go|e73bbaeab1a5bf6a2b29feb0ca60c08958d8a02b": {
+   "adv": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "fade": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "line": [
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8",
+    "21609ddfeff93668c7625a85eb09f1541fdad965"
+   ],
+   "rule": null,
+   "fixtag": "v0.37.7",
+   "prev_tag": "v0.37.6"
+  },
+  "quic-go_quic-go|GO-2024-2459|github.com/quic-go/quic-go|ae2827aae827b8d0f955b2c88e01e4f02e568ac4": {
+   "adv": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "fade": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "line": [
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8",
+    "21609ddfeff93668c7625a85eb09f1541fdad965"
+   ],
+   "rule": null,
+   "fixtag": "v0.37.7",
+   "prev_tag": "v0.37.6"
+  },
+  "quic-go_quic-go|GO-2024-2459|github.com/quic-go/quic-go|a8d5f03e518d593324a68cd6ff2ef0ca122f78f3": {
+   "adv": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "fade": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "line": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc"
+   ],
+   "rule": null,
+   "fixtag": "v0.38.2",
+   "prev_tag": "v0.38.1"
+  },
+  "quic-go_quic-go|GO-2024-2459|github.com/quic-go/quic-go|7510562be5faca4e7b13fffa5bbd26814f5c3e97": {
+   "adv": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "fade": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "line": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc"
+   ],
+   "rule": null,
+   "fixtag": "v0.38.2",
+   "prev_tag": "v0.38.1"
+  },
+  "quic-go_quic-go|GO-2024-2459|github.com/quic-go/quic-go|39011f4b8f788d5e91ae590b6efe9263cc0e2656": {
+   "adv": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "fade": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "line": [
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "6cc3d58935426191296171a6c0d1ee965e10534e"
+   ],
+   "rule": null,
+   "fixtag": "v0.39.4",
+   "prev_tag": "v0.39.3"
+  },
+  "quic-go_quic-go|GO-2024-2459|github.com/quic-go/quic-go|83468409c01b287178f0825f9026176ac4f4a916": {
+   "adv": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "fade": [
+    "17fc98c2d81dbe685c19702dc694a9d606ac56dc",
+    "21609ddfeff93668c7625a85eb09f1541fdad965",
+    "3a9c18bcd27a01c551ac9bf8bd2b4bded77c189a",
+    "554d543b50b917369fb1394cc5396d928166cf49",
+    "6cc3d58935426191296171a6c0d1ee965e10534e",
+    "9aaefe19fc3dc8c8917cc87e6128bb56d9e9e6cc",
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "d7aa627ebde91cf799ada2a07443faa9b1e5abb8"
+   ],
+   "line": [
+    "a0ffa757499913f7be69aa78f573a6aee3430ae4",
+    "6cc3d58935426191296171a6c0d1ee965e10534e"
+   ],
+   "rule": null,
+   "fixtag": "v0.39.4",
+   "prev_tag": "v0.39.3"
+  },
+  "quic-go_quic-go|GO-2024-3302|github.com/quic-go/quic-go|5eb848fa8757b055e48cb5f942ca781d2e54e26b": {
+   "adv": [
+    "ca31dd355cbe5fc6c5807992d9d1149c66c96a50"
+   ],
+   "fade": [
+    "ca31dd355cbe5fc6c5807992d9d1149c66c96a50"
+   ],
+   "line": [
+    "34157e6455b07723d11385212a4e1328f57f1da5"
+   ],
+   "rule": null,
+   "fixtag": "v0.48.2",
+   "prev_tag": "v0.48.1"
+  },
+  "quic-go_quic-go|GO-2024-3302|github.com/quic-go/quic-go|65965531decef1c68cfa5b4451fdb73fc3796cc6": {
+   "adv": [
+    "ca31dd355cbe5fc6c5807992d9d1149c66c96a50"
+   ],
+   "fade": [
+    "ca31dd355cbe5fc6c5807992d9d1149c66c96a50"
+   ],
+   "line": [
+    "34157e6455b07723d11385212a4e1328f57f1da5"
+   ],
+   "rule": null,
+   "fixtag": "v0.48.2",
+   "prev_tag": "v0.48.1"
+  },
+  "traefik_traefik|GO-2024-2722|github.com/traefik/traefik/v2|fdfb8b6fc0f38287381cfc0819736ecf192e51c5": {
+   "adv": [
+    "240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+   ],
+   "fade": [
+    "240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+   ],
+   "line": [
+    "240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.2",
+   "prev_tag": "v2.11.1"
+  },
+  "traefik_traefik|GO-2024-2722|github.com/traefik/traefik/v3|2898bdc69f98bdcbb9625a0e92f321c5cea75694": {
+   "adv": [
+    "240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+   ],
+   "fade": [
+    "240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+   ],
+   "line": [
+    "240b83b77351dfd8cadb91c305b84e9d22e0f9c6"
+   ],
+   "rule": null,
+   "fixtag": "v3.0.0-rc5",
+   "prev_tag": "v3.0.0-rc4"
+  },
+  "traefik_traefik|GO-2025-3719|github.com/traefik/traefik/v2|ddb2b8f33d7df3f8463353c7afa7f9c0e26c95cc": {
+   "adv": [
+    "08d5dfee0164aa54dd44a467870042e18e8d3f00"
+   ],
+   "fade": [
+    "08d5dfee0164aa54dd44a467870042e18e8d3f00"
+   ],
+   "line": [
+    "08d5dfee0164aa54dd44a467870042e18e8d3f00"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.25",
+   "prev_tag": "v2.11.24"
+  },
+  "traefik_traefik|GO-2025-3719|github.com/traefik/traefik/v2|7cc159f43f5916c826fee02faffc6e39adee8824": {
+   "adv": [
+    "08d5dfee0164aa54dd44a467870042e18e8d3f00"
+   ],
+   "fade": [
+    "08d5dfee0164aa54dd44a467870042e18e8d3f00"
+   ],
+   "line": [
+    "08d5dfee0164aa54dd44a467870042e18e8d3f00"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.25",
+   "prev_tag": "v2.11.24"
+  },
+  "traefik_traefik|GO-2026-5760|github.com/traefik/traefik/v2|86bdfaea9c1e7c4e2574f9adedf9421f33205488": {
+   "adv": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "fade": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "line": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.43",
+   "prev_tag": "v2.11.42"
+  },
+  "traefik_traefik|GO-2026-5760|github.com/traefik/traefik/v2|0a9049bedd70d1585d56b85fb56c0f1e0f281dc5": {
+   "adv": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "fade": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "line": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.43",
+   "prev_tag": "v2.11.42"
+  },
+  "traefik_traefik|GO-2026-5760|github.com/traefik/traefik/v3|ca870d292a36af97b1e091de9fe9ed519a9e9f09": {
+   "adv": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "fade": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "line": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "rule": null,
+   "fixtag": "v3.6.14",
+   "prev_tag": "v3.6.13"
+  },
+  "traefik_traefik|GO-2026-5760|github.com/traefik/traefik/v3|1004398b2f9db176f26aa85e3267a76c0ba649c6": {
+   "adv": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "fade": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "line": [
+    "df00d82fc7f12e07199551832b54de6d0e55414d"
+   ],
+   "rule": null,
+   "fixtag": "v3.7.0-rc.2",
+   "prev_tag": "v3.7.0-rc.1"
+  },
+  "traefik_traefik|GO-2026-6203|github.com/traefik/traefik/v2|290f8ba72429f33b703cf2a756c9c7a99db576e8": {
+   "adv": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "fade": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "line": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.54",
+   "prev_tag": "v2.11.53"
+  },
+  "traefik_traefik|GO-2026-6203|github.com/traefik/traefik/v2|a7aa0e9968d275fc63323d6bbc52b9d8dd74a61b": {
+   "adv": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "fade": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "line": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.54",
+   "prev_tag": "v2.11.53"
+  },
+  "traefik_traefik|GO-2026-6203|github.com/traefik/traefik/v3|8916536b9447e8dfb82f0e655bb2136bcae976a9": {
+   "adv": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "fade": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "line": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "rule": null,
+   "fixtag": "v3.6.25",
+   "prev_tag": "v3.6.24"
+  },
+  "traefik_traefik|GO-2026-6203|github.com/traefik/traefik/v3|a3f582eb0f45d1f04ccd6410995a513ad7b2581a": {
+   "adv": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "fade": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "line": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "rule": null,
+   "fixtag": "v3.6.25",
+   "prev_tag": "v3.6.24"
+  },
+  "traefik_traefik|GO-2026-6203|github.com/traefik/traefik/v3|f312dc10f0e450a33c57cdfabf33cef3bc0d7ee1": {
+   "adv": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "fade": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "line": [
+    "65ebf4b47fbdc33e3856803a5844a404e094d52d"
+   ],
+   "rule": null,
+   "fixtag": "v3.7.10",
+   "prev_tag": "v3.7.9"
+  },
+  "traefik_traefik|GO-2026-6211|github.com/traefik/traefik/v2|36c54b42ab9801e31f6f9da239669dce6a3275b4": {
+   "adv": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "fade": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "line": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.51",
+   "prev_tag": "v2.11.50"
+  },
+  "traefik_traefik|GO-2026-6211|github.com/traefik/traefik/v3|c767ae0761b693cc70f3cac803b202e8fc866bef": {
+   "adv": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "fade": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "line": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "rule": null,
+   "fixtag": "v3.6.22",
+   "prev_tag": "v3.6.21"
+  },
+  "traefik_traefik|GO-2026-6211|github.com/traefik/traefik/v3|2b67736f0df94a71fd424ef167031992a806c3c2": {
+   "adv": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "fade": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "line": [
+    "108a5264473a2cbc8f12d6d691a3c6553cdf2c1b"
+   ],
+   "rule": null,
+   "fixtag": "v3.7.6",
+   "prev_tag": "v3.7.5"
+  },
+  "traefik_traefik|GO-2026-6454|github.com/traefik/traefik/v2|4bd04eb861443265f1c4b7feaecbc9a737e7731f": {
+   "adv": [
+    "a8d0bc425859dde7481a6c9a324e610b81d754d0"
+   ],
+   "fade": [
+    "a8d0bc425859dde7481a6c9a324e610b81d754d0"
+   ],
+   "line": [
+    "a8d0bc425859dde7481a6c9a324e610b81d754d0"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.56",
+   "prev_tag": "v2.11.55"
+  },
+  "traefik_traefik|GO-2026-6454|github.com/traefik/traefik/v2|a8f86a41d0e1f5d5b4b8df2d7d9a4ac3675aa908": {
+   "adv": [
+    "a8d0bc425859dde7481a6c9a324e610b81d754d0"
+   ],
+   "fade": [
+    "a8d0bc425859dde7481a6c9a324e610b81d754d0"
+   ],
+   "line": [
+    "a8d0bc425859dde7481a6c9a324e610b81d754d0"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.56",
+   "prev_tag": "v2.11.55"
+  },
+  "traefik_traefik|GO-2026-6465|github.com/traefik/traefik/v2|e00e71206fd9ce15d5c9c94c8b8cd353aec1ed10": {
+   "adv": [
+    "58d1e9ca204526823211e30fd4634101c59d58e9"
+   ],
+   "fade": [
+    "58d1e9ca204526823211e30fd4634101c59d58e9"
+   ],
+   "line": [
+    "58d1e9ca204526823211e30fd4634101c59d58e9"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.57",
+   "prev_tag": "v2.11.56"
+  },
+  "traefik_traefik|GO-2026-6465|github.com/traefik/traefik/v2|a0bf3006c5aca556c31a0a0419833d2f690c2051": {
+   "adv": [
+    "58d1e9ca204526823211e30fd4634101c59d58e9"
+   ],
+   "fade": [
+    "58d1e9ca204526823211e30fd4634101c59d58e9"
+   ],
+   "line": [
+    "58d1e9ca204526823211e30fd4634101c59d58e9"
+   ],
+   "rule": null,
+   "fixtag": "v2.11.57",
+   "prev_tag": "v2.11.56"
+  },
+  "usememos_memos|GO-2023-2036|github.com/usememos/memos|55a79d4a5f015a2302d0249f896ddded1fee972e": {
+   "adv": [
+    "c9aa2eeb9852047e4f41915eb30726bd25f07ecd"
+   ],
+   "fade": [
+    "c9aa2eeb9852047e4f41915eb30726bd25f07ecd"
+   ],
+   "line": [
+    "c9aa2eeb9852047e4f41915eb30726bd25f07ecd"
+   ],
+   "rule": null,
+   "fixtag": "v0.13.2",
+   "prev_tag": "v0.13.1"
+  },
+  "usememos_memos|GO-2023-2065|github.com/usememos/memos|f985c820499b628778ff004a24f53c7977ae5907": {
+   "adv": [
+    "97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+   ],
+   "fade": [
+    "97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+   ],
+   "line": [
+    "97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+   ],
+   "rule": null,
+   "fixtag": "v0.15.1",
+   "prev_tag": "v0.15.0"
+  },
+  "usememos_memos|GO-2023-2065|github.com/usememos/memos|0e8455b39c62e36b21b968e732650f75735660f0": {
+   "adv": [
+    "97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+   ],
+   "fade": [
+    "97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+   ],
+   "line": [
+    "97b434722cf0abe3cfcad5ac9e3d520233bf1536"
+   ],
+   "rule": null,
+   "fixtag": "v0.15.1",
+   "prev_tag": "v0.15.0"
+  },
+  "usememos_memos|GO-2025-4216|github.com/usememos/memos|7e7a076e1ea89ac8657e397c895b5d5c4d3b6560": {
+   "adv": [
+    "769dcd0cf9be83d472829f6e7903b201e42f6b3c"
+   ],
+   "fade": [
+    "769dcd0cf9be83d472829f6e7903b201e42f6b3c"
+   ],
+   "line": [
+    "769dcd0cf9be83d472829f6e7903b201e42f6b3c"
+   ],
+   "rule": null,
+   "fixtag": "v0.25.3",
+   "prev_tag": "v0.25.2"
+  }
+ }
+}
